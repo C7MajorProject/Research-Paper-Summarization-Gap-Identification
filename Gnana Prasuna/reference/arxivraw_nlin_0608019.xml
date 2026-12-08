@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-07T11:11:09Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:nlin/0608019" metadataPrefix="arXivRaw">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:nlin/0608019</identifier>
+        <datestamp>2009-11-11</datestamp>
+            <setSpec>physics:nlin:CD</setSpec>
+    </header>
+
+            <metadata>
+                        <arXivRaw xmlns="http://arxiv.org/OAI/arXivRaw/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXivRaw/ https://oaipmh.arxiv.org/OAI/arXivRaw.xsd">
+        <id>nlin/0608019</id>
+        <submitter>Kenfack Anatole</submitter>
+            <version version="v1">
+                <date>Thu, 10 Aug 2006 12:25:24 GMT</date>
+                <size>226kb</size>
+            </version>
+        <title>Bifurcations and sudden current change in ensembles of classically chaotic ratchets</title>
+        <authors>Anatole Kenfack, Sean Sweetnam, and Arjendu K. Pattanayak</authors>
+        <categories>nlin.CD</categories>
+            <comments>8 pages, 9 figures</comments>
+            <doi>10.1103/PhysRevE.75.056215</doi>
+            <abstract>  In \prl 84, 258 (2000), Mateos conjectured that current reversal in a classical deterministic ratchet is associated with bifurcations from chaotic to periodic regimes. This is based on the comparison of the current and the bifurcation diagram as a function of a given parameter for a periodic asymmetric potential. Barbi and Salerno, in \pre 62, 1988 (2000), have further investigated this claim and argue that, contrary to Mateos&#39; claim, current reversals can occur also in the absence of bifurcations. Barbi and Salerno&#39;s studies are based on the dynamics of one particle rather than the statistical mechanics of an ensemble of particles moving in the chaotic system. The behavior of ensembles can be quite different, depending upon their characteristics, which leaves their results open to question. In this paper we present results from studies showing how the current depends on the details of the ensemble used to generate it, as well as conditions for convergent behavior (that is, independent of the details of the ensemble). We are then able to present the converged current as a function of parameters, in the same system as Mateos as well as Barbi and Salerno. We show evidence for current reversal without bifurcation, as well as bifurcation without current reversal. We conjecture that it is appropriate to correlate abrupt changes in the current with bifurcation, rather than current reversals, and show numerical evidence for our claims.</abstract>
+    </arXivRaw>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

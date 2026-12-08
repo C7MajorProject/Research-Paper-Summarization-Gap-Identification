@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-07T11:11:10Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:hep-ph/0605279" metadataPrefix="arXivRaw">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:hep-ph/0605279</identifier>
+        <datestamp>2008-11-26</datestamp>
+            <setSpec>physics:hep-ph</setSpec>
+    </header>
+
+            <metadata>
+                        <arXivRaw xmlns="http://arxiv.org/OAI/arXivRaw/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXivRaw/ https://oaipmh.arxiv.org/OAI/arXivRaw.xsd">
+        <id>hep-ph/0605279</id>
+        <submitter>Masashi Wakamatsu</submitter>
+            <version version="v1">
+                <date>Fri, 26 May 2006 03:48:14 GMT</date>
+                <size>108kb</size>
+            </version>
+            <version version="v2">
+                <date>Mon, 07 Aug 2006 01:24:56 GMT</date>
+                <size>109kb</size>
+            </version>
+        <title>Generalized form factors, generalized parton distributions and the spin contents of the nucleon</title>
+        <authors>M.Wakamatsu and Y.Nakakoji</authors>
+        <categories>hep-ph</categories>
+            <comments>Final version accepted for publication in Phys. Rev. D</comments>
+            <report-no>OU-HET-561</report-no>
+            <journal-ref>Phys.Rev.D74:054006,2006</journal-ref>
+            <doi>10.1103/PhysRevD.74.054006</doi>
+            <abstract>  With a special intention of clarifying the underlying spin contents of the nucleon, we investigate the generalized form factors of the nucleon, which are defined as the $n$-th $x$-moments of the generalized parton distribution functions, within the framework of the chiral quark soliton model. A particular emphasis is put on the pion mass dependence of final predictions, which we shall compare with the predictions of lattice QCD simulations carried out in the so-called heavy pion region around $m_\pi \simeq (700 \sim 900)
+  {MeV}$. We find that some observables are very sensitive to the variation of the pion mass. It will be argued that the negligible importance of the quark orbital angular momentum indicated by the LHPC and QCDSF lattice collaborations might be true in the unrealistic heavy pion world, but it is not necessarily the case in our real world close to the chiral limit.</abstract>
+    </arXivRaw>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>
