@@ -1,0 +1,14 @@
+# ref [1] Daraghmi et al. 2025 — Companion sheet (M0-001)
+
+**Citation:** Eman Daraghmi, Lour Atwe, Areej Jaber. *A Comparative Study of PEGASUS, BART, and T5 for Text Summarization Across Diverse Datasets.* Future Internet 2025, 17(9), 389. DOI: 10.3390/fi17090389. Licence: **CC BY 4.0** (p. 1).
+
+1. **Problem.** Compare PEGASUS, BART and T5 variants for abstractive summarisation across long news, extreme single-sentence summarisation, and dialogue; assess accuracy/efficiency trade-offs (p. 1).
+2. **Method.** Fine-tune and evaluate PEGASUS-Large, BART-Large, T5-Small, T5-Base under controlled settings; ROUGE-1/2/L and training time; expert human evaluation of fluency, relevance, conciseness (pp. 1, 14–17).
+3. **Algorithms/models.** PEGASUS-Large, BART-Large (12 encoder/decoder layers, hidden 1024, 16 heads, 500k steps, batch 8000 in pre-training table), T5-Small, T5-Base (Tables 1–2, p. 6; Table 6, p. 14).
+4. **Math.** Standard seq2seq fine-tuning; ROUGE-N/L; significance testing noted in Table 7 caption (p. 15). No new formula.
+5. **Data.** CNN/DailyMail 286,817 train / 13,368 val / 11,487 test; XSum 204,045 / 11,332 / 11,334; Samsum 14,732 / 818 / 819 (Table 4, p. 10). Updated split 80/10/10 vs original (~6% test) in Table 7 (p. 15). Licence of datasets not re-verified here; paper CC BY 4.0.
+6. **Models/hyper-parameters.** Fine-tuning: epochs 1–3, batch 16–32, lr 2e-5, weight decay 0.01, warmup 200–500; trained on Colab L4 24GB (Table 6, p. 14). Token-length limits applied (p. 1).
+7. **Metrics.** ROUGE-1, ROUGE-2, ROUGE-L; training time; qualitative human evaluation (fluency, relevance, conciseness) (pp. 1, 14–17).
+8. **Headline results (exact, updated 80/10/10 split, Table 7, p. 15).** CNN/DailyMail: PEGASUS 35.21 / 14.92 / 25.87 (training 5 h 11 m), BART-Large 33.68 / 13.77 / 24.22 (3 h 39 m), T5-Small 30.48 / 12.12 / 22.97 (1 h 08 m), T5-Base 32.2 / 12.6 / 23.7 (2 h 23 m). XSum: PEGASUS 39.06 / 16.55 / 30.15, BART-Large 41.09 / 18.48 / 33.71, T5-Small 25.49 / 6.11 / 19.39, T5-Base 28.6 / 7.8 / 21.2. Samsum: PEGASUS 44.41 / 21.10 / 34.98, BART-Large 51.89 / 27.60 / 43.52, T5-Small 38.43 / 16.79 / 32.23, T5-Base 41.2 / 18.7 / 33.8. Original-split numbers also exist in Table 7; use updated split for this sheet.
+9. **Stated limitations.** Hardware constraints prevented evaluating T5-Large; limited datasets/domains and human-evaluation scope are discussed in §3.9 (p. 17). The comparison covers news/dialogue only, not scientific papers.
+10. **What we reuse / how M1/M3 differ.** Reuse: model comparison framing and headline result reference for Review II; training-time reporting; the three-model backbone choice. We differ by evaluating scientific papers (arXiv/PubMed/SciTLDR-style) with equal-budget fine-tuning, fixed seeds/splits, recent contamination-controlled test set, long-context baselines, and bootstrap CIs. No dataset files from this paper are needed.
