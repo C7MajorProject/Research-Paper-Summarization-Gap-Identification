@@ -42,7 +42,7 @@ All quotes were substring-checked against the local extracted paper texts on 202
 | 2 | LimitGen, Table 1, p. 4 | "Rely on limited datasets, which may hinder the generalizability and robustness" | Dataset | States limited datasets reduce generalizability/robustness. Reviewer checks Table 1 row "Limited Datasets". |
 | 3 | BAGELS, p. 1 | "authors often underreport limitations in their papers" | Evaluation | States a reporting/evaluation-practice limitation in scholarly communication. Reviewer checks abstract/introduction wording and accepts the reporting→Evaluation mapping (or records disagreement). |
 | 4 | LimitGen, p. 3 | "LLM-generated reviews often suffer from generic and paper-unspecific content" | Application | Identifies a practical limitation of using LLM-generated reviews in peer review. Reviewer checks paragraph 2.1 and accepts or remaps to Methodological. |
-| 5 | LimitGen, Limitations, p. 10 | "our work does not include non-textual inputs such as figures" | Future-Scope | Explicit out-of-scope limitation with a suggested future extension (multimodal inputs). Reviewer checks the Limitations section on p. 10. |
+| 5 | LimitGen, Limitations, p. 10 | "this study does not explore advanced RAG techniques" | Future-Scope | Explicit out-of-scope limitation followed by a suggested future direction (advanced retrieval methods). Reviewer checks the Limitations section on p. 10. |
 
 **Quote verification summary:** 5/5 exact quotes found verbatim in the local source texts; 5/5 quotes ≤15 words; 5/5 assigned to one of the prototype's five categories. This is a mapping example, not gold labels for M5.
 

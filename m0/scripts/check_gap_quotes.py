@@ -5,7 +5,6 @@ C:/Users/devir/AppData/Local/Temp/opencode/m0_pdfs.
 Run: python m0/scripts/check_gap_quotes.py
 """
 from pathlib import Path
-import re
 import sys
 
 BASE = Path("C:/Users/devir/AppData/Local/Temp/opencode/m0_pdfs")
@@ -14,7 +13,7 @@ QUOTES = [
     ("limitgen", 4, "Rely on limited datasets, which may hinder the generalizability and robustness"),
     ("bagels", 1, "authors often underreport limitations in their papers"),
     ("limitgen", 3, "LLM-generated reviews often suffer from generic and paper-unspecific content"),
-    ("limitgen", 10, "our work does not include non-textual inputs such as figures"),
+    ("limitgen", 10, "this study does not explore advanced RAG techniques"),
 ]
 
 def main() -> int:
