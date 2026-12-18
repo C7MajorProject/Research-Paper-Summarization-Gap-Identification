@@ -85,7 +85,7 @@ def _assert_same(actual: dict, expected: dict, tol: float = 1e-4) -> None:
         assert actual[key] == expected[key], f"{key} changed"
         assert len(actual[key]) <= 3  # documented top-3 cap (may be exceeded only via legacy bug)
     assert len(actual["identified_gaps"]) == len(expected["identified_gaps"]) <= 4
-    for a, e in zip(actual["identified_gaps"], expected["identified_gaps"]):
+    for a, e in zip(actual["identified_gaps"], expected["identified_gaps"], strict=False):
         assert a["statement"] == e["statement"]
         assert a["gap_category"] == e["gap_category"]
         assert a["recommendation"] == e["recommendation"]
@@ -104,7 +104,7 @@ def test_legacy_output_matches_golden(legacy_engine, tmp_path, name):
         assert isinstance(actual[key], list)
         assert actual[key] == golden[key], f"{name}: {key} differs from golden"
     assert len(actual["identified_gaps"]) == len(golden["identified_gaps"])
-    for a, e in zip(actual["identified_gaps"], golden["identified_gaps"]):
+    for a, e in zip(actual["identified_gaps"], golden["identified_gaps"], strict=False):
         assert a["statement"] == e["statement"]
         assert a["gap_category"] == e["gap_category"]
         assert a["recommendation"] == e["recommendation"]

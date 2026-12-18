@@ -10,3 +10,4 @@ Evidence lives under `results/<ID>/` unless a doc path is given.
 | M2-001 | TESTED | 2026-12-18 | results/M2-001/test_log.txt; docs/schemas/ | scaffold, settings, 25 Pydantic schemas, JSON-schema export, CI; 15 unit tests pass; pip install -e . OK |
 | M2-010 | TESTED | 2026-12-18 | results/M2-010/test_log.txt | PDF intake validate/store (NOT_PDF/TOO_LARGE/ENCRYPTED/CORRUPT/NOT_FOUND), atomic store, 13 tests pass |
 | M2-002 | TESTED | 2026-12-18 | results/M2-002/test_log.txt | legacy/gap_engine.py verbatim snapshot (+ pipeline/evaluate copies), golden JSON on 3 fixtures, 6 characterisation tests pass; findings in results/M2-002/observations.md |
+| M2-020 | TESTED | 2026-12-18 | results/M2-020/test_log.txt | heading normaliser (numbering strip, 51 parametrised cases) shared by parsers |
