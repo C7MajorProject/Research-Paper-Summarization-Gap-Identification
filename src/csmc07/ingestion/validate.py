@@ -29,7 +29,7 @@ def _inspect_pdf(data: bytes) -> tuple[bool, int, str | None]:
     """Return (ok, page_count, error). Uses PyMuPDF; catches all parse exceptions."""
     try:
         doc = fitz.open(stream=data, filetype="pdf")
-    except Exception as exc:  # corrupt / not a pdf
+    except Exception:  # corrupt / not a pdf
         return False, 0, "CORRUPT"
     try:
         if getattr(doc, "needs_pass", False):

@@ -9,3 +9,4 @@ Evidence lives under `results/<ID>/` unless a doc path is given.
 | INT-000 | IMPLEMENTED | 2026-12-18 | docs/PLAN_DELTAS.md; docs/EXISTING_IMPLEMENTATION_AUDIT.md | re-audit of main@1393098; plan copied to project-plan/ |
 | M2-001 | TESTED | 2026-12-18 | results/M2-001/test_log.txt; docs/schemas/ | scaffold, settings, 25 Pydantic schemas, JSON-schema export, CI; 15 unit tests pass; pip install -e . OK |
 | M2-010 | TESTED | 2026-12-18 | results/M2-010/test_log.txt | PDF intake validate/store (NOT_PDF/TOO_LARGE/ENCRYPTED/CORRUPT/NOT_FOUND), atomic store, 13 tests pass |
+| M2-002 | TESTED | 2026-12-18 | results/M2-002/test_log.txt | legacy/gap_engine.py verbatim snapshot (+ pipeline/evaluate copies), golden JSON on 3 fixtures, 6 characterisation tests pass; findings in results/M2-002/observations.md |
