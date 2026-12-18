@@ -1,6 +1,6 @@
 # BAGELS — Base-paper sheet (M0-001)
 
-**Citation:** Ibrahim Al Azher, Miftahul Jannat Mokarrama, Zhishuai Guo, Sagnik Ray Choudhury, Hamed Alhoori. *BAGELS: Benchmarking the Automated Generation and Extraction of Limitations from Scholarly Text.* Findings of EMNLP 2025; arXiv:2505.18207v2. Source PDF checked: arXiv v2 (local copy, not committed).
+**Citation:** Ibrahim Al Azher, Miftahul Jannat Mokarrama, Zhishuai Guo, Sagnik Ray Choudhury, Hamed Alhoori. *BAGELS: Benchmarking the Automated Generation and Extraction of Limitations from Scholarly Text.* Findings of EMNLP 2025, DOI 10.18653/v1/2025.findings-emnlp.1050; arXiv:2505.18207v2. Source PDF checked: arXiv v2 (local copy, not committed).
 
 1. **Problem.** Authors often under-report limitations and rely on hedging; automated extraction/generation of limitations from scholarly text is needed, with coverage and performance evaluation (pp. 1–2). The paper builds a full architecture for computational analysis of limitations.
 2. **Method.** Collect papers and limitation spans; extract author-mentioned and reviewer-mentioned limitations with an LLM; merge into limitation multigraphs; build a Retrieval-Augmented Generation (RAG) generator using cited-by, cited-in and semantically similar papers; evaluate with coverage metrics (CGT, CLLM, P, R, F1) plus ROUGE/BLEU/BERTScore/Jaccard/Cosine and a meta-evaluation (pp. 1–3, 5–9).
