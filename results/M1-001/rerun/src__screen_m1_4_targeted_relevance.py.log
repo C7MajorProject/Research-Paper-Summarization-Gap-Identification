@@ -1,0 +1,124 @@
+script: src/screen_m1_4_targeted_relevance.py
+ran_at_utc: 2026-12-18T18:22:40.085110+00:00
+argv: python src/screen_m1_4_targeted_relevance.py
+exit_code: 0
+timed_out: False
+duration_s: 0.458
+--- stdout ---
+======================================================================
+M1.4 TARGETED PAPER RELEVANCE SCREENING
+======================================================================
+
+SCREENING SUMMARY
+----------------------------------------------------------------------
+Total targeted papers: 200
+HIGH relevance: 60
+MEDIUM relevance: 123
+LOW relevance: 17
+
+TOP 15 CANDIDATES FOR MANUAL REVIEW
+----------------------------------------------------------------------
+
+1. SciLitBench: Benchmark and Design Principles for LLM-Powered Systematic Literature Reviews
+   arXiv ID: 2609.05505
+   Score: 5 / 6
+   Level: HIGH
+   Matched groups: scientific_literature; limitations_and_gaps; retrieval_and_multi_document; transformers_and_language_models; evaluation_and_benchmarking
+
+2. Sci-Surf: Navigating Scientific Literature Discovery through Human Feedback and Intelligent Summarization
+   arXiv ID: 2608.11973
+   Score: 5 / 6
+   Level: HIGH
+   Matched groups: summarization; scientific_literature; retrieval_and_multi_document; transformers_and_language_models; evaluation_and_benchmarking
+
+3. Leveraging Large Language Models for Systematic Literature Review of Disease Spread Models
+   arXiv ID: 2608.26150
+   Score: 5 / 6
+   Level: HIGH
+   Matched groups: scientific_literature; limitations_and_gaps; retrieval_and_multi_document; transformers_and_language_models; evaluation_and_benchmarking
+
+4. A Multi-Model Metric-based Selection Framework for Abstractive Text summarization
+   arXiv ID: 2606.05494
+   Score: 5 / 6
+   Level: HIGH
+   Matched groups: summarization; limitations_and_gaps; retrieval_and_multi_document; transformers_and_language_models; evaluation_and_benchmarking
+
+5. Ten Headache Specialists versus Artificial Intelligence for Clinical Literature Summarization: A Critical Evaluation and Comparison
+   arXiv ID: 2606.05436
+   Score: 5 / 6
+   Level: HIGH
+   Matched groups: summarization; scientific_literature; retrieval_and_multi_document; transformers_and_language_models; evaluation_and_benchmarking
+
+6. A Training-Free Mixture-of-Agents Framework for Multi-Document Summarization using LLMs and Knowledge Graphs
+   arXiv ID: 2606.03867
+   Score: 5 / 6
+   Level: HIGH
+   Matched groups: summarization; limitations_and_gaps; retrieval_and_multi_document; transformers_and_language_models; evaluation_and_benchmarking
+
+7. Prompt-Driven Code Summarization: A Systematic Literature Review
+   arXiv ID: 2604.15385
+   Score: 5 / 6
+   Level: HIGH
+   Matched groups: summarization; scientific_literature; retrieval_and_multi_document; transformers_and_language_models; evaluation_and_benchmarking
+
+8. PaperScope: A Multi-Modal Multi-Document Benchmark for Agentic Deep Research Across Massive Scientific Papers
+   arXiv ID: 2604.11307
+   Score: 5 / 6
+   Level: HIGH
+   Matched groups: summarization; scientific_literature; retrieval_and_multi_document; transformers_and_language_models; evaluation_and_benchmarking
+
+9. VILLA: Versatile Information Retrieval From Scientific Literature Using Large LAnguage Models
+   arXiv ID: 2603.23849
+   Score: 5 / 6
+   Level: HIGH
+   Matched groups: scientific_literature; limitations_and_gaps; retrieval_and_multi_document; transformers_and_language_models; evaluation_and_benchmarking
+
+10. FactSim: Fact-Checking for Opinion Summarization
+   arXiv ID: 2602.08709
+   Score: 5 / 6
+   Level: HIGH
+   Matched groups: summarization; limitations_and_gaps; retrieval_and_multi_document; transformers_and_language_models; evaluation_and_benchmarking
+
+11. Disco-RAG: Discourse-Aware Retrieval-Augmented Generation
+   arXiv ID: 2601.04377
+   Score: 5 / 6
+   Level: HIGH
+   Matched groups: summarization; limitations_and_gaps; retrieval_and_multi_document; transformers_and_language_models; evaluation_and_benchmarking
+
+12. Cross Lingual Abstractive Summarization for Marathi
+   arXiv ID: 2610.38267
+   Score: 4 / 6
+   Level: HIGH
+   Matched groups: summarization; retrieval_and_multi_document; transformers_and_language_models; evaluation_and_benchmarking
+
+13. Evaluating Large Language Models for Multilingual Abstractive Summarization: A Comprehensive Study of English and Bengali
+   arXiv ID: 2610.19003
+   Score: 4 / 6
+   Level: HIGH
+   Matched groups: summarization; limitations_and_gaps; transformers_and_language_models; evaluation_and_benchmarking
+
+14. A Comparative Study of Evaluation Metrics for Long-Document Financial Narrative Summarization with Transformers
+   arXiv ID: 2610.09529
+   Score: 4 / 6
+   Level: HIGH
+   Matched groups: summarization; retrieval_and_multi_document; transformers_and_language_models; evaluation_and_benchmarking
+
+15. FootprintRAG: Visual Analytics for Evidence Context Refinement in RAG-based Scientific Literature Exploration
+   arXiv ID: 2609.19601
+   Score: 4 / 6
+   Level: HIGH
+   Matched groups: summarization; scientific_literature; retrieval_and_multi_document; transformers_and_language_models
+
+Output saved:
+C:\Users\devir\AppData\Local\Temp\m1_audit_xtx67n5r\Gnana Prasuna\reference\m1_4_targeted_relevance_screening.csv
+
+IMPORTANT:
+- Keyword matching is preliminary screening only.
+- HIGH does not mean the paper is approved.
+- Every selected paper requires manual abstract review.
+- No paper has been approved or excluded by this script.
+
+--- stderr ---
+
+--- file changes vs original (isolated copy) ---
+(no files changed)

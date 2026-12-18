@@ -1,0 +1,24 @@
+script: src/classify_pubmed_licenses.py
+ran_at_utc: 2026-12-18T18:22:34.934231+00:00
+argv: python src/classify_pubmed_licenses.py
+exit_code: 0
+timed_out: False
+duration_s: 0.295
+--- stdout ---
+
+PUBMED LICENCE CLASSIFICATION
+=======================================================
+Records classified: 5
+All five records remain pending_review.
+Original rights statements preserved.
+File: reference\batch_license_results.csv
+
+--- stderr ---
+
+--- file changes vs original (isolated copy) ---
+CHANGED: reference/batch_license_results.csv (orig 11 lines, rerun 11 lines; first differences:
+  line 7: - 'PMC3872579,PubMed,To assess the effects of nutritional intervention based on advocacy approach on malnutrition status among school-aged children in Shiraz,"Copy' / + 'PMC3872579,PubMed,To assess the effects of nutritional intervention based on advocacy approach on malnutrition status among school-aged children in Shiraz,"Copy'
+  line 8: - 'PMC3770628,PubMed,Intravenous iron monotherapy for the treatment of non-iron-deficiency anemia in cancer patients undergoing chemotherapy: a pilot study,"© 2013' / + 'PMC3770628,PubMed,Intravenous iron monotherapy for the treatment of non-iron-deficiency anemia in cancer patients undergoing chemotherapy: a pilot study,"© 2013'
+  line 9: - 'PMC5330001,PubMed,Severe Tardive Dystonia on Low Dose Short Duration Exposure to Atypical Antipsychotics: Factors Explored,"Copyright: © 2017 Indian Journal of ' / + 'PMC5330001,PubMed,Severe Tardive Dystonia on Low Dose Short Duration Exposure to Atypical Antipsychotics: Factors Explored,"Copyright: © 2017 Indian Journal of '
+  line 10: - 'PMC4386667,PubMed,Immune Signaling and Antimicrobial Peptide Expression in Lepidoptera,"© 2013 by the authors; licensee MDPI, Basel, Switzerland. This article i' / + 'PMC4386667,PubMed,Immune Signaling and Antimicrobial Peptide Expression in Lepidoptera,"© 2013 by the authors; licensee MDPI, Basel, Switzerland. This article i'
+  line 11: - 'PMC4307954,PubMed,Cough syncope in a 43-year-old woman with glomus jugulare tumor(),© 2014 The Authors This is an open access article under the CC BY-NC-ND lice' / + 'PMC4307954,PubMed,Cough syncope in a 43-year-old woman with glomus jugulare tumor(),© 2014 The Authors This is an open access article under the CC BY-NC-ND lice')

@@ -1,0 +1,86 @@
+script: src/compare_m1_4_collections.py
+ran_at_utc: 2026-12-18T18:22:35.334352+00:00
+argv: python src/compare_m1_4_collections.py
+exit_code: 0
+timed_out: False
+duration_s: 0.352
+--- stdout ---
+======================================================================
+M1.4 BROAD AND TARGETED COLLECTION COMPARISON
+======================================================================
+
+1. COLLECTION SIZES
+Broad collection: 200
+Targeted collection: 200
+
+2. DUPLICATE CHECK WITHIN TARGETED COLLECTION
+Unique targeted IDs: 200
+Duplicate ID count: 0
+
+3. OVERLAP BETWEEN COLLECTIONS
+Common paper IDs: 0
+Targeted-only unique IDs: 200
+
+First five overlapping papers:
+
+4. TARGETED PUBLICATION DATE VALIDATION
+Within selected date range: 200
+Outside or invalid dates: 0
+
+5. TARGET CATEGORY VALIDATION
+Papers with target categories: 200
+Papers without target categories: 0
+
+6. METADATA COMPLETENESS
+Missing IDs: 0
+Missing titles: 0
+Missing abstracts: 0
+
+7. TARGETED PRIMARY CATEGORY DISTRIBUTION
+cs.CL: 100
+cs.AI: 31
+cs.IR: 25
+cs.CV: 9
+cs.SE: 7
+cs.DL: 5
+cs.LG: 4
+cs.CY: 3
+cs.CR: 2
+stat.ME: 2
+cs.HC: 2
+cs.GR: 1
+q-fin.GN: 1
+cs.SD: 1
+astro-ph.IM: 1
+cs.AR: 1
+cs.RO: 1
+cs.DC: 1
+cs.GL: 1
+cs.DS: 1
+q-bio.QM: 1
+
+8. MOST COMMON CATEGORY TAGS
+cs.AI: 125
+cs.CL: 118
+cs.IR: 42
+cs.LG: 30
+cs.CV: 13
+cs.SE: 9
+cs.HC: 8
+cs.DL: 7
+cs.CY: 5
+cs.MM: 4
+
+Overlap report saved:
+C:\Users\devir\AppData\Local\Temp\m1_audit_u5j85nvu\Gnana Prasuna\reference\m1_4_collection_overlap.csv
+
+IMPORTANT:
+No original collection has been modified.
+No papers have been approved or excluded.
+
+M1.4 COLLECTION COMPARISON COMPLETED
+
+--- stderr ---
+
+--- file changes vs original (isolated copy) ---
+(no files changed)

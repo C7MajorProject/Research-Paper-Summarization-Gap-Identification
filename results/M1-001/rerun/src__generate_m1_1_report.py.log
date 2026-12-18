@@ -1,0 +1,21 @@
+script: src/generate_m1_1_report.py
+ran_at_utc: 2026-12-18T18:22:38.032674+00:00
+argv: python src/generate_m1_1_report.py
+exit_code: 0
+timed_out: False
+duration_s: 0.232
+--- stdout ---
+
+M1.1 CONSOLIDATED REPORT GENERATED
+=======================================================
+Total pilot records: 10
+arXiv: 5
+PubMed: 5
+Report: reference\M1_1_DATASET_AND_LICENSING_REPORT.md
+Final permission decisions: pending
+Report generation completed.
+
+--- stderr ---
+
+--- file changes vs original (isolated copy) ---
+IDENTICAL after normalising dates: reference/M1_1_DATASET_AND_LICENSING_REPORT.md

@@ -1,0 +1,160 @@
+script: src/create_m1_4_manual_review_shortlist.py
+ran_at_utc: 2026-12-18T18:22:37.090268+00:00
+argv: python src/create_m1_4_manual_review_shortlist.py
+exit_code: 0
+timed_out: False
+duration_s: 0.310
+--- stdout ---
+======================================================================
+M1.4 MANUAL REVIEW SHORTLIST
+======================================================================
+
+SCREENING COUNTS
+----------------------------------------------------------------------
+All targeted papers: 200
+HIGH-relevance papers: 60
+Shortlisted for manual review: 30
+
+SHORTLIST
+----------------------------------------------------------------------
+
+1. SciLitBench: Benchmark and Design Principles for LLM-Powered Systematic Literature Reviews
+   arXiv ID: 2609.05505
+   Score: 5 / 6
+
+2. Sci-Surf: Navigating Scientific Literature Discovery through Human Feedback and Intelligent Summarization
+   arXiv ID: 2608.11973
+   Score: 5 / 6
+
+3. Leveraging Large Language Models for Systematic Literature Review of Disease Spread Models
+   arXiv ID: 2608.26150
+   Score: 5 / 6
+
+4. A Multi-Model Metric-based Selection Framework for Abstractive Text summarization
+   arXiv ID: 2606.05494
+   Score: 5 / 6
+
+5. Ten Headache Specialists versus Artificial Intelligence for Clinical Literature Summarization: A Critical Evaluation and Comparison
+   arXiv ID: 2606.05436
+   Score: 5 / 6
+
+6. A Training-Free Mixture-of-Agents Framework for Multi-Document Summarization using LLMs and Knowledge Graphs
+   arXiv ID: 2606.03867
+   Score: 5 / 6
+
+7. Prompt-Driven Code Summarization: A Systematic Literature Review
+   arXiv ID: 2604.15385
+   Score: 5 / 6
+
+8. PaperScope: A Multi-Modal Multi-Document Benchmark for Agentic Deep Research Across Massive Scientific Papers
+   arXiv ID: 2604.11307
+   Score: 5 / 6
+
+9. VILLA: Versatile Information Retrieval From Scientific Literature Using Large LAnguage Models
+   arXiv ID: 2603.23849
+   Score: 5 / 6
+
+10. FactSim: Fact-Checking for Opinion Summarization
+   arXiv ID: 2602.08709
+   Score: 5 / 6
+
+11. Disco-RAG: Discourse-Aware Retrieval-Augmented Generation
+   arXiv ID: 2601.04377
+   Score: 5 / 6
+
+12. Cross Lingual Abstractive Summarization for Marathi
+   arXiv ID: 2610.38267
+   Score: 4 / 6
+
+13. Evaluating Large Language Models for Multilingual Abstractive Summarization: A Comprehensive Study of English and Bengali
+   arXiv ID: 2610.19003
+   Score: 4 / 6
+
+14. A Comparative Study of Evaluation Metrics for Long-Document Financial Narrative Summarization with Transformers
+   arXiv ID: 2610.09529
+   Score: 4 / 6
+
+15. FootprintRAG: Visual Analytics for Evidence Context Refinement in RAG-based Scientific Literature Exploration
+   arXiv ID: 2609.19601
+   Score: 4 / 6
+
+16. Extracting ontology-compliant knowledge from scientific text describing irradiated materials using large language models
+   arXiv ID: 2609.17291
+   Score: 4 / 6
+
+17. Checkpoints Are Not Enough: Trust Calibration in CoSLR, a Human-AI System for Systematic Literature Reviews
+   arXiv ID: 2609.22248
+   Score: 4 / 6
+
+18. SGD-KV: Summarization Guided KV Cache Compression
+   arXiv ID: 2609.03235
+   Score: 4 / 6
+
+19. Systematic Literature Review of Machine Learning Models and Applications for Text Recognition
+   arXiv ID: 2608.26500
+   Score: 4 / 6
+
+20. DeepWeaver: Bridging the Evidence Synthesis Gap in Open-Ended Question Answering
+   arXiv ID: 2608.18988
+   Score: 4 / 6
+
+21. HERMES: a multi-agent framework for structured knowledge extraction from ultra-long documents in geoscience
+   arXiv ID: 2608.14055
+   Score: 4 / 6
+
+22. Physics-Informed Machine Learning in Prognostics and Health Management: A Systematic Literature Review
+   arXiv ID: 2608.10047
+   Score: 4 / 6
+
+23. Artificial Intelligence Can Match Domain Experts in Evidence Extraction and Critical Appraisal of Microbial Oncogenesis Research Publications
+   arXiv ID: 2608.07250
+   Score: 4 / 6
+
+24. MMLDSum-LLM: Multimodal Long-Document Summarization with Visual-Alignment and Keyword-Aware
+   arXiv ID: 2607.28006
+   Score: 4 / 6
+
+25. XL-DocBench: Benchmarking Evidence-Grounded Extra-Long Document Understanding
+   arXiv ID: 2608.00036
+   Score: 4 / 6
+
+26. LLM Safety Alignment in Low-Resource Languages: A Systematic Literature Review
+   arXiv ID: 2608.14626
+   Score: 4 / 6
+
+27. Cost-efficient generative AI summarization for scalable automated essay scoring in educational assessment
+   arXiv ID: 2607.15829
+   Score: 4 / 6
+
+28. AI in Cyberpsychology: A systematic literature review of Cybersecurity enhancement by using AI for analyzing psychology of Victims, Attackers, and Defenders
+   arXiv ID: 2607.13123
+   Score: 4 / 6
+
+29. Multimodal Hybrid Retrieval-Augmented Generation for Scientific Document Understanding using Open-Source SLMs
+   arXiv ID: 2607.24799
+   Score: 4 / 6
+
+30. LLMs for Academic Workflows: An Evaluation of Literature Reviews Generated with Short and Long Context Windows of LLMs
+   arXiv ID: 2608.26145
+   Score: 4 / 6
+
+Output saved:
+C:\Users\devir\AppData\Local\Temp\m1_audit_02ghpxbh\Gnana Prasuna\reference\m1_4_manual_review_shortlist.csv
+
+IMPORTANT:
+This is only a manual-review shortlist.
+No paper is approved for the final test set.
+Licence verification remains pending.
+
+--- stderr ---
+
+--- file changes vs original (isolated copy) ---
+CHANGED: reference/m1_4_manual_review_shortlist.csv (orig 31 lines, rerun 31 lines; first differences:
+  line 2: - '2609.05505,2609.05505v1,SciLitBench: Benchmark and Design Principles for LLM-Powered Systematic Literature Reviews,2026-08-29T00:04:34Z,cs.AI,5,scientific_liter' / + '2609.05505,2609.05505v1,SciLitBench: Benchmark and Design Principles for LLM-Powered Systematic Literature Reviews,2026-08-29T00:04:34Z,cs.AI,5,scientific_liter'
+  line 3: - '2608.11973,2608.11973v2,Sci-Surf: Navigating Scientific Literature Discovery through Human Feedback and Intelligent Summarization,2026-08-12T12:02:17Z,cs.IR,5,s' / + '2608.11973,2608.11973v2,Sci-Surf: Navigating Scientific Literature Discovery through Human Feedback and Intelligent Summarization,2026-08-12T12:02:17Z,cs.IR,5,s'
+  line 4: - '2608.26150,2608.26150v1,Leveraging Large Language Models for Systematic Literature Review of Disease Spread Models,2026-07-01T15:15:16Z,cs.AI,5,scientific_liter' / + '2608.26150,2608.26150v1,Leveraging Large Language Models for Systematic Literature Review of Disease Spread Models,2026-07-01T15:15:16Z,cs.AI,5,scientific_liter'
+  line 5: - '2606.05494,2606.05494v4,A Multi-Model Metric-based Selection Framework for Abstractive Text summarization,2026-06-03T22:34:40Z,cs.CL,5,summarization; limitation' / + '2606.05494,2606.05494v4,A Multi-Model Metric-based Selection Framework for Abstractive Text summarization,2026-06-03T22:34:40Z,cs.CL,5,summarization; limitation'
+  line 6: - '2606.05436,2606.05436v1,Ten Headache Specialists versus Artificial Intelligence for Clinical Literature Summarization: A Critical Evaluation and Comparison,2026' / + '2606.05436,2606.05436v1,Ten Headache Specialists versus Artificial Intelligence for Clinical Literature Summarization: A Critical Evaluation and Comparison,2026'
+  line 7: - '2606.03867,2606.03867v2,A Training-Free Mixture-of-Agents Framework for Multi-Document Summarization using LLMs and Knowledge Graphs,2026-06-02T16:39:07Z,cs.CL,' / + '2606.03867,2606.03867v2,A Training-Free Mixture-of-Agents Framework for Multi-Document Summarization using LLMs and Knowledge Graphs,2026-06-02T16:39:07Z,cs.CL,'
+  line 8: - '2604.15385,2604.15385v1,Prompt-Driven Code Summarization: A Systematic Literature Review,2026-04-16T03:25:28Z,cs.SE,5,summarization; scientific_literature; retr' / + '2604.15385,2604.15385v1,Prompt-Driven Code Summarization: A Systematic Literature Review,2026-04-16T03:25:28Z,cs.SE,5,summarization; scientific_literature; retr'
+  line 9: - '2604.11307,2604.11307v1,PaperScope: A Multi-Modal Multi-Document Benchmark for Agentic Deep Research Across Massive Scientific Papers,2026-04-13T11:07:08Z,cs.AI' / + '2604.11307,2604.11307v1,PaperScope: A Multi-Modal Multi-Document Benchmark for Agentic Deep Research Across Massive Scientific Papers,2026-04-13T11:07:08Z,cs.AI')

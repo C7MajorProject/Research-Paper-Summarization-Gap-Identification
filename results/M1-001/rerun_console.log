@@ -1,0 +1,23 @@
+[RERUN] src/classify_pubmed_licenses.py: exit=0 0.295s diffs=1
+[RERUN] src/compare_m1_4_collections.py: exit=0 0.352s diffs=0
+[RERUN] src/create_bagels_report.py: exit=0 0.29s diffs=1
+[RERUN] src/create_license_registry.py: exit=0 0.308s diffs=0
+[RERUN] src/create_limitgen_report.py: exit=0 0.297s diffs=0
+[RERUN] src/create_m1_3_selection_matrix.py: exit=0 0.291s diffs=1
+[RERUN] src/create_m1_4_manual_review_shortlist.py: exit=0 0.31s diffs=1
+[RERUN] src/create_m1_4_screening_report.py: exit=0 0.285s diffs=1
+[RERUN] src/create_pubmed_compatibility_review.py: exit=0 0.272s diffs=1
+[RERUN] src/generate_m1_1_report.py: exit=0 0.232s diffs=1
+[RERUN] src/generate_pubmed_license_report.py: exit=0 0.253s diffs=1
+[RERUN] src/inspect_arxivraw_xml.py: exit=0 0.263s diffs=0
+[RERUN] src/inspect_pubmed_license_results.py: exit=0 0.247s diffs=0
+[RERUN] src/screen_m1_4_relevance.py: exit=0 0.522s diffs=0
+[RERUN] src/screen_m1_4_targeted_relevance.py: exit=0 0.458s diffs=0
+[RERUN] src/update_legacy_arxiv_review.py: exit=0 0.397s diffs=0
+[RERUN] src/update_pubmed_3770628_review.py: exit=0 0.359s diffs=0
+[RERUN] src/update_remaining_pubmed_evidence.py: exit=0 0.39s diffs=0
+[RERUN] src/validate_m1_4_candidates.py: exit=0 0.443s diffs=0
+[RERUN] src/verify_complete_license_audit.py: exit=0 0.397s diffs=0
+[RERUN] src/verify_license_registry.py: exit=0 0.406s diffs=0
+[RERUN] test.py: exit=0 0.364s diffs=0
+inventory=80 scripts=49 rerun=22 not_rerun=27
