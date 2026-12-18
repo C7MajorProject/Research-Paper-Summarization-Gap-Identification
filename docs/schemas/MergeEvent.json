@@ -1,0 +1,25 @@
+{
+  "properties": {
+    "kept_id": {
+      "title": "Kept Id",
+      "type": "string"
+    },
+    "merged_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Merged Ids",
+      "type": "array"
+    },
+    "reason": {
+      "title": "Reason",
+      "type": "string"
+    }
+  },
+  "required": [
+    "kept_id",
+    "reason"
+  ],
+  "title": "MergeEvent",
+  "type": "object"
+}

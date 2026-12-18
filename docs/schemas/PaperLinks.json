@@ -1,0 +1,337 @@
+{
+  "$defs": {
+    "Author": {
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "affiliation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Affiliation"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "Author",
+      "type": "object"
+    },
+    "LinkedPaper": {
+      "properties": {
+        "record": {
+          "$ref": "#/$defs/PaperRecord"
+        },
+        "source": {
+          "enum": [
+            "s2",
+            "parsed",
+            "both"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "parsed_ref_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parsed Ref Id"
+        },
+        "is_influential": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Is Influential"
+        },
+        "contexts": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Contexts",
+          "type": "array"
+        }
+      },
+      "required": [
+        "record",
+        "source"
+      ],
+      "title": "LinkedPaper",
+      "type": "object"
+    },
+    "PaperRecord": {
+      "properties": {
+        "paper_id": {
+          "pattern": "^p_[0-9a-f]{12}$",
+          "title": "Paper Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "authors": {
+          "items": {
+            "$ref": "#/$defs/Author"
+          },
+          "title": "Authors",
+          "type": "array"
+        },
+        "abstract": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Abstract"
+        },
+        "year": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Year"
+        },
+        "venue": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Venue"
+        },
+        "doi": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Doi"
+        },
+        "arxiv_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Arxiv Id"
+        },
+        "s2_paper_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "S2 Paper Id"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url"
+        },
+        "pdf_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pdf Url"
+        },
+        "citation_count": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Citation Count"
+        },
+        "provider": {
+          "title": "Provider",
+          "type": "string"
+        },
+        "retrieved_at": {
+          "format": "date-time",
+          "title": "Retrieved At",
+          "type": "string"
+        },
+        "merged_from": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Merged From",
+          "type": "array"
+        },
+        "publication_date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Publication Date"
+        },
+        "schema_version": {
+          "default": "1",
+          "title": "Schema Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "paper_id",
+        "title",
+        "provider",
+        "retrieved_at"
+      ],
+      "title": "PaperRecord",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "paper_id": {
+      "pattern": "^p_[0-9a-f]{12}$",
+      "title": "Paper Id",
+      "type": "string"
+    },
+    "s2_paper_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "S2 Paper Id"
+    },
+    "status": {
+      "enum": [
+        "OK",
+        "UNRESOLVED",
+        "ERROR"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "matched_by": {
+      "default": "none",
+      "enum": [
+        "doi",
+        "arxiv",
+        "title",
+        "none"
+      ],
+      "title": "Matched By",
+      "type": "string"
+    },
+    "references": {
+      "items": {
+        "$ref": "#/$defs/LinkedPaper"
+      },
+      "title": "References",
+      "type": "array"
+    },
+    "citations": {
+      "items": {
+        "$ref": "#/$defs/LinkedPaper"
+      },
+      "title": "Citations",
+      "type": "array"
+    },
+    "n_parsed_refs": {
+      "default": 0,
+      "title": "N Parsed Refs",
+      "type": "integer"
+    },
+    "n_matched_refs": {
+      "default": 0,
+      "title": "N Matched Refs",
+      "type": "integer"
+    },
+    "retrieved_at": {
+      "format": "date-time",
+      "title": "Retrieved At",
+      "type": "string"
+    },
+    "truncated": {
+      "default": false,
+      "title": "Truncated",
+      "type": "boolean"
+    },
+    "schema_version": {
+      "default": "1",
+      "title": "Schema Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "paper_id",
+    "status",
+    "retrieved_at"
+  ],
+  "title": "PaperLinks",
+  "type": "object"
+}
