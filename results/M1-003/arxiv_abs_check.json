@@ -1,0 +1,308 @@
+{
+  "task": "M1-003",
+  "source_shortlist": "C:/Users/devir/OneDrive/Documents/pulakesi/college project/Project By Team/Research-Paper-Summarization-Gap-Identification/Gnana Prasuna/reference/m1_4_manual_review_shortlist.csv",
+  "generated_utc": "2026-12-18T18:40:09.311232+00:00",
+  "row_count": 30,
+  "records": [
+    {
+      "arxiv_id": "2609.05505",
+      "title": "SciLitBench: Benchmark and Design Principles for LLM-Powered Systematic Literature Reviews",
+      "evidence_url": "https://arxiv.org/abs/2609.05505",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:38:12.964519+00:00"
+    },
+    {
+      "arxiv_id": "2608.11973",
+      "title": "Sci-Surf: Navigating Scientific Literature Discovery through Human Feedback and Intelligent Summarization",
+      "evidence_url": "https://arxiv.org/abs/2608.11973",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:38:16.884686+00:00"
+    },
+    {
+      "arxiv_id": "2608.26150",
+      "title": "Leveraging Large Language Models for Systematic Literature Review of Disease Spread Models",
+      "evidence_url": "https://arxiv.org/abs/2608.26150",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:38:21.084740+00:00"
+    },
+    {
+      "arxiv_id": "2606.05494",
+      "title": "A Multi-Model Metric-based Selection Framework for Abstractive Text summarization",
+      "evidence_url": "https://arxiv.org/abs/2606.05494",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/4.0/",
+      "licence_found": "CC BY-SA 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:38:25.115015+00:00"
+    },
+    {
+      "arxiv_id": "2606.05436",
+      "title": "Ten Headache Specialists versus Artificial Intelligence for Clinical Literature Summarization: A Critical Evaluation and Comparison",
+      "evidence_url": "https://arxiv.org/abs/2606.05436",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:38:29.120057+00:00"
+    },
+    {
+      "arxiv_id": "2606.03867",
+      "title": "A Training-Free Mixture-of-Agents Framework for Multi-Document Summarization using LLMs and Knowledge Graphs",
+      "evidence_url": "https://arxiv.org/abs/2606.03867",
+      "licence_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "licence_found": "arXiv non-exclusive distribution 1.0",
+      "status": "RESTRICTED",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:38:33.516164+00:00"
+    },
+    {
+      "arxiv_id": "2604.15385",
+      "title": "Prompt-Driven Code Summarization: A Systematic Literature Review",
+      "evidence_url": "https://arxiv.org/abs/2604.15385",
+      "licence_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "licence_found": "arXiv non-exclusive distribution 1.0",
+      "status": "RESTRICTED",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:38:37.521886+00:00"
+    },
+    {
+      "arxiv_id": "2604.11307",
+      "title": "PaperScope: A Multi-Modal Multi-Document Benchmark for Agentic Deep Research Across Massive Scientific Papers",
+      "evidence_url": "https://arxiv.org/abs/2604.11307",
+      "licence_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "licence_found": "CC BY-NC-SA 4.0",
+      "status": "RESTRICTED",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:38:41.447148+00:00"
+    },
+    {
+      "arxiv_id": "2603.23849",
+      "title": "VILLA: Versatile Information Retrieval From Scientific Literature Using Large LAnguage Models",
+      "evidence_url": "https://arxiv.org/abs/2603.23849",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:38:45.439181+00:00"
+    },
+    {
+      "arxiv_id": "2602.08709",
+      "title": "FactSim: Fact-Checking for Opinion Summarization",
+      "evidence_url": "https://arxiv.org/abs/2602.08709",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/4.0/",
+      "licence_found": "CC BY-SA 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:38:49.396514+00:00"
+    },
+    {
+      "arxiv_id": "2601.04377",
+      "title": "Disco-RAG: Discourse-Aware Retrieval-Augmented Generation",
+      "evidence_url": "https://arxiv.org/abs/2601.04377",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:38:53.348156+00:00"
+    },
+    {
+      "arxiv_id": "2610.38267",
+      "title": "Cross Lingual Abstractive Summarization for Marathi",
+      "evidence_url": "https://arxiv.org/abs/2610.38267",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:38:57.326370+00:00"
+    },
+    {
+      "arxiv_id": "2610.19003",
+      "title": "Evaluating Large Language Models for Multilingual Abstractive Summarization: A Comprehensive Study of English and Bengali",
+      "evidence_url": "https://arxiv.org/abs/2610.19003",
+      "licence_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "licence_found": "CC BY-NC-SA 4.0",
+      "status": "RESTRICTED",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:39:01.265814+00:00"
+    },
+    {
+      "arxiv_id": "2610.09529",
+      "title": "A Comparative Study of Evaluation Metrics for Long-Document Financial Narrative Summarization with Transformers",
+      "evidence_url": "https://arxiv.org/abs/2610.09529",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:39:05.218600+00:00"
+    },
+    {
+      "arxiv_id": "2609.19601",
+      "title": "FootprintRAG: Visual Analytics for Evidence Context Refinement in RAG-based Scientific Literature Exploration",
+      "evidence_url": "https://arxiv.org/abs/2609.19601",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:39:09.207474+00:00"
+    },
+    {
+      "arxiv_id": "2609.17291",
+      "title": "Extracting ontology-compliant knowledge from scientific text describing irradiated materials using large language models",
+      "evidence_url": "https://arxiv.org/abs/2609.17291",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:39:12.929993+00:00"
+    },
+    {
+      "arxiv_id": "2609.22248",
+      "title": "Checkpoints Are Not Enough: Trust Calibration in CoSLR, a Human-AI System for Systematic Literature Reviews",
+      "evidence_url": "https://arxiv.org/abs/2609.22248",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:39:16.720013+00:00"
+    },
+    {
+      "arxiv_id": "2609.03235",
+      "title": "SGD-KV: Summarization Guided KV Cache Compression",
+      "evidence_url": "https://arxiv.org/abs/2609.03235",
+      "licence_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "licence_found": "arXiv non-exclusive distribution 1.0",
+      "status": "RESTRICTED",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:39:21.320855+00:00"
+    },
+    {
+      "arxiv_id": "2608.26500",
+      "title": "Systematic Literature Review of Machine Learning Models and Applications for Text Recognition",
+      "evidence_url": "https://arxiv.org/abs/2608.26500",
+      "licence_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "licence_found": "CC BY-NC-ND 4.0",
+      "status": "RESTRICTED",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:39:25.357295+00:00"
+    },
+    {
+      "arxiv_id": "2608.18988",
+      "title": "DeepWeaver: Bridging the Evidence Synthesis Gap in Open-Ended Question Answering",
+      "evidence_url": "https://arxiv.org/abs/2608.18988",
+      "licence_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "licence_found": "CC BY-NC-SA 4.0",
+      "status": "RESTRICTED",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:39:29.324684+00:00"
+    },
+    {
+      "arxiv_id": "2608.14055",
+      "title": "HERMES: a multi-agent framework for structured knowledge extraction from ultra-long documents in geoscience",
+      "evidence_url": "https://arxiv.org/abs/2608.14055",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:39:33.521959+00:00"
+    },
+    {
+      "arxiv_id": "2608.10047",
+      "title": "Physics-Informed Machine Learning in Prognostics and Health Management: A Systematic Literature Review",
+      "evidence_url": "https://arxiv.org/abs/2608.10047",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:39:37.765739+00:00"
+    },
+    {
+      "arxiv_id": "2608.07250",
+      "title": "Artificial Intelligence Can Match Domain Experts in Evidence Extraction and Critical Appraisal of Microbial Oncogenesis Research Publications",
+      "evidence_url": "https://arxiv.org/abs/2608.07250",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:39:41.775683+00:00"
+    },
+    {
+      "arxiv_id": "2607.28006",
+      "title": "MMLDSum-LLM: Multimodal Long-Document Summarization with Visual-Alignment and Keyword-Aware",
+      "evidence_url": "https://arxiv.org/abs/2607.28006",
+      "licence_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "licence_found": "arXiv non-exclusive distribution 1.0",
+      "status": "RESTRICTED",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:39:45.722230+00:00"
+    },
+    {
+      "arxiv_id": "2608.00036",
+      "title": "XL-DocBench: Benchmarking Evidence-Grounded Extra-Long Document Understanding",
+      "evidence_url": "https://arxiv.org/abs/2608.00036",
+      "licence_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "licence_found": "arXiv non-exclusive distribution 1.0",
+      "status": "RESTRICTED",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:39:49.651264+00:00"
+    },
+    {
+      "arxiv_id": "2608.14626",
+      "title": "LLM Safety Alignment in Low-Resource Languages: A Systematic Literature Review",
+      "evidence_url": "https://arxiv.org/abs/2608.14626",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:39:53.637209+00:00"
+    },
+    {
+      "arxiv_id": "2607.15829",
+      "title": "Cost-efficient generative AI summarization for scalable automated essay scoring in educational assessment",
+      "evidence_url": "https://arxiv.org/abs/2607.15829",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:39:57.569709+00:00"
+    },
+    {
+      "arxiv_id": "2607.13123",
+      "title": "AI in Cyberpsychology: A systematic literature review of Cybersecurity enhancement by using AI for analyzing psychology of Victims, Attackers, and Defenders",
+      "evidence_url": "https://arxiv.org/abs/2607.13123",
+      "licence_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "licence_found": "CC BY-NC-ND 4.0",
+      "status": "RESTRICTED",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:40:01.391851+00:00"
+    },
+    {
+      "arxiv_id": "2607.24799",
+      "title": "Multimodal Hybrid Retrieval-Augmented Generation for Scientific Document Understanding using Open-Source SLMs",
+      "evidence_url": "https://arxiv.org/abs/2607.24799",
+      "licence_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "licence_found": "arXiv non-exclusive distribution 1.0",
+      "status": "RESTRICTED",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:40:05.243551+00:00"
+    },
+    {
+      "arxiv_id": "2608.26145",
+      "title": "LLMs for Academic Workflows: An Evaluation of Literature Reviews Generated with Short and Long Context Windows of LLMs",
+      "evidence_url": "https://arxiv.org/abs/2608.26145",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:40:09.308228+00:00"
+    }
+  ]
+}
