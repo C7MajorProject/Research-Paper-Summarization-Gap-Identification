@@ -1,0 +1,9 @@
+{
+  "dataset": "SciTLDR",
+  "source_repo": "https://github.com/allenai/scitldr",
+  "module": "M1.2",
+  "purpose": "Extreme one-line summaries (TLDRs) for structured output in Module M4",
+  "split": "60% train / 20% validation / 20% test",
+  "license": "Apache-2.0 (verify LICENSE file in allenai/scitldr before redistribution)",
+  "redistribution_policy": "Metadata and split references only; no raw full-text redistribution"
+}

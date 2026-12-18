@@ -1,0 +1,10 @@
+{
+  "dataset": "Multi-XScience",
+  "source_repo": "https://github.com/yaolu/Multi-XScience",
+  "venue": "EMNLP 2020",
+  "module": "M1.2",
+  "purpose": "Multi-document scientific summarization / related-work generation for Module M7",
+  "split": "30,369 train examples (official split)",
+  "license": "MIT License",
+  "redistribution_policy": "Metadata and split references only; no raw full-text redistribution"
+}
