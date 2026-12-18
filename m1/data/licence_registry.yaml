@@ -1,0 +1,185 @@
+schema_version: 1
+# Machine-readable licence registry (M1-002).
+# Rules:
+#   - Never guess. A dataset/paper with no clear grant is "UNKNOWN" and all
+#     permission flags are null (or false for redistribution), so
+#     csmc07.licences.is_use_permitted() denies use until a human updates it.
+#   - Code-repository licences (e.g. Apache-2.0/MIT) do NOT automatically license
+#     third-party paper text or datasets; such distinctions are recorded in notes.
+#   - Evidence was read from the local M0/M1 records and live Hugging Face /
+#     GitHub API metadata on the access dates below (see results/M1-002/).
+datasets:
+  - id: arxiv
+    name: "arXiv (Scientific Papers, arXiv configuration; HF armanc/scientific_papers)"
+    licence_spdx: "UNKNOWN"
+    evidence_url: "https://huggingface.co/datasets/armanc/scientific_papers"
+    accessed: 2026-12-18
+    commercial_ok: null
+    redistribution_ok: null
+    derivative_ok: null
+    notes: >-
+      UNKNOWN at dataset level: Hugging Face metadata reports license:unknown.
+      The original armancohan/long-summarization GitHub repository has an
+      Apache-2.0 LICENSE, but that covers code, not the article texts. Each
+      arXiv paper has its own licence; the five-record M1.1 pilot found 3
+      excluded_unclear and 2 pending_review (M1_1_DATASET_AND_LICENSING_REPORT.md).
+      Use only per-paper cleared records (see M1-003/M1-004 and corpus manifest).
+
+  - id: pubmed
+    name: "PubMed (Scientific Papers, PubMed configuration; HF armanc/scientific_papers)"
+    licence_spdx: "UNKNOWN"
+    evidence_url: "https://huggingface.co/datasets/armanc/scientific_papers"
+    accessed: 2026-12-18
+    commercial_ok: null
+    redistribution_ok: null
+    derivative_ok: null
+    notes: >-
+      UNKNOWN at dataset level: Hugging Face metadata reports license:unknown.
+      PubMed Central articles carry article-specific copyright/licence terms
+      (M1.1 pilot: CC BY-NC-SA 3.0, CC BY 3.0, CC BY-NC-ND 3.0, and Dove
+      non-commercial terms; all five remained not_determined in
+      batch_license_results.csv). No blanket permission for text mining,
+      training, or redistribution is established; use only per-article cleared
+      records with compliance review.
+
+  - id: scitldr
+    name: "SciTLDR (HF allenai/scitldr)"
+    licence_spdx: "UNKNOWN"
+    evidence_url: "https://huggingface.co/datasets/allenai/scitldr"
+    accessed: 2026-12-18
+    commercial_ok: null
+    redistribution_ok: null
+    derivative_ok: null
+    notes: >-
+      UNKNOWN: Hugging Face API metadata (tags + cardData) reports
+      license:unknown. The allenai/scitldr GitHub repository has an Apache-2.0
+      LICENSE (code), which does not clearly establish rights to the underlying
+      arXiv paper text or crowd-written summaries. No local SciTLDR inspection
+      report exists on agent/m0-m3; PENDING-EXTERNAL human licence review.
+
+  - id: multixscience
+    name: "Multi-XScience dense_max (HF allenai/multixscience_dense_max)"
+    licence_spdx: "UNKNOWN"
+    evidence_url: "https://huggingface.co/datasets/allenai/multixscience_dense_max"
+    accessed: 2026-12-18
+    commercial_ok: null
+    redistribution_ok: null
+    derivative_ok: null
+    notes: >-
+      UNKNOWN: Hugging Face metadata reports license:unknown (reconfirmed
+      2026-12-18 in results/M1-001/external_checks.json and
+      results/M1-002/). The yaolu/Multi-XScience GitHub repository LICENSE is
+      MIT (code; checked via GitHub API 2026-12-19), but the HF card conflicts
+      and the dataset contains third-party paper abstracts. PENDING-EXTERNAL
+      human confirmation before any dataset download, redistribution, or
+      mandatory evaluation use.
+
+  - id: bagels
+    name: "BAGELS limitation-generation dataset (HF IbrahimAlAzhar/limitation-generation-dataset-bagels)"
+    licence_spdx: "UNKNOWN"
+    evidence_url: "https://huggingface.co/datasets/IbrahimAlAzhar/limitation-generation-dataset-bagels"
+    accessed: 2026-12-18
+    commercial_ok: null
+    redistribution_ok: null
+    derivative_ok: null
+    notes: >-
+      UNKNOWN / PENDING-EXTERNAL: HF metadata is license:other with no terms,
+      the BAGELS paper (Findings EMNLP 2025, arXiv:2505.18207v2) states no
+      dataset licence, and GitHub API /repos/IbrahimAlAzhar/BAGELS_Limitation_Gen/license
+      returned 404 (checked 2026-12-19). Source-paper and OpenReview comment
+      rights may vary. Do not download/redistribute or use as a mandatory
+      evaluation set until written clarification is recorded here by a human.
+
+  - id: limitgen
+    name: "LimitGen (HF yale-nlp/LimitGen)"
+    licence_spdx: "CC-BY-4.0"
+    evidence_url: "https://arxiv.org/abs/2507.02694"
+    accessed: 2026-12-18
+    commercial_ok: true
+    redistribution_ok: true
+    derivative_ok: true
+    notes: >-
+      Paper states the dataset is released under CC BY 4.0 and raw arXiv papers
+      are CC BY 4.0 (LimitGen, arXiv:2507.02694v1, Ethical Considerations p. 10;
+      m0/paper_sheets/limitgen.md). Attribution required. Caveats recorded:
+      HF dataset card has no license metadata and GitHub LICENSE API returned
+      404 (2026-12-19); the paper statement is the authoritative evidence here
+      and supersedes the earlier PENDING note in Gnana Prasuna M1.3 review.
+
+papers:
+  - id: daraghmi2025comparative
+    title: "A Comparative Study of PEGASUS, BART, and T5 for Text Summarization Across Diverse Datasets"
+    doi: "10.3390/fi17090389"
+    licence: "CC-BY-4.0"
+    pdf_redistribution_ok: true
+    evidence_url: "https://doi.org/10.3390/fi17090389"
+    accessed: 2026-12-18
+    notes: "Ref [1]; paper p. 1 states CC BY 4.0 (m0/paper_sheets/ref1.md). Attribution conditions apply."
+
+  - id: sharmila2025multidocument
+    title: "Multi-Document Text Summarization Using Ensemble of Attention-Based Transformer Models"
+    doi: "10.5220/0014207300004932"
+    licence: "UNKNOWN"
+    pdf_redistribution_ok: false
+    evidence_url: "https://doi.org/10.5220/0014207300004932"
+    accessed: 2026-12-18
+    notes: "Ref [2]; verified via Crossref (M0-004) but licence not extracted/confirmed. Do not redistribute PDF."
+
+  - id: rehman2025evaluating
+    title: "Evaluating LLMs and Pre-trained Models for Text Summarization Across Diverse Datasets"
+    arxiv_id: "2502.19339"
+    licence: "UNKNOWN"
+    pdf_redistribution_ok: false
+    evidence_url: "https://arxiv.org/abs/2502.19339"
+    accessed: 2026-12-18
+    notes: "Ref [3]; no licence statement found in extracted text (M0-004). Do not redistribute PDF."
+
+  - id: demeter2023summarization
+    title: "Summarization from Leaderboards to Practice: Choosing A Representation Backbone and Ensuring Robustness"
+    arxiv_id: "2306.10555"
+    licence: "UNKNOWN"
+    pdf_redistribution_ok: false
+    evidence_url: "https://arxiv.org/abs/2306.10555"
+    accessed: 2026-12-18
+    notes: "Ref [4]; no licence statement found in extracted text (M0-004). Do not redistribute PDF."
+
+  - id: rehman2023analysis
+    title: "An Analysis of Abstractive Text Summarization Using Pre-trained Models"
+    arxiv_id: "2303.12796"
+    licence: "UNKNOWN"
+    pdf_redistribution_ok: false
+    evidence_url: "https://arxiv.org/abs/2303.12796"
+    accessed: 2026-12-18
+    notes: "Ref [5]; no licence statement found in extracted text (M0-004). Do not redistribute PDF."
+
+  - id: alazher2025bagels
+    title: "BAGELS: Benchmarking the Automated Generation and Extraction of Limitations from Scholarly Text"
+    doi: "10.18653/v1/2025.findings-emnlp.1050"
+    arxiv_id: "2505.18207"
+    licence: "UNKNOWN"
+    pdf_redistribution_ok: false
+    evidence_url: "https://aclanthology.org/2025.findings-emnlp.1050/"
+    accessed: 2026-12-18
+    notes: "Base-paper candidate; no licence statement in paper text; PDF redistribution not confirmed."
+
+  - id: xu2025limitgen
+    title: "Can LLMs Identify Critical Limitations within Scientific Research? A Systematic Evaluation on AI Research Papers"
+    arxiv_id: "2507.02694"
+    licence: "CC-BY-4.0"
+    pdf_redistribution_ok: true
+    evidence_url: "https://arxiv.org/abs/2507.02694"
+    accessed: 2026-12-18
+    notes: "Paper Ethical Considerations p. 10 states dataset and raw arXiv papers are CC BY 4.0 (m0/paper_sheets/limitgen.md)."
+
+  - id: alazher2025futuregen
+    title: "FutureGen: A RAG-based Approach to Generate the Future Work of Scientific Article"
+    arxiv_id: "2503.16561"
+    licence: "UNKNOWN"
+    pdf_redistribution_ok: false
+    evidence_url: "https://huggingface.co/datasets/iaadlab/FutureGen"
+    accessed: 2026-12-18
+    notes: >-
+      Paper text does not state a licence; HF dataset card declares
+      license: cc-by-4.0 (checked 2026-12-18) while GitHub LICENSE API returned
+      404 (2026-12-19). That card covers the dataset, not established here for
+      the paper PDF; keep paper licence UNKNOWN and do not redistribute PDF.
