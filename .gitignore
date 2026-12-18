@@ -241,3 +241,6 @@ results/**/raw/
 *.egg-info/
 .pytest_cache/
 .ruff_cache/
+# allow synthetic TEI test fixtures (never live TEI under data/)
+!tests/fixtures/tei/
+!tests/fixtures/tei/*.tei.xml
