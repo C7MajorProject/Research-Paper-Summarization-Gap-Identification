@@ -216,3 +216,28 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- CSM-C07 project additions (M0-M3) ---
+data/
+models/
+.env
+.env.*
+!.env.example
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+*.onnx
+*.gguf
+*.pdf
+*.pdf.tmp
+*.tei.xml
+.cache/
+hf_cache/
+Sathwik/
+project-plan/**/__pycache__/
+results/**/raw/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
