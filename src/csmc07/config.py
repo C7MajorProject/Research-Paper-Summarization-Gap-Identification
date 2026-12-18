@@ -52,6 +52,7 @@ class Settings(BaseModel):
     paths: PathSettings = Field(default_factory=PathSettings)
     seed: int = 42
     rating_features: list[str] = Field(default_factory=list)
+    evaluation_datasets: list[str] = Field(default_factory=list)
     ollama_host: str = "http://localhost:11434"
 
     # convenience resolved paths

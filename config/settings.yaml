@@ -28,3 +28,8 @@ rating_features:
   - bagels
   - limitgen
   - recent_test
+# Dataset-level cleared for evaluation in m1/data/licence_registry.yaml (M1-002).
+# Only datasets with a known licence permitting evaluation may be listed here;
+# per-paper cleared corpora are tracked in m1/data/corpus_manifest.csv.
+evaluation_datasets:
+  - limitgen

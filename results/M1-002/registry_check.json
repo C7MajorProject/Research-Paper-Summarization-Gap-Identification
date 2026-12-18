@@ -1,0 +1,178 @@
+{
+  "task": "M1-002",
+  "registry_schema_version": 1,
+  "dataset_count": 6,
+  "datasets": {
+    "arxiv": {
+      "licence_spdx": "UNKNOWN",
+      "accessed": "2026-12-18",
+      "evidence_url": "https://huggingface.co/datasets/armanc/scientific_papers",
+      "permits": {
+        "adaptation": false,
+        "commercial": false,
+        "commercial_use": false,
+        "derivative": false,
+        "eval": false,
+        "evaluation": false,
+        "local_processing": false,
+        "local_use": false,
+        "model_training": false,
+        "parsing": false,
+        "pdf_redistribution": false,
+        "redistribute": false,
+        "redistribution": false,
+        "research": false,
+        "text_mining": false,
+        "train": false
+      }
+    },
+    "pubmed": {
+      "licence_spdx": "UNKNOWN",
+      "accessed": "2026-12-18",
+      "evidence_url": "https://huggingface.co/datasets/armanc/scientific_papers",
+      "permits": {
+        "adaptation": false,
+        "commercial": false,
+        "commercial_use": false,
+        "derivative": false,
+        "eval": false,
+        "evaluation": false,
+        "local_processing": false,
+        "local_use": false,
+        "model_training": false,
+        "parsing": false,
+        "pdf_redistribution": false,
+        "redistribute": false,
+        "redistribution": false,
+        "research": false,
+        "text_mining": false,
+        "train": false
+      }
+    },
+    "scitldr": {
+      "licence_spdx": "UNKNOWN",
+      "accessed": "2026-12-18",
+      "evidence_url": "https://huggingface.co/datasets/allenai/scitldr",
+      "permits": {
+        "adaptation": false,
+        "commercial": false,
+        "commercial_use": false,
+        "derivative": false,
+        "eval": false,
+        "evaluation": false,
+        "local_processing": false,
+        "local_use": false,
+        "model_training": false,
+        "parsing": false,
+        "pdf_redistribution": false,
+        "redistribute": false,
+        "redistribution": false,
+        "research": false,
+        "text_mining": false,
+        "train": false
+      }
+    },
+    "multixscience": {
+      "licence_spdx": "UNKNOWN",
+      "accessed": "2026-12-18",
+      "evidence_url": "https://huggingface.co/datasets/allenai/multixscience_dense_max",
+      "permits": {
+        "adaptation": false,
+        "commercial": false,
+        "commercial_use": false,
+        "derivative": false,
+        "eval": false,
+        "evaluation": false,
+        "local_processing": false,
+        "local_use": false,
+        "model_training": false,
+        "parsing": false,
+        "pdf_redistribution": false,
+        "redistribute": false,
+        "redistribution": false,
+        "research": false,
+        "text_mining": false,
+        "train": false
+      }
+    },
+    "bagels": {
+      "licence_spdx": "UNKNOWN",
+      "accessed": "2026-12-18",
+      "evidence_url": "https://huggingface.co/datasets/IbrahimAlAzhar/limitation-generation-dataset-bagels",
+      "permits": {
+        "adaptation": false,
+        "commercial": false,
+        "commercial_use": false,
+        "derivative": false,
+        "eval": false,
+        "evaluation": false,
+        "local_processing": false,
+        "local_use": false,
+        "model_training": false,
+        "parsing": false,
+        "pdf_redistribution": false,
+        "redistribute": false,
+        "redistribution": false,
+        "research": false,
+        "text_mining": false,
+        "train": false
+      }
+    },
+    "limitgen": {
+      "licence_spdx": "CC-BY-4.0",
+      "accessed": "2026-12-18",
+      "evidence_url": "https://arxiv.org/abs/2507.02694",
+      "permits": {
+        "adaptation": true,
+        "commercial": true,
+        "commercial_use": true,
+        "derivative": true,
+        "eval": true,
+        "evaluation": true,
+        "local_processing": true,
+        "local_use": true,
+        "model_training": true,
+        "parsing": true,
+        "pdf_redistribution": true,
+        "redistribute": true,
+        "redistribution": true,
+        "research": true,
+        "text_mining": true,
+        "train": true
+      }
+    }
+  },
+  "unknown_datasets": [
+    "arxiv",
+    "bagels",
+    "multixscience",
+    "pubmed",
+    "scitldr"
+  ],
+  "known_datasets": [
+    "limitgen"
+  ],
+  "paper_count": 8,
+  "paper_pdf_redistribution": {
+    "daraghmi2025comparative": true,
+    "sharmila2025multidocument": false,
+    "rehman2025evaluating": false,
+    "demeter2023summarization": false,
+    "rehman2023analysis": false,
+    "alazher2025bagels": false,
+    "xu2025limitgen": true,
+    "alazher2025futuregen": false
+  },
+  "settings_evaluation_datasets": [
+    "limitgen"
+  ],
+  "evaluation_dataset_checks": {
+    "limitgen": {
+      "in_registry": true,
+      "licence_spdx": "CC-BY-4.0",
+      "is_unknown": false,
+      "evaluation_permitted": true
+    }
+  },
+  "all_evaluation_datasets_known": true
+}
