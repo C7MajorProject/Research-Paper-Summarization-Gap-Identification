@@ -1,0 +1,145 @@
+{
+  "multixscience_hf_api": {
+    "_id": "6346c156110621697cb597ba",
+    "id": "allenai/multixscience_dense_max",
+    "author": "allenai",
+    "sha": "57f48b4b46a374aee6cb0ce84a56ab63fcc42f3d",
+    "lastModified": "2022-11-18T19:56:15.000Z",
+    "private": false,
+    "gated": false,
+    "disabled": false,
+    "tags": [
+      "task_categories:summarization",
+      "annotations_creators:found",
+      "language_creators:found",
+      "multilinguality:monolingual",
+      "source_datasets:original",
+      "language:en",
+      "license:unknown",
+      "size_categories:10K<n<100K",
+      "format:parquet",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:mlcroissant",
+      "library:polars",
+      "region:us"
+    ],
+    "description": "This is a copy of the Multi-XScience dataset, except the input source documents of its test split have been replaced by a dense retriever. The retrieval pipeline used:\n\nquery: The related_work field of each example\ncorpus: The union of all documents in the train, validation and test splits\nretriever: facebook/contriever-msmarco via PyTerrier with default settings\ntop-k strategy: \"max\", i.e. the number of documents retrieved, k, is set as the maximum number of documents seen across examples in\u2026 See the full description on the dataset page: https://huggingface.co/datasets/allenai/multixscience_dense_max.",
+    "paperswithcode_id": "multi-xscience",
+    "downloads": 60,
+    "likes": 1,
+    "cardData": {
+      "annotations_creators": [
+        "found"
+      ],
+      "language_creators": [
+        "found"
+      ],
+      "language": [
+        "en"
+      ],
+      "license": [
+        "unknown"
+      ],
+      "multilinguality": [
+        "monolingual"
+      ],
+      "size_categories": [
+        "10K<n<100K"
+      ],
+      "source_datasets": [
+        "original"
+      ],
+      "task_categories": [
+        "summarization"
+      ],
+      "paperswithcode_id": "multi-xscience",
+      "pretty_name": "Multi-XScience"
+    },
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "data/test-00000-of-00001-06fa2ab2d07830e6.parquet"
+      },
+      {
+        "rfilename": "data/train-00000-of-00001-e71278f311282096.parquet"
+      },
+      {
+        "rfilename": "data/validation-00000-of-00001-666f8f42dff99a14.parquet"
+      },
+      {
+        "rfilename": "dataset_infos.json"
+      }
+    ],
+    "createdAt": "2022-10-12T13:29:58.000Z",
+    "usedStorage": 1913646493,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
+  },
+  "multixscience_hf_size": {
+    "size": {
+      "dataset": {
+        "dataset": "allenai/multixscience_dense_max",
+        "num_bytes_original_files": 153945972,
+        "num_bytes_parquet_files": 153945972,
+        "num_bytes_memory": 346170940,
+        "num_rows": 40528,
+        "estimated_num_rows": null
+      },
+      "configs": [
+        {
+          "dataset": "allenai/multixscience_dense_max",
+          "config": "default",
+          "num_bytes_original_files": 153945972,
+          "num_bytes_parquet_files": 153945972,
+          "num_bytes_memory": 346170940,
+          "num_rows": 40528,
+          "num_columns": 5,
+          "estimated_num_rows": null
+        }
+      ],
+      "splits": [
+        {
+          "dataset": "allenai/multixscience_dense_max",
+          "config": "default",
+          "split": "train",
+          "num_bytes_parquet_files": 76003546,
+          "num_bytes_memory": 178129709,
+          "num_rows": 30369,
+          "num_columns": 5,
+          "estimated_num_rows": null
+        },
+        {
+          "dataset": "allenai/multixscience_dense_max",
+          "config": "default",
+          "split": "validation",
+          "num_bytes_parquet_files": 12590756,
+          "num_bytes_memory": 28168458,
+          "num_rows": 5066,
+          "num_columns": 5,
+          "estimated_num_rows": null
+        },
+        {
+          "dataset": "allenai/multixscience_dense_max",
+          "config": "default",
+          "split": "test",
+          "num_bytes_parquet_files": 65351670,
+          "num_bytes_memory": 139872773,
+          "num_rows": 5093,
+          "num_columns": 5,
+          "estimated_num_rows": null
+        }
+      ]
+    },
+    "pending": [],
+    "failed": [],
+    "partial": false
+  },
+  "fetched_utc": "2026-12-18"
+}

@@ -1,0 +1,236 @@
+{
+  "task": "M1-001",
+  "generated_utc": "2026-12-18T18:25:24.239357+00:00",
+  "claim_count": 28,
+  "matches": {
+    "NA": 17,
+    "Y": 10,
+    "N": 1
+  },
+  "claims": [
+    {
+      "report": "M1_1_DATASET_AND_LICENSING_REPORT.md",
+      "claim": "Published split counts arXiv 203,037/6,436/6,440 (total 215,913); PubMed 119,924/6,633/6,658 (total 133,215); combined 322,961/13,069/13,098 (total 349,128)",
+      "source_script": "inspect_arxiv.py; inspect_pubmed.py; verify_all_datasets.py",
+      "rerun_result": "NOT-RERUN (network/HF streaming; datasets not local)",
+      "match": "NA",
+      "note": "arithmetic internally consistent: arXiv=True, PubMed=True, combined=True, total=True; external counts not re-fetched by inspect scripts"
+    },
+    {
+      "report": "M1_1_DATASET_AND_LICENSING_REPORT.md",
+      "claim": "Six HF splits sampled; three records per split",
+      "source_script": "inspect_arxiv.py; inspect_pubmed.py; verify_all_datasets.py",
+      "rerun_result": "NOT-RERUN (network/HF)",
+      "match": "NA",
+      "note": "Not verifiable from committed files; conflicts with Dataset Card statement of one sample per split"
+    },
+    {
+      "report": "M1_1_DATASET_AND_LICENSING_REPORT.md",
+      "claim": "Pilot records: total 10; arXiv 5; PubMed 5",
+      "source_script": "generate_m1_1_report.py; verify_complete_license_audit.py",
+      "rerun_result": "RERUN: total=10, arXiv=5, PubMed=5; report regenerated identical after date normalisation",
+      "match": "Y",
+      "note": ""
+    },
+    {
+      "report": "M1_1_DATASET_AND_LICENSING_REPORT.md",
+      "claim": "Status counts: excluded_unclear 3, pending_review 7",
+      "source_script": "verify_complete_license_audit.py",
+      "rerun_result": "RERUN: excluded_unclear=3, pending_review=7",
+      "match": "Y",
+      "note": ""
+    },
+    {
+      "report": "M1_1_DATASET_AND_LICENSING_REPORT.md",
+      "claim": "Experimental-subset decision: 3 arXiv excluded, 2 arXiv pending, 5 PubMed pending, no final approval",
+      "source_script": "verify_complete_license_audit.py; generate_m1_1_report.py",
+      "rerun_result": "RERUN: arXiv excluded=3, arXiv pending=2, PubMed pending=5, PubMed final not_determined=5",
+      "match": "Y",
+      "note": ""
+    },
+    {
+      "report": "M1_2_MULTIXSCIENCE_INSPECTION_REPORT.md",
+      "claim": "Splits Train 30,369 / Validation 5,066 / Test 5,093; Total 40,528",
+      "source_script": "inspect_multi_xscience.py",
+      "rerun_result": "NOT-RERUN (network/HF streaming); live Hugging Face datasets-server metadata fetched 2026-12-18 reports train=30369, validation=5066, test=5093, total=40528",
+      "match": "NA",
+      "note": "script not re-executed; external metadata in results/M1-001/external_checks.json matches; arithmetic total=True"
+    },
+    {
+      "report": "M1_2_MULTIXSCIENCE_INSPECTION_REPORT.md",
+      "claim": "HF dataset metadata reports licence unknown; reuse pending",
+      "source_script": "inspect_multi_xscience.py",
+      "rerun_result": "NOT-RERUN (network/HF); live HF API 2026-12-18 tags include license:unknown (external_checks.json)",
+      "match": "NA",
+      "note": ""
+    },
+    {
+      "report": "M1_3_DATASET_SELECTION_MATRIX.md",
+      "claim": "BAGELS ACL 2023 = 3,012 inspected JSON files; ACL 2024 = 2,727; NeurIPS 2021-2022 = 7,069 JSON files across two folders",
+      "source_script": "create_m1_3_selection_matrix.py (hard-coded text); inspect_bagels.py / inspect_bagels_records.py",
+      "rerun_result": "Generator RERUN identical after date normalisation, but it contains only hard-coded constants; data inspection NOT-RERUN (network/HF)",
+      "match": "NA",
+      "note": "MISMATCH within M1 artefacts: BAGELS report lists 3 NeurIPS folders 404+2,830+4,239=7,473 JSON files; selection matrix cites 7,069 across two folders (omits NeurIPS_with_cited=404)"
+    },
+    {
+      "report": "M1_3_DATASET_SELECTION_MATRIX.md",
+      "claim": "LimitGen synthetic 1,000 category records; human 1,000 papers (all components retained as candidates)",
+      "source_script": "create_m1_3_selection_matrix.py (hard-coded text); inspect_limitgen*.py",
+      "rerun_result": "Generator RERUN identical after date normalisation; data inspection NOT-RERUN (network/HF)",
+      "match": "NA",
+      "note": "Hard-coded generator cannot verify counts; inspection scripts require HF download"
+    },
+    {
+      "report": "M1_3_LICENSE_REVIEW.md",
+      "claim": "BAGELS README reports 3,013 ACL 2023 papers; inspected JSON folders contain 3,012 records",
+      "source_script": "inspect_bagels.py / create_bagels_report.py / audit_m1_3_dataset_licenses.py",
+      "rerun_result": "NOT-RERUN (network/HF); internal cross-check from BAGELS report table 455+2,557=3,012",
+      "match": "NA",
+      "note": "Difference 3,013 vs 3,012 internally consistent with saved report table; external README not re-fetched"
+    },
+    {
+      "report": "M1_3_LICENSE_REVIEW.md",
+      "claim": "BAGELS HF licence metadata 'other'; LimitGen HF licence not specified; LimitGen builder _LICENSE MIT",
+      "source_script": "audit_m1_3_dataset_licenses.py",
+      "rerun_result": "NOT-RERUN (network/HF)",
+      "match": "NA",
+      "note": "Recorded as pending in M1; M1-002 re-checks registry with evidence URLs"
+    },
+    {
+      "report": "M1_4_MANUAL_SCREENING_REPORT.md",
+      "claim": "Broad collection 200; targeted 200; unique targeted 200; overlap 0",
+      "source_script": "compare_m1_4_collections.py; validate_m1_4_candidates.py",
+      "rerun_result": "RERUN: broad=200, targeted=200, unique_targeted=200, overlap=0; overlap CSV regenerated byte-identical",
+      "match": "Y",
+      "note": ""
+    },
+    {
+      "report": "M1_4_MANUAL_SCREENING_REPORT.md",
+      "claim": "All targeted records within 2026-01-01..2026-10-31 and had at least one target category tag (cs.CL/cs.AI/cs.LG/cs.IR)",
+      "source_script": "compare_m1_4_collections.py",
+      "rerun_result": "RERUN: within_date=200/200; with_target_category=200/200",
+      "match": "Y",
+      "note": ""
+    },
+    {
+      "report": "M1_4_MANUAL_SCREENING_REPORT.md",
+      "claim": "Targeted keyword screening: HIGH 60, MEDIUM 123, LOW 17 (total 200)",
+      "source_script": "screen_m1_4_targeted_relevance.py",
+      "rerun_result": "RERUN: HIGH=60, MEDIUM=123, LOW=17, total=200; CSV regenerated byte-identical",
+      "match": "Y",
+      "note": ""
+    },
+    {
+      "report": "M1_4_MANUAL_SCREENING_REPORT.md",
+      "claim": "30 shortlisted papers manually reviewed: INCLUDE 8, MAYBE 15, EXCLUDE 7",
+      "source_script": "create_m1_4_screening_report.py; create_m1_4_manual_review_shortlist.py",
+      "rerun_result": "RERUN report: reviewed=30, INCLUDE=8, MAYBE=15, EXCLUDE=7; report regenerated identical after date normalisation",
+      "match": "Y",
+      "note": ""
+    },
+    {
+      "report": "M1_4_MANUAL_SCREENING_REPORT.md",
+      "claim": "Licence status PENDING 30; final selection NOT_APPROVED 30",
+      "source_script": "create_m1_4_screening_report.py",
+      "rerun_result": "RERUN: licence={'PENDING': 30}, final={'NOT_APPROVED': 30}",
+      "match": "Y",
+      "note": ""
+    },
+    {
+      "report": "M1_4_MANUAL_SCREENING_REPORT.md",
+      "claim": "Broad collection max 200 records; targeted collection 22 search expressions max 200 records",
+      "source_script": "collect_m1_4_recent_papers.py; collect_m1_4_targeted_papers.py",
+      "rerun_result": "NOT-RERUN (network arXiv API); collected JSON lengths match 200 each",
+      "match": "NA",
+      "note": ""
+    },
+    {
+      "report": "M1_4_MANUAL_SCREENING_REPORT.md",
+      "claim": "Shortlist CSV reproducible from scripts",
+      "source_script": "create_m1_4_manual_review_shortlist.py",
+      "rerun_result": "RERUN changes shortlist: manual_review_decision+reviewer_notes reset to PENDING/blank for all 30 rows (expected, manual edits not in inputs); 1 row (2610.09529) abstract differs in saved CSV",
+      "match": "N",
+      "note": "Manual review labels are not reproducible from the saved scripts/inputs; saved shortlist row 2610.09529 has appended note text inside abstract field (CSV quoting defect)"
+    },
+    {
+      "report": "BAGELS_INSPECTION_REPORT.md",
+      "claim": "Repository files 13,988; JSON files 13,986; folder counts 455/2,557/287/2,440/404/2,830/4,239/774; total 13,986",
+      "source_script": "inspect_bagels.py; validate_bagels_limitations.py; create_bagels_report.py",
+      "rerun_result": "NOT-RERUN data inspection (network/HF); report generator RERUN identical after date normalisation (hard-coded text)",
+      "match": "NA",
+      "note": "internal arithmetic: folders sum=13986 (==13986: True); ACL23=3012, ACL24=2727, NeurIPS=7473"
+    },
+    {
+      "report": "BAGELS_INSPECTION_REPORT.md",
+      "claim": "30-record pilot (10 each ACL23/ACL24/NeurIPS): non-empty limitation 4/7/9=20 (66.7%); conclusions 27; reviewer comments 10",
+      "source_script": "validate_bagels_limitations.py",
+      "rerun_result": "NOT-RERUN (network/HF)",
+      "match": "NA",
+      "note": "arithmetic: 4+7+9=20; 20/30=66.7%"
+    },
+    {
+      "report": "LIMITGEN_INSPECTION_REPORT.md",
+      "claim": "Repository files 2,014 (JSON 1,012; JSONL 1,000; Python 1; Markdown 1); syn 1,011, human 1,001, root 2",
+      "source_script": "inspect_limitgen.py; create_limitgen_report.py",
+      "rerun_result": "NOT-RERUN data inspection (network/HF); report generator RERUN byte-identical (hard-coded text)",
+      "match": "NA",
+      "note": "arithmetic consistent: 1012+1000+1+1=2014; 1011+1001+2=2014"
+    },
+    {
+      "report": "LIMITGEN_INSPECTION_REPORT.md",
+      "claim": "Synthetic 11 category files, 1,000 records/non-empty ground truth, 442 unique paper IDs",
+      "source_script": "inspect_limitgen.py; analyze_limitgen_annotation_counts.py",
+      "rerun_result": "NOT-RERUN (network/HF)",
+      "match": "NA",
+      "note": "category counts sum=1000 (==1000: True); unique-paper count not independently verified"
+    },
+    {
+      "report": "LIMITGEN_INSPECTION_REPORT.md",
+      "claim": "Human 1,000 classified papers; categories 857/629/756/708; comments 2,134/1,034/1,430/1,448 total 6,046; 997 with >=1 non-empty limitation, 3 without",
+      "source_script": "inspect_limitgen_records.py; analyze_limitgen_annotation_counts.py",
+      "rerun_result": "NOT-RERUN (network/HF)",
+      "match": "NA",
+      "note": "comment sum=6046 (==6046: True); 997+3=1000 consistent"
+    },
+    {
+      "report": "LIMITGEN_INSPECTION_REPORT.md",
+      "claim": "Human paper-to-annotation mapping 1,000/1,000; 0 unmatched",
+      "source_script": "verify_limitgen_human_paper_mapping.py",
+      "rerun_result": "NOT-RERUN (network/HF)",
+      "match": "NA",
+      "note": ""
+    },
+    {
+      "report": "PUBMED_LICENSE_AUDIT_REPORT.md",
+      "claim": "PubMed pilot records inspected 5; licence evidence recorded for all five; final permission decisions pending; approved none",
+      "source_script": "generate_pubmed_license_report.py; verify_complete_license_audit.py",
+      "rerun_result": "RERUN: PubMed rows=5, with licence_evidence=5/5, not_determined=5, report regenerated identical after date normalisation",
+      "match": "Y",
+      "note": ""
+    },
+    {
+      "report": "docs/M1_1_Dataset_Card.md",
+      "claim": "Published split sizes arXiv 203,037/6,436/6,440; PubMed 119,924/6,633/6,658; combined 322,961/13,069/13,098; total 349,128",
+      "source_script": "inspect_arxiv.py; inspect_pubmed.py; verify_long_dataset.py",
+      "rerun_result": "NOT-RERUN (network/HF)",
+      "match": "NA",
+      "note": "same externally sourced figures as M1.1 report; arithmetic consistent"
+    },
+    {
+      "report": "docs/M1_1_Dataset_Card.md",
+      "claim": "Streaming verification retrieved only one sample from each configuration and split; library version datasets 3.6.0; Windows 11",
+      "source_script": "inspect_arxiv.py; inspect_pubmed.py; verify_all_datasets.py",
+      "rerun_result": "NOT-RERUN (network/HF); historical environment not recorded in repo logs",
+      "match": "NA",
+      "note": "CONFLICT: M1.1 report says three records sampled per split; Dataset Card says one sample per split; current pinned dependency requirements.lock has datasets==3.0.1"
+    },
+    {
+      "report": "M1_1_DATASET_AND_LICENSING_REPORT.md",
+      "claim": "Scripts in src/inspect_*.py reproduce M1.1 report",
+      "source_script": "m1/scripts/m1_audit_local.py",
+      "rerun_result": "inventory covers 80 files; 22 scripts rerun in isolated copy; 27 NOT-RERUN (network/HF/missing archives/library); all 22 rerun scripts exited 0",
+      "match": "Y",
+      "note": ""
+    }
+  ]
+}
