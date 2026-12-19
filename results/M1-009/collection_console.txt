@@ -1,0 +1,9 @@
+[query summarization] status=200 totalResults=1695 returned=120 bytes=308823
+[query scientific_literature] status=200 totalResults=163 returned=120 bytes=306366
+[query limitations_and_gaps] status=200 totalResults=3982 returned=120 bytes=312491
+[query retrieval_and_multi_document] status=200 totalResults=390 returned=120 bytes=312243
+[query transformers_and_language_models] status=200 totalResults=6194 returned=120 bytes=315467
+[query evaluation_and_benchmarking] status=200 totalResults=413 returned=120 bytes=312867
+[legacy batch 0:100] status=200 returned=100
+[legacy batch 100:200] status=200 returned=100
+wrote C:\Users\devir\OneDrive\Documents\pulakesi\college project\Project By Team\Research-Paper-Summarization-Gap-Identification\results\M1-009\arxiv_candidates.json: unique=765 topic_entries=720 legacy_entries=200 collapsed=155 revised=62

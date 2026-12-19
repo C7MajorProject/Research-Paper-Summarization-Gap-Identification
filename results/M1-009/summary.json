@@ -1,0 +1,112 @@
+{
+  "task": "M1-009",
+  "generated_utc": "2026-12-19T06:40:30.846717+00:00",
+  "cutoff": {
+    "cutoff_timestamp_utc": "2026-10-30T04:34:32Z",
+    "cutoff_date": "2026-10-30",
+    "cutoff_base_utc": "2026-10-28T04:34:32Z",
+    "safety_margin_hours": 48,
+    "valid_for_all_evaluated_models": false,
+    "pending_model_cutoffs": [
+      {
+        "id": "ollama_local_llm",
+        "label": "Local Ollama LLM (M3-110)",
+        "blocker": "The Ollama model tag is not selected yet (Q-07). No card-stated knowledge/pretraining cutoff can be recorded until a human/team chooses the tag and verifies its model card; any selected LLM whose stated cutoff is later than the computed M1-009 cutoff requires recomputation and re-collection of the recent test set before M3-112 claims."
+      }
+    ]
+  },
+  "candidate_pool": {
+    "unique_candidates": 765,
+    "combined_rows_before_dedupe": 920,
+    "collapsed_version_rows_total": 155,
+    "revised_version_candidates": 62,
+    "failed_queries": [],
+    "candidate_published_min": "2026-10-31T06:08:22Z",
+    "candidate_published_max": "2026-12-17T18:59:58Z"
+  },
+  "prefilter_counts": {
+    "category_not_allowed": 210,
+    "passed_prefilter": 231,
+    "relevance_screening_failed": 324
+  },
+  "checked_candidates": 131,
+  "rejected_reason_counts": {
+    "licence_restricted": 68,
+    "reference_8gram_overlap": 13
+  },
+  "accepted_count": 50,
+  "minimum_required": 30,
+  "target": 50,
+  "minimum_met": true,
+  "target_met": true,
+  "shortfall_vs_target": 0,
+  "not_checked_due_to_target_reached": 100,
+  "row_summary": {
+    "papers": 50,
+    "min_submitted_date": "2026-10-31T08:31:09Z",
+    "max_submitted_date": "2026-12-17T16:56:28Z",
+    "paper_counts_by_category": {
+      "cs.AI": 17,
+      "cs.CL": 23,
+      "cs.IR": 3,
+      "cs.LG": 7
+    },
+    "paper_counts_by_licence_found": {
+      "CC BY 4.0": 48,
+      "CC BY-SA 4.0": 1,
+      "CC0 1.0": 1
+    },
+    "paper_counts_by_relevance_score": {
+      "2": 5,
+      "3": 37,
+      "4": 7,
+      "5": 1
+    },
+    "paper_counts_by_matched_group": {
+      "evaluation_and_benchmarking": 42,
+      "limitations_and_gaps": 22,
+      "retrieval_and_multi_document": 19,
+      "scientific_literature": 20,
+      "summarization": 12,
+      "transformers_and_language_models": 39
+    }
+  },
+  "duplicate_identity": {},
+  "pairwise_8gram_overlap_pairs": 25,
+  "local_validation_error": null,
+  "outputs": {
+    "csv_path": "m1/data/recent_test_set.csv",
+    "csv_sha256": "f7df5529506efb13417f5b2b4e5a3b1a8379c8ed6146851ec093a5fa9b759cc5",
+    "csv_bytes": 28460
+  },
+  "evidence_files": {
+    "screening_log.json": {
+      "path": "results/M1-009/screening_log.json",
+      "sha256": "dc0cb8fcc7b5bdce7873bb22afbc87b4ee3f1db0fd773811345d339fc225e828",
+      "bytes": 227874
+    },
+    "licence_checks.json": {
+      "path": "results/M1-009/licence_checks.json",
+      "sha256": "ef7b2eb59cf301b836ac49860ca35e47c54e72d0ce3dac6553eb25778ed2c7ee",
+      "bytes": 148641
+    },
+    "pdf_checks.json": {
+      "path": "results/M1-009/pdf_checks.json",
+      "sha256": "a8511cab241b89c8c817f2db433b3dfce5212f8189efc7025b0f853dc2994428",
+      "bytes": 50049
+    },
+    "contamination_check.json": {
+      "path": "results/M1-009/contamination_check.json",
+      "sha256": "6598b5f9cf484b1185965a07107d899e71ee426038e506adee6e2ce35ec0ccb3",
+      "bytes": 156460
+    }
+  },
+  "network_requests": 0,
+  "cache_hits": 194,
+  "caveats": [
+    "Model paper first-submission dates are conservative upper-bound proxies, not stated pretraining cutoffs.",
+    "Local Ollama LLM cutoff is PENDING-EXTERNAL until its tag/card is chosen (Q-07); valid_for_all_evaluated_models=false.",
+    "Local overlap checks cannot fully exclude closed-model/closed-corpus contamination.",
+    "Future M3 train/val manifests must be checked against this test set before training."
+  ]
+}
