@@ -1,0 +1,20 @@
+script: src/create_pubmed_compatibility_review.py
+ran_at_utc: 2026-12-18T18:22:37.762615+00:00
+argv: python src/create_pubmed_compatibility_review.py
+exit_code: 0
+timed_out: False
+duration_s: 0.272
+--- stdout ---
+
+PUBMED PROJECT-USE COMPATIBILITY REVIEW
+============================================================
+Records updated: 5
+Use-case reviews marked requires_review.
+Final permission decisions remain not_determined.
+File: reference\batch_license_results.csv
+
+--- stderr ---
+
+--- file changes vs original (isolated copy) ---
+CHANGED: reference/batch_license_results.csv (orig 11 lines, rerun 11 lines; first differences:
+  line 8: - 'PMC3770628,PubMed,Intravenous iron monotherapy for the treatment of non-iron-deficiency anemia in cancer patients undergoing chemotherapy: a pilot study,"© 2013' / + 'PMC3770628,PubMed,Intravenous iron monotherapy for the treatment of non-iron-deficiency anemia in cancer patients undergoing chemotherapy: a pilot study,"© 2013')

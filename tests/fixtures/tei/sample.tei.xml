@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic GROBID-style TEI fixture for unit tests (M2-023); not produced by a live run. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title level="a" type="main">A Synthetic TEI Study of Gaps</title>
+        <author>
+          <persName><forename>Ada</forename><surname>Lovelace</surname></persName>
+          <affiliation><orgName>Analytical Engine Lab</orgName></affiliation>
+        </author>
+      </titleStmt>
+      <sourceDesc>
+        <biblStruct>
+          <analytic>
+            <title level="a" type="main">A Synthetic TEI Study of Gaps</title>
+            <author>
+              <persName><forename>Ada</forename><surname>Lovelace</surname></persName>
+              <affiliation><orgName>Analytical Engine Lab</orgName></affiliation>
+            </author>
+            <author>
+              <persName><forename>Alan</forename><surname>Turing</surname></persName>
+            </author>
+          </analytic>
+          <monogr>
+            <title level="j">Journal of Synthetic Tests</title>
+            <imprint><date type="published" when="2026">2026</date></imprint>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <abstract>
+        <div xmlns="http://www.tei-c.org/ns/1.0">
+          <p>We present a synthetic paper for TEI converter tests. It contains an abstract, three sections and references.</p>
+        </div>
+      </abstract>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div xmlns="http://www.tei-c.org/ns/1.0" xml:id="body">
+        <div>
+          <head coords="1,50,60,300,20">1 Introduction</head>
+          <div>
+            <head coords="1,50,90,300,18">1.1 Background</head>
+            <p coords="1,50,120,500,40">Recent work studies summarization <ref type="bibr" target="#b0">[1]</ref>. However, evaluation is limited to one dataset <ref type="bibr" target="#b1">[2]</ref>.</p>
+          </div>
+          <div>
+            <head coords="1,50,200,300,18">1.2 Motivation</head>
+            <p coords="1,50,230,500,30">We need better benchmarks <ref type="bibr" target="#b0">[1]</ref>.</p>
+          </div>
+        </div>
+        <div>
+          <head coords="2,50,60,200,20">2 Method</head>
+          <p coords="2,50,90,500,40">We train a tiny encoder-decoder with cross entropy. Our limitation is the small dataset size and missing human evaluation.</p>
+        </div>
+        <div>
+          <head coords="2,50,200,200,20">3 Results</head>
+          <p coords="2,50,230,500,40">Results show a small improvement on ROUGE-L. Performance drops on the second domain.</p>
+        </div>
+        <div>
+          <head coords="2,50,320,260,20">4 Limitations and Future Work</head>
+          <p coords="2,50,350,500,30">In future work we plan to extend the study to more domains.</p>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <biblStruct xml:id="b0">
+            <analytic>
+              <title level="a">A Study of Transformers</title>
+              <author><persName><forename>A.</forename><surname>Author</surname></persName></author>
+            </analytic>
+            <monogr>
+              <title level="j">Proceedings of Synthetic Conf</title>
+              <imprint><date type="published" when="2017">2017</date></imprint>
+            </monogr>
+            <idno type="DOI">10.1000/ABC123</idno>
+          </biblStruct>
+          <biblStruct xml:id="b1">
+            <analytic>
+              <title level="a">Denoising Sequence Models</title>
+              <author><persName><forename>B.</forename><surname>Writer</surname></persName></author>
+            </analytic>
+            <monogr>
+              <title level="j">Synthetic Journal</title>
+              <imprint><date type="published" when="2019">2019</date></imprint>
+            </monogr>
+          </biblStruct>
+          <biblStruct xml:id="b2">
+            <monogr>
+              <title level="j">Uncited Reference</title>
+              <author><persName><forename>C.</forename><surname>Nobody</surname></persName></author>
+              <imprint><date type="published" when="2020">2020</date></imprint>
+            </monogr>
+          </biblStruct>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

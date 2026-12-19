@@ -1,0 +1,27 @@
+script: src/verify_license_registry.py
+ran_at_utc: 2026-12-18T18:22:43.011275+00:00
+argv: python src/verify_license_registry.py
+exit_code: 0
+timed_out: False
+duration_s: 0.406
+--- stdout ---
+LICENCE REGISTRY VERIFICATION
+=============================================
+Total records: 2
+
+Article ID: PMC3872579
+Dataset: PubMed
+Licence: CC BY-NC-SA 3.0
+Status: verified_allowed
+
+Article ID: 1405.3379
+Dataset: arXiv
+Licence: arXiv non-exclusive distribution licence 1.0
+Status: excluded_unclear
+
+Registry verification completed.
+
+--- stderr ---
+
+--- file changes vs original (isolated copy) ---
+(no files changed)

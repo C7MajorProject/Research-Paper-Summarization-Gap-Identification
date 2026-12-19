@@ -1,0 +1,64 @@
+script: src/verify_complete_license_audit.py
+ran_at_utc: 2026-12-18T18:22:42.511074+00:00
+argv: python src/verify_complete_license_audit.py
+exit_code: 0
+timed_out: False
+duration_s: 0.397
+--- stdout ---
+
+COMPLETE DATASET LICENCE AUDIT
+=================================================================
+
+TOTAL RECORDS: 10
+
+DATASET-WISE RECORDS
+arXiv: 5
+PubMed: 5
+
+LICENCE STATUS SUMMARY
+excluded_unclear: 3
+pending_review: 7
+
+DUPLICATE ID CHECK
+No duplicate article IDs found.
+
+PUBMED COMPATIBILITY REVIEW
+PubMed records: 5
+pdf_processing_review: 5/5
+text_mining_review: 5/5
+model_training_review: 5/5
+original_text_redistribution_review: 5/5
+modified_text_redistribution_review: 5/5
+generated_summary_review: 5/5
+
+FINAL DECISION CHECK
+Undetermined decisions: 5
+
+CSV COLUMNS
+- article_id
+- dataset
+- paper_title
+- licence_or_rights
+- verification_date
+- status
+- notes
+- license_classification
+- reuse_conditions
+- pdf_processing_review
+- text_mining_review
+- model_training_review
+- original_text_redistribution_review
+- modified_text_redistribution_review
+- generated_summary_review
+- compatibility_notes
+- final_permission_decision
+- license_source_url
+- license_evidence
+
+AUDIT VERIFICATION COMPLETED.
+File: reference\batch_license_results.csv
+
+--- stderr ---
+
+--- file changes vs original (isolated copy) ---
+(no files changed)

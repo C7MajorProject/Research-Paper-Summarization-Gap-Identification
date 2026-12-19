@@ -1,0 +1,94 @@
+script: src/screen_m1_4_relevance.py
+ran_at_utc: 2026-12-18T18:22:39.534033+00:00
+argv: python src/screen_m1_4_relevance.py
+exit_code: 0
+timed_out: False
+duration_s: 0.522
+--- stdout ---
+======================================================================
+M1.4 RESEARCH PAPER RELEVANCE SCREENING
+======================================================================
+
+TOTAL PAPERS SCREENED: 200
+
+PRELIMINARY RELEVANCE DISTRIBUTION
+HIGH: 0
+MEDIUM: 4
+LOW: 196
+
+TOP 10 PRELIMINARY CANDIDATES
+
+1. Capacity Planning for Resource-Constrained Clinical LLM Serving
+   ID: 2611.01152
+   Score: 2 / 5
+   Level: MEDIUM
+   Groups: summarization; transformers_and_language_models
+
+2. ShiftRAG: Bypassing the Textual Bottleneck via Decoupled Learning and Continuous Soft Tokens
+   ID: 2611.00871
+   Score: 2 / 5
+   Level: MEDIUM
+   Groups: retrieval_and_multi_document; transformers_and_language_models
+
+3. Reading Between the Chapters: A Graph-Free RAG Rebuilt With AI and Human Feedback
+   ID: 2611.00752
+   Score: 2 / 5
+   Level: MEDIUM
+   Groups: retrieval_and_multi_document; transformers_and_language_models
+
+4. Can Jev Improve Demonstration Retrieval for In-Context Learning?
+   ID: 2611.00737
+   Score: 2 / 5
+   Level: MEDIUM
+   Groups: limitations_and_gaps; transformers_and_language_models
+
+5. ProofPatch: Reviewing Lean Statements and Keeping the Reviews Valid as Formalizations Evolve
+   ID: 2611.01357
+   Score: 1 / 5
+   Level: LOW
+   Groups: transformers_and_language_models
+
+6. Learned Surrogates of Three-Dimensional Magnetohydrodynamic Turbulence
+   ID: 2611.01356
+   Score: 1 / 5
+   Level: LOW
+   Groups: transformers_and_language_models
+
+7. The Verifier Is Part of the Simulator: Evidence-View Gaming in Agentic Equation Discovery
+   ID: 2611.01334
+   Score: 1 / 5
+   Level: LOW
+   Groups: summarization
+
+8. Step-dLLM: Adaptive Step-aware Sparse Attention for Efficient Diffusion LLM Inference
+   ID: 2611.01320
+   Score: 1 / 5
+   Level: LOW
+   Groups: transformers_and_language_models
+
+9. AgentCBO: Causal Belief Routing for Bayesian Optimization under Unknown Graphs
+   ID: 2611.01317
+   Score: 1 / 5
+   Level: LOW
+   Groups: transformers_and_language_models
+
+10. Are Fake Citations a Form of Reward Hacking? A Pre-Registered Study of Post-Training and Citation Cues
+   ID: 2611.01313
+   Score: 1 / 5
+   Level: LOW
+   Groups: scientific_literature
+
+OUTPUT FILE:
+C:\Users\devir\AppData\Local\Temp\m1_audit_xhgptmdl\Gnana Prasuna\reference\m1_4_relevance_screening.csv
+
+IMPORTANT:
+This is keyword-based preliminary screening.
+No papers have been approved or excluded.
+Manual relevance review is still required.
+
+M1.4 RELEVANCE SCREENING COMPLETED
+
+--- stderr ---
+
+--- file changes vs original (isolated copy) ---
+(no files changed)

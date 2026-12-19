@@ -1,0 +1,16 @@
+script: src/update_legacy_arxiv_review.py
+ran_at_utc: 2026-12-18T18:22:40.562774+00:00
+argv: python src/update_legacy_arxiv_review.py
+exit_code: 0
+timed_out: False
+duration_s: 0.397
+--- stdout ---
+LEGACY ARXIV REVIEW UPDATED
+Records updated: 2
+Both articles remain pending_review.
+File: reference\batch_license_results.csv
+
+--- stderr ---
+
+--- file changes vs original (isolated copy) ---
+(no files changed)

@@ -1,0 +1,11 @@
+# M2-022 GROBID versions and live-run status (2026-12-18)
+
+Image tag pinned in docker/docker-compose.grobid.yml: grobid/grobid:0.8.1
+Image tag availability (docker manifest inspect): NOT YET CHECKED — Docker daemon not running on dev laptop.
+Docker daemon status (2026-12-18): NOT RUNNING (error: failed to connect to npipe:////./pipe/dockerDesktopLinuxEngine).
+Mocked HTTP client tests: tests/unit/test_grobid_client.py (10 tests) — PASS, see test_log.txt.
+Live TEI for the 4 reference PDFs: PENDING-EXTERNAL
+  Blocker: Docker Desktop / GROBID service not running on the dev laptop.
+  Command: Bash scripts/start_grobid.sh  then  python scripts/run_grobid_fixtures.py
+  Expected outputs: tests/fixtures/tei/{attention,bart,pegasus,scibert}.tei.xml and results/M2-022/live_run.json
+Live integration test (skips when service down): pytest -q -m grobid tests/integration/test_grobid_live.py

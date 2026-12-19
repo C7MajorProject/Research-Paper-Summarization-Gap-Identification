@@ -1,0 +1,33 @@
+{
+  "properties": {
+    "page": {
+      "title": "Page",
+      "type": "integer"
+    },
+    "x": {
+      "title": "X",
+      "type": "number"
+    },
+    "y": {
+      "title": "Y",
+      "type": "number"
+    },
+    "w": {
+      "title": "W",
+      "type": "number"
+    },
+    "h": {
+      "title": "H",
+      "type": "number"
+    }
+  },
+  "required": [
+    "page",
+    "x",
+    "y",
+    "w",
+    "h"
+  ],
+  "title": "Box",
+  "type": "object"
+}

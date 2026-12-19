@@ -1,0 +1,77 @@
+schema_version: 1
+task: M1-009
+# Source manifest for the M1-009 publication cutoffs.  Model publication dates
+# are fetched live from the arXiv API by m1/scripts/fetch_model_cutoffs.py; a
+# paper's first-submission date is used only as a conservative upper bound on
+# when its pretraining data could have been collected (the pretraining cutoff
+# itself is not stated in these model papers/cards).  The local Ollama model
+# tag has not been selected yet (Q-07), so its card-stated cutoff is
+# PENDING-EXTERNAL.
+safety_margin_hours: 48
+safety_margin_rationale: >-
+  Fixed 48-hour margin after the latest documented training-dataset
+  publication timestamp to absorb arXiv submission timezone/minute boundaries,
+  metadata propagation delays, and any small difference between an arXiv
+  announcement date and its submission record.  It is stated explicitly and
+  applied as an exclusive lower bound on both the cutoff timestamp and date.
+models:
+  - id: t5
+    label: "T5"
+    checkpoint_urls:
+      - "https://huggingface.co/google-t5/t5-base"
+    source_paper_arxiv_id: "1910.10683"
+    cutoff_basis: "paper_first_submission_upper_bound"
+    cutoff_status: "PROXY"
+  - id: bart
+    label: "BART"
+    checkpoint_urls:
+      - "https://huggingface.co/facebook/bart-base"
+    source_paper_arxiv_id: "1910.13461"
+    cutoff_basis: "paper_first_submission_upper_bound"
+    cutoff_status: "PROXY"
+  - id: pegasus
+    label: "PEGASUS"
+    checkpoint_urls:
+      - "https://huggingface.co/google/pegasus-large"
+      - "https://huggingface.co/google/pegasus-arxiv"
+    source_paper_arxiv_id: "1912.08777"
+    cutoff_basis: "paper_first_submission_upper_bound"
+    cutoff_status: "PROXY"
+  - id: led
+    label: "LED"
+    checkpoint_urls:
+      - "https://huggingface.co/allenai/led-base-16384"
+    source_paper_arxiv_id: "2004.05150"
+    cutoff_basis: "paper_first_submission_upper_bound"
+    cutoff_status: "PROXY"
+    note: "LED is introduced in the Longformer paper (arXiv:2004.05150), Appendix 7."
+  - id: longt5
+    label: "LongT5"
+    checkpoint_urls:
+      - "https://huggingface.co/google/long-t5-tglobal-base"
+    source_paper_arxiv_id: "2112.07916"
+    cutoff_basis: "paper_first_submission_upper_bound"
+    cutoff_status: "PROXY"
+  - id: ollama_local_llm
+    label: "Local Ollama LLM (M3-110)"
+    checkpoint_urls: []
+    source_paper_arxiv_id: null
+    cutoff_basis: "ollama_model_card_stated_cutoff"
+    cutoff_status: "PENDING-EXTERNAL"
+    blocker: >-
+      The Ollama model tag is not selected yet (Q-07). No card-stated
+      knowledge/pretraining cutoff can be recorded until a human/team chooses
+      the tag and verifies its model card; any selected LLM whose stated cutoff
+      is later than the computed M1-009 cutoff requires recomputation and
+      re-collection of the recent test set before M3-112 claims.
+datasets:
+  - id: own_corpus
+    path: "m1/data/corpus_manifest.csv"
+    published_field: "published"
+    primary_training_reference: true
+    note: "Frozen M1-005 OK-licensed seed corpus (26 papers)."
+  - id: m1_004_shortlist_pool
+    path: "m1/data/shortlist_final.csv"
+    published_field: "published"
+    primary_training_reference: false
+    note: "Prior M1-004/M1-003 development pool (30 papers); corroborates the latest publication timestamp."

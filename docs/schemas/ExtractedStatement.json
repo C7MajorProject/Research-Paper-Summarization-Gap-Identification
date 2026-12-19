@@ -1,0 +1,97 @@
+{
+  "$defs": {
+    "Evidence": {
+      "properties": {
+        "paper_id": {
+          "pattern": "^p_[0-9a-f]{12}$",
+          "title": "Paper Id",
+          "type": "string"
+        },
+        "section_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Section Id"
+        },
+        "heading_norm": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Heading Norm"
+        },
+        "page": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Page"
+        },
+        "para_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Para Id"
+        },
+        "sentence": {
+          "title": "Sentence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "paper_id",
+        "sentence"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "kind": {
+      "enum": [
+        "contribution",
+        "methodology",
+        "limitation",
+        "future_work"
+      ],
+      "title": "Kind",
+      "type": "string"
+    },
+    "evidence": {
+      "$ref": "#/$defs/Evidence"
+    },
+    "similarity_score": {
+      "title": "Similarity Score",
+      "type": "number"
+    }
+  },
+  "required": [
+    "kind",
+    "evidence",
+    "similarity_score"
+  ],
+  "title": "ExtractedStatement",
+  "type": "object"
+}

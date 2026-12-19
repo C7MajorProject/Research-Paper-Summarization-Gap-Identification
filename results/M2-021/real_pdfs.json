@@ -1,0 +1,94 @@
+{
+  "Attention Is All You Need (Transformers).pdf": {
+    "status": "ok",
+    "errors": [],
+    "sections": 84,
+    "headings": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "abstract",
+      "other",
+      "introduction"
+    ],
+    "refs": 40,
+    "title": "Attention Is All You Need",
+    "duration_s": 0.99,
+    "full_text_chars": 31674
+  },
+  "BART Denoising Sequence-to-Sequence Pre-training.pdf": {
+    "status": "ok",
+    "errors": [],
+    "sections": 139,
+    "headings": [
+      "abstract",
+      "other",
+      "other",
+      "introduction",
+      "other",
+      "method",
+      "other",
+      "method",
+      "other",
+      "other",
+      "other",
+      "other"
+    ],
+    "refs": 5,
+    "title": "BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generatio",
+    "duration_s": 0.29,
+    "full_text_chars": 32509
+  },
+  "PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf": {
+    "status": "ok",
+    "errors": [],
+    "sections": 1358,
+    "headings": [
+      "other",
+      "abstract",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "experiments",
+      "other"
+    ],
+    "refs": 1,
+    "title": "PEGASUS: Pre-training with Extracted Gap-sentences for Abstractive Summarization",
+    "duration_s": 2.23,
+    "full_text_chars": 280671
+  },
+  "SciBERT A Pretrained Language Model for Scientific Text.pdf": {
+    "status": "ok",
+    "errors": [],
+    "sections": 39,
+    "headings": [
+      "other",
+      "abstract",
+      "other",
+      "method",
+      "other",
+      "introduction",
+      "other",
+      "method",
+      "introduction",
+      "method",
+      "results",
+      "other"
+    ],
+    "refs": 1,
+    "title": "SCIBERT: A Pretrained Language Model for Scientific Text",
+    "duration_s": 0.47,
+    "full_text_chars": 22688
+  }
+}

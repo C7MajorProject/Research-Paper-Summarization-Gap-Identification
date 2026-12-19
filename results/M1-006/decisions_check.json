@@ -1,0 +1,83 @@
+{
+  "task": "M1-006",
+  "generated_utc": "2026-12-19T05:30:58.595256+00:00",
+  "doc": "m1/reports/DATASET_DECISIONS.md",
+  "registry_datasets": [
+    "arxiv",
+    "bagels",
+    "limitgen",
+    "multixscience",
+    "pubmed",
+    "scitldr"
+  ],
+  "decisions_parsed": {
+    "arxiv": "none",
+    "pubmed": "none",
+    "scitldr": "none",
+    "multixscience": "none",
+    "bagels": "none",
+    "limitgen": "gap-eval",
+    "recent_test": "summarisation-eval",
+    "own_corpus": "summarisation-eval"
+  },
+  "settings_evaluation_datasets": [
+    "limitgen"
+  ],
+  "dataset_checks": {
+    "arxiv": {
+      "licence_spdx": "UNKNOWN",
+      "registry_permits_evaluation": false,
+      "decision_use": "none",
+      "in_settings_evaluation_datasets": false
+    },
+    "bagels": {
+      "licence_spdx": "UNKNOWN",
+      "registry_permits_evaluation": false,
+      "decision_use": "none",
+      "in_settings_evaluation_datasets": false
+    },
+    "limitgen": {
+      "licence_spdx": "CC-BY-4.0",
+      "registry_permits_evaluation": true,
+      "decision_use": "gap-eval",
+      "in_settings_evaluation_datasets": true
+    },
+    "multixscience": {
+      "licence_spdx": "UNKNOWN",
+      "registry_permits_evaluation": false,
+      "decision_use": "none",
+      "in_settings_evaluation_datasets": false
+    },
+    "pubmed": {
+      "licence_spdx": "UNKNOWN",
+      "registry_permits_evaluation": false,
+      "decision_use": "none",
+      "in_settings_evaluation_datasets": false
+    },
+    "scitldr": {
+      "licence_spdx": "UNKNOWN",
+      "registry_permits_evaluation": false,
+      "decision_use": "none",
+      "in_settings_evaluation_datasets": false
+    }
+  },
+  "corpus_manifest": {
+    "rows": 26,
+    "licence_status_counts": {
+      "OK": 26
+    }
+  },
+  "m1_007": {
+    "limitgen_jsonl_exists": true,
+    "limitgen_summary_exists": true,
+    "bagels_manifest_exists": true,
+    "bagels_summary_exists": true,
+    "limitgen_items_total": 7046,
+    "limitgen_licence": "CC-BY-4.0",
+    "bagels_gate_blocked": true,
+    "bagels_content_downloaded": false
+  },
+  "error_count": 0,
+  "errors": [],
+  "passed": true
+}

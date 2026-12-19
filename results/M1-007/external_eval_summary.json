@@ -1,0 +1,94 @@
+{
+  "task": "M1-007",
+  "generated_utc": "2026-12-19T05:23:46.118429+00:00",
+  "dataset_id": "yale-nlp/LimitGen",
+  "source_revision": "b31bf061d6a111245ce97e51792fdcd7e0eb9233",
+  "licence": "CC-BY-4.0",
+  "licence_evidence_url": "https://arxiv.org/abs/2507.02694",
+  "licence_check": "ensure_limitgen_permitted('evaluation') passed via m1/data/licence_registry.yaml",
+  "seed": 42,
+  "split_method": "sha256(f'{seed}:limitgen:{subset}:{paper_id}') hash-ranked alternating dev/test per subset",
+  "split_manifest_path": "m1/data/limitgen_split_manifest.csv",
+  "split_manifest_sha256": "c41b4f3360f4f6f8267aaa6025a1aad6e98469110a5eba42427975d8fddf4a75",
+  "split_paper_counts": {
+    "human:dev": 500,
+    "human:test": 500,
+    "syn:dev": 221,
+    "syn:test": 221
+  },
+  "split_papers_total": 1442,
+  "jsonl_path": "m1/data/external_limitations_eval.jsonl",
+  "jsonl_sha256": "5c53b0701f1b01cf69bd80611e69827ec73fb679b435861fa2e4b4ff03f17e70",
+  "jsonl_bytes": 6253632,
+  "items_total": 7046,
+  "item_counts_by_subset_split": {
+    "human:dev": 2992,
+    "human:test": 3054,
+    "syn:dev": 493,
+    "syn:test": 507
+  },
+  "item_counts_by_category": {
+    "human:experimental design": 2134,
+    "human:literature review": 1034,
+    "human:methodology": 1430,
+    "human:result analysis": 1448,
+    "syn:ablation": 62,
+    "syn:analysis": 125,
+    "syn:baseline": 63,
+    "syn:citation": 84,
+    "syn:data": 125,
+    "syn:dataset": 62,
+    "syn:description": 83,
+    "syn:inappropriate": 125,
+    "syn:metric": 125,
+    "syn:replace": 63,
+    "syn:review": 83
+  },
+  "item_counts_by_mapped_label": {
+    "human:Evaluation Gap": 1448,
+    "human:Methodological Gap": 2464,
+    "human:NULL": 2134,
+    "syn:Dataset Gap": 125,
+    "syn:Evaluation Gap": 375,
+    "syn:Methodological Gap": 250,
+    "syn:NULL": 250
+  },
+  "mapping_coverage": {
+    "syn": {
+      "items": 1000,
+      "mapped": 750,
+      "null": 250,
+      "mapped_fraction": 0.75
+    },
+    "human": {
+      "items": 6046,
+      "mapped": 3912,
+      "null": 2134,
+      "mapped_fraction": 0.6470393648693351
+    }
+  },
+  "stats": {
+    "syn_annotations_read": 1000,
+    "human_comments_read": 6046,
+    "items_built": 7046,
+    "skipped_empty_syn": 0
+  },
+  "required_fields": [
+    "text",
+    "source_dataset",
+    "mapped_label"
+  ],
+  "extra_fields": [
+    "mapped_discourse",
+    "subset",
+    "source_id",
+    "source_category",
+    "split",
+    "mapping_note",
+    "source_revision",
+    "context",
+    "source_file"
+  ],
+  "null_label_policy": "mapped_label is null where the source category is ambiguous under m0/GAP_DEFINITION.md (LimitGen-Syn review/citation/description; LimitGen-Human experimental design); never guessed.",
+  "bagels_status": "PENDING-EXTERNAL (licence UNKNOWN; no BAGELS content downloaded or included)"
+}

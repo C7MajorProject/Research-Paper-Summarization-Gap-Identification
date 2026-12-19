@@ -1,0 +1,46 @@
+{
+  "contributions": [
+    "We experiment with several previously proposed and novel transformations, but we believe there is a significant potential for development of other new alternatives.",
+    "The representations produced by BART can be used in several ways for downstream applications."
+  ],
+  "methodology": [
+    "Regularizing neural networks by penalizing confident output distributions.",
+    "Recent work has shown that very strong performance can be achieved by training for longer (Liu et al., 2019), by tying parameters across layers (Lan et al., 2019), and by masking spans instead of words (Joshi et al., 2019).",
+    "However, we do make minor changes to the learning rate and usage of layer normalisation in order to improve performance (tuning these separately for each objective)."
+  ],
+  "limitations": [
+    "To help the model better fit the data, we disabled dropout for the final 10% of training steps.",
+    "This study allows us to carefully control for a number of factors, including data and optimization parameters, which have been shown to be as important for overall performance as the selection of training objectives (Liu et al., 2019)."
+  ],
+  "future_work": [
+    "We experiment with several previously proposed and novel transformations, but we believe there is a significant potential for development of other new alternatives.",
+    "However, these methods typically focus on particular types of end tasks (e.g. span prediction, generation, etc.), limiting their applicability.",
+    "We also report ablation experiments that replicate other pretraining schemes within the BART framework, to better measure which factors most influence end-task performance."
+  ],
+  "identified_gaps": [
+    {
+      "gap_category": "Future Scope Gap",
+      "confidence_score": 0.428,
+      "statement": "We experiment with several previously proposed and novel transformations, but we believe there is a significant potential for development of other new alternatives.",
+      "recommendation": "Extend the proposed framework to multi-task transfer, edge streaming, or cross-modal environments."
+    },
+    {
+      "gap_category": "Future Scope Gap",
+      "confidence_score": 0.416,
+      "statement": "However, these methods typically focus on particular types of end tasks (e.g. span prediction, generation, etc.), limiting their applicability.",
+      "recommendation": "Extend the proposed framework to multi-task transfer, edge streaming, or cross-modal environments."
+    },
+    {
+      "gap_category": "Future Scope Gap",
+      "confidence_score": 0.344,
+      "statement": "We also report ablation experiments that replicate other pretraining schemes within the BART framework, to better measure which factors most influence end-task performance.",
+      "recommendation": "Extend the proposed framework to multi-task transfer, edge streaming, or cross-modal environments."
+    },
+    {
+      "gap_category": "Dataset Gap",
+      "confidence_score": 0.304,
+      "statement": "To help the model better fit the data, we disabled dropout for the final 10% of training steps.",
+      "recommendation": "Benchmark generalization across low-resource, out-of-domain, or specialized scientific corpora."
+    }
+  ]
+}

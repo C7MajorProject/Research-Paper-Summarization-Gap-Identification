@@ -1,0 +1,35 @@
+# CSM-C07 core settings (M2-001). Secrets come from env vars, never this file.
+grobid_url: "http://localhost:8070"
+grobid_timeout_s: 120
+semantic_scholar_base_url: "https://api.semanticscholar.org/graph/v1"
+semantic_scholar_timeout_s: 30
+semantic_scholar_max_retries: 5
+semantic_scholar_cache_ttl_days: 7
+semantic_scholar_max_links: 500
+max_pdf_mb: 50
+contact_email: "csm-c07@example.edu"
+parser_quality:
+  min_sections: 3
+  min_chars: 3000
+paths:
+  data: "data"
+  cache: "data/cache"
+  results: "results"
+  pdfs: "data/pdfs"
+  parsed_cache: "data/cache/parsed"
+  tei_cache: "data/cache/tei"
+  s2_cache: "data/cache/s2"
+  db: "data/csmc07.sqlite"
+seed: 42
+rating_features:
+  - arxiv
+  - scitldr
+  - multixscience
+  - bagels
+  - limitgen
+  - recent_test
+# Dataset-level cleared for evaluation in m1/data/licence_registry.yaml (M1-002).
+# Only datasets with a known licence permitting evaluation may be listed here;
+# per-paper cleared corpora are tracked in m1/data/corpus_manifest.csv.
+evaluation_datasets:
+  - limitgen

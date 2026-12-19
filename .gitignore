@@ -216,3 +216,35 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- CSM-C07 project additions (M0-M3) ---
+# Root data/ holds downloaded datasets/PDFs (ignored); m1/data/ holds tracked
+# licence/manifest/report CSV+YAML deliverables and must NOT be ignored.
+/data/
+models/
+.env
+.env.*
+!.env.example
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+*.onnx
+*.gguf
+*.pdf
+*.pdf.tmp
+*.tei.xml
+.cache/
+hf_cache/
+Sathwik/
+project-plan/**/__pycache__/
+results/**/raw/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+# allow synthetic TEI test fixtures (never live TEI under data/)
+!tests/fixtures/tei/
+!tests/fixtures/tei/*.tei.xml
+# evidence logs under results/ are part of the reproducible record
+!results/**/*.log

@@ -1,0 +1,8 @@
+{
+  "fixtures": [
+    "synthetic_paper",
+    "bart_paper",
+    "scibert_paper"
+  ],
+  "seed": 42
+}

@@ -1,0 +1,22 @@
+{
+  "task": "M1-004",
+  "row_count": 30,
+  "final_decision_counts": {
+    "Y": 6,
+    "N": 24
+  },
+  "licence_counts": {
+    "OK": 19,
+    "RESTRICTED": 11
+  },
+  "approved_ids": [
+    "2609.05505",
+    "2609.19601",
+    "2609.17291",
+    "2609.22248",
+    "2608.07250",
+    "2608.26145"
+  ],
+  "pending_human_approval": true,
+  "empty_column_count": 0
+}

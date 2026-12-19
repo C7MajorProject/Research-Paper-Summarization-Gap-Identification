@@ -1,0 +1,19 @@
+script: src/update_pubmed_3770628_review.py
+ran_at_utc: 2026-12-18T18:22:41.011182+00:00
+argv: python src/update_pubmed_3770628_review.py
+exit_code: 0
+timed_out: False
+duration_s: 0.359
+--- stdout ---
+
+PMC3770628 LICENCE REVIEW UPDATED
+Article ID: PMC3770628
+Article-specific evidence recorded.
+Exact CC version: not confirmed.
+Status: pending_review
+File: reference\batch_license_results.csv
+
+--- stderr ---
+
+--- file changes vs original (isolated copy) ---
+(no files changed)
