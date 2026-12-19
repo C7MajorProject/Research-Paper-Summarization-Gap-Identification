@@ -26,6 +26,8 @@ A **cross-paper gap** is a statement recurring across **≥2 independent papers*
 
 Mapping from external labels: LimitGen aspects map as Methodology→Methodological; Experimental Design (limited/inappropriate datasets, no ablation, insufficient baselines)→Dataset or Evaluation; Result Analysis→Evaluation; Literature Review→Methodological unless it concerns application scope. Clarity/Others map to `null`/unmapped unless a human adjudicates. BAGELS author-vs-review limitations are task views, not gap categories; map by content or leave `null`. Record ambiguity rather than force a single label.
 
+The frozen, machine-enforced implementation of this mapping (per subtype, with lossiness notes and `null` policy) is `m1/LABEL_MAPPING.md` and `src/csmc07/data/mapping.py` (M1-007).
+
 ## 3. What is NOT claimed
 - **Not novelty:** "gap" means an evidence-backed limitation or open direction, not a claim that no one has addressed it. Novelty requires a documented literature/citation search beyond this definition.
 - **Not truth:** LLM-generated limitation/future-work statements are hypotheses; the definition requires textual evidence, not that the limitation is factually correct or important.
