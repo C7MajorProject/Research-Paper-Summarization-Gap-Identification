@@ -3,6 +3,7 @@
 Schema and contract changes (newest first). Plan: `project-plan/`; contracts: `project-plan/docs/DATA_AND_API_CONTRACTS.md`.
 
 ## 2026-12-19
+- **M1-005 — frozen seed corpus manifest**: added `src/csmc07/manifest.py`, `m1/scripts/build_corpus_manifest.py`, `m1/scripts/fetch_corpus_pdfs.py`, `tests/unit/test_manifest.py`, and `m1/data/corpus_manifest.csv` (26 OK-licensed arXiv papers: 19 shortlist + 7 targeted extras). Deterministic hash splits seeded 42: parser test 16, gap dev/test 13/13 disjoint, synthesis 3 topics x 5-8 (8/8/5). `fetch_corpus_pdfs.py` downloads only `licence_status=OK` rows (3 s spacing, `%PDF` check, SHA-256; reuses ignored `data/shortlist_pdfs/` cache, writes ignored `data/corpus_pdfs/`).
 - **M1-002 — licence registry**: added `m1/data/licence_registry.yaml` (6 dataset entries, 8 paper entries; UNKNOWN never guessed), `src/csmc07/licences.py` (`load_registry`, `is_use_permitted`, paper PDF redistribution guard), and `tests/unit/test_licences.py` (16 tests including config tests). Added `evaluation_datasets` config field (`config/settings.yaml`, `Settings.evaluation_datasets`) listing only dataset-level cleared evaluation datasets (`limitgen`); remaining dataset licences stay `UNKNOWN`/`PENDING-EXTERNAL` pending human confirmation.
 
 ## 2026-12-18
