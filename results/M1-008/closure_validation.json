@@ -1,0 +1,592 @@
+{
+  "task": "M1-008",
+  "generated_utc": "2026-12-20T03:54:33.212143+00:00",
+  "closure_report": "m1/reports/M1_CLOSURE.md",
+  "overall_passed": true,
+  "checks": [
+    {
+      "name": "required_artefacts_exist",
+      "passed": true,
+      "detail": {
+        "checked": 62,
+        "missing": []
+      }
+    },
+    {
+      "name": "closure_report_has_requirements_and_artefact_index",
+      "passed": true,
+      "detail": {
+        "report": "m1/reports/M1_CLOSURE.md",
+        "missing_tokens": [],
+        "missing_artefact_paths": [],
+        "missing_output_paths": [],
+        "no_approval_claim_marker": true
+      }
+    },
+    {
+      "name": "registry_matches_fail_closed_decisions",
+      "passed": true,
+      "detail": {
+        "registry_ids": [
+          "arxiv",
+          "bagels",
+          "limitgen",
+          "multixscience",
+          "pubmed",
+          "scitldr"
+        ],
+        "unknown_datasets": [
+          "arxiv",
+          "bagels",
+          "multixscience",
+          "pubmed",
+          "scitldr"
+        ],
+        "known_datasets": [
+          "limitgen"
+        ],
+        "evaluation_datasets": [
+          "limitgen"
+        ]
+      }
+    },
+    {
+      "name": "decisions_check_m1_006_passes",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "error_count": 0,
+        "decisions_parsed": {
+          "arxiv": "none",
+          "pubmed": "none",
+          "scitldr": "none",
+          "multixscience": "none",
+          "bagels": "none",
+          "limitgen": "gap-eval",
+          "recent_test": "summarisation-eval",
+          "own_corpus": "summarisation-eval"
+        }
+      }
+    },
+    {
+      "name": "seed_corpus_manifest_consistent",
+      "passed": true,
+      "detail": {
+        "rows": 26,
+        "gap_dev": 13,
+        "gap_test": 13,
+        "gap_overlap": 0,
+        "parser_test": 16,
+        "synthesis": 21
+      }
+    },
+    {
+      "name": "shortlist_licence_and_approval_pending_human",
+      "passed": true,
+      "detail": {
+        "licence_counts": {
+          "OK": 19,
+          "RESTRICTED": 11,
+          "UNKNOWN": 0
+        },
+        "final_decision_counts": {
+          "Y": 6,
+          "N": 24
+        },
+        "approval_values": [
+          [
+            "PENDING-HUMAN",
+            "PENDING-HUMAN"
+          ]
+        ],
+        "row_count": 30
+      }
+    },
+    {
+      "name": "limitgen_gap_eval_evidence_consistent",
+      "passed": true,
+      "detail": {
+        "items": 7046,
+        "mapped": 4662,
+        "null": 2384,
+        "labels": [
+          "Dataset Gap",
+          "Evaluation Gap",
+          "Methodological Gap"
+        ],
+        "split_papers": 1442
+      }
+    },
+    {
+      "name": "bagels_id_only_blocked_consistent",
+      "passed": true,
+      "detail": {
+        "manifest_rows": 13986,
+        "split_counts": {
+          "dev": 6993,
+          "test": 6993
+        },
+        "fields": [
+          "item_id",
+          "folder",
+          "split",
+          "seed",
+          "source_revision"
+        ],
+        "content_downloaded": false
+      }
+    },
+    {
+      "name": "recent_test_validation_and_final_audit_pass",
+      "passed": true,
+      "detail": {
+        "rows": 50,
+        "min_submitted_date": "2026-10-31T08:31:09Z",
+        "cutoff_timestamp_utc": "2026-10-30T04:34:32Z",
+        "cutoff_date": "2026-10-30",
+        "validation_checks": 45,
+        "final_audit_checks": 6
+      }
+    },
+    {
+      "name": "recent_test_contamination_gate_blocks_full_claim",
+      "passed": true,
+      "detail": {
+        "status": "PARTIAL",
+        "valid_for_all_evaluated_models": false,
+        "full_contamination_validity": false,
+        "m3_112_full_claim_permitted": false,
+        "require_full_raises": true,
+        "pairwise_8gram_overlap_pairs": 25
+      }
+    },
+    {
+      "name": "protocol_targets_frozen_and_validation_passes",
+      "passed": true,
+      "detail": {
+        "targets_sha256": "42b95bcbcc06a466816fc90df3d76c2857b8498f08177d4da2581da5e32850ad",
+        "validation_checks": 13,
+        "tag_exists": true,
+        "tag_target_commit": "392afd99e5691a83207c9e6475e9c986dd0c2cba",
+        "tag_target_subject": "M1-010: frozen evaluation protocol and targets (protocol-m1-v1)"
+      }
+    },
+    {
+      "name": "protocol_no_approval_and_hypotheses_proposed",
+      "passed": true,
+      "detail": {
+        "approval_status": "PENDING-EXTERNAL",
+        "approved": false,
+        "hypotheses": [
+          [
+            "H1",
+            "PROPOSED_PENDING_APPROVAL",
+            "NOT_RUN"
+          ],
+          [
+            "H2",
+            "PROPOSED_PENDING_APPROVAL",
+            "NOT_RUN"
+          ],
+          [
+            "H3",
+            "PROPOSED_PENDING_APPROVAL",
+            "NOT_RUN"
+          ],
+          [
+            "H4",
+            "PROPOSED_PENDING_APPROVAL",
+            "NOT_RUN"
+          ],
+          [
+            "H5",
+            "PROPOSED_PENDING_APPROVAL",
+            "NOT_RUN"
+          ]
+        ],
+        "active_gpu_hours": 0.0,
+        "proposed_cap_gpu_hours": 61.0
+      }
+    },
+    {
+      "name": "data_cards_script_generated_and_hashes_match",
+      "passed": true,
+      "detail": {
+        "cards": {
+          "arxiv_pubmed_subset": "10a3073d250daf4f52a72c1946d0ce6ae3327e2cbbd5d84ef09b2fe471e89ba4",
+          "scitldr": "a93d0abfbbebbb65e1740e93dcf4d2ef6dc7e113a8f55dfb4774447bb86796df",
+          "multixscience": "b265f10e5ff6b3a0de549e729fa96590331f185234b13f8b25ac6e86d27d31ea",
+          "bagels": "a0dea691b5524e59eed3de65979a9f219c7c0b0d000820d0955aecc77b9f87fb",
+          "limitgen": "3ea6ed78855d9e2b63a1d4fdd140bc6a2822959eeb9a432313fa37bc1dc3b344",
+          "recent_test": "4d44b379ad24c55707a89e826e82dde9aa9fb5f242020d47c4c2f97df8ff12aa"
+        },
+        "checks": 27,
+        "generator_sha256": "8e2ed9adb1f6357b23003c11593ce0962aa07a1fe2a2f94e317837b5b7c41440"
+      }
+    },
+    {
+      "name": "no_fabricated_approval_claim",
+      "passed": true,
+      "detail": {
+        "forbidden_hits": [],
+        "q09_approved": false
+      }
+    },
+    {
+      "name": "m1_001_claim_audit_recorded",
+      "passed": true,
+      "detail": {
+        "claim_count": 28,
+        "matches": {
+          "NA": 17,
+          "Y": 10,
+          "N": 1
+        }
+      }
+    }
+  ],
+  "failed_checks": [],
+  "requirements": {
+    "M1-R1": {
+      "official": "1.1 arXiv/PubMed long-summarisation subset",
+      "recorded_state": "PENDING-EXTERNAL (decision/card complete; content blocked)",
+      "evidence": [
+        "m1/reports/DATASET_DECISIONS.md",
+        "m1/data_cards/arxiv_pubmed_subset.md",
+        "results/M1-002/registry_check.json",
+        "results/M1-011/cards_summary.json"
+      ],
+      "pending": "Dataset-level licence UNKNOWN for arxiv and pubmed; active sizes 0/0/0; no content downloaded."
+    },
+    "M1-R2": {
+      "official": "1.2 SciTLDR, Multi-XScience",
+      "recorded_state": "PENDING-EXTERNAL (decisions/cards complete; content blocked)",
+      "evidence": [
+        "m1/reports/DATASET_DECISIONS.md",
+        "m1/data_cards/scitldr.md",
+        "m1/data_cards/multixscience.md",
+        "results/M1-001/external_checks.json",
+        "results/M1-002/registry_check.json"
+      ],
+      "pending": "Dataset-level licence UNKNOWN for both datasets; active sizes 0/0/0; no content downloaded."
+    },
+    "M1-R3": {
+      "official": "1.3 BAGELS and LimitGen splits",
+      "recorded_state": "TESTED (LimitGen) / PENDING-EXTERNAL (BAGELS content)",
+      "evidence": [
+        "m1/reports/M1_007_GAP_EVAL_DECISION.md",
+        "m1/LABEL_MAPPING.md",
+        "m1/data_cards/limitgen.md",
+        "m1/data_cards/bagels.md",
+        "results/M1-007/external_eval_summary.json",
+        "results/M1-007/bagels_split_summary.json"
+      ],
+      "pending": "BAGELS dataset licence UNKNOWN/PENDING-EXTERNAL; loader fails closed; only ID-only manifest (13,986 IDs) exists."
+    },
+    "M1-R4": {
+      "official": "1.4 Recent-paper test set with contamination control",
+      "recorded_state": "TESTED (local validation complete; full contamination validity PENDING-EXTERNAL Q-07)",
+      "evidence": [
+        "m1/reports/CONTAMINATION_CONTROL.md",
+        "m1/data_cards/recent_test.md",
+        "m1/data/recent_test_set.csv",
+        "results/M1-009/summary.json",
+        "results/M1-009/validation_report.json",
+        "results/M1-009/final_audit.json",
+        "results/M1-009/contamination_check.json"
+      ],
+      "pending": "Q-07 Ollama tag/cutoff unresolved: valid_for_all_evaluated_models=false; contamination gate PARTIAL; M3-112 full claim blocked; local checks cannot exclude closed-model/closed-corpus contamination."
+    },
+    "M1-R5": {
+      "official": "1.5 Numeric targets",
+      "recorded_state": "FROZEN and TESTED (approval PENDING-EXTERNAL Q-09)",
+      "evidence": [
+        "m1/reports/PROTOCOL.md",
+        "config/m3/targets.yaml",
+        "results/M1-010/protocol_validation.json",
+        "results/M1-010/validation_console.txt"
+      ],
+      "pending": "Q-09 approvals blank; Q-10 budget proposed 61.0 GPU-h not approved (0.0 active); Q-06b fine-tune checkpoints unresolved; no pilot CI."
+    },
+    "M1-R6": {
+      "official": "Deliverable: protocol + data cards",
+      "recorded_state": "TESTED",
+      "evidence": [
+        "m1/reports/PROTOCOL.md",
+        "m1/data_cards/arxiv_pubmed_subset.md",
+        "m1/data_cards/scitldr.md",
+        "m1/data_cards/multixscience.md",
+        "m1/data_cards/bagels.md",
+        "m1/data_cards/limitgen.md",
+        "m1/data_cards/recent_test.md",
+        "m1/scripts/make_data_cards.py",
+        "m1/data/licence_registry.yaml",
+        "results/M1-011/cards_summary.json",
+        "results/M1-002/registry_check.json"
+      ],
+      "pending": "No team or guide approval claimed; registry review for five UNKNOWN datasets PENDING-EXTERNAL/PENDING-HUMAN."
+    }
+  },
+  "artefact_index": [
+    {
+      "path": "m1/reports/M1_CLOSURE.md",
+      "role": "M1-008 closure report (this report)"
+    },
+    {
+      "path": "m1/scripts/check_m1_closure.py",
+      "role": "M1-008 closure verification script"
+    },
+    {
+      "path": "tests/unit/test_m1_closure.py",
+      "role": "M1-008 closure tests"
+    },
+    {
+      "path": "m1/reports/M1_AUDIT.md",
+      "role": "M1-001 re-audit report"
+    },
+    {
+      "path": "m1/reports/DATASET_DECISIONS.md",
+      "role": "M1-006 dataset decision record"
+    },
+    {
+      "path": "m1/reports/M1_007_GAP_EVAL_DECISION.md",
+      "role": "M1-007 LimitGen/BAGELS decision"
+    },
+    {
+      "path": "m1/reports/CONTAMINATION_CONTROL.md",
+      "role": "M1-009 recent-test contamination report"
+    },
+    {
+      "path": "m1/reports/PROTOCOL.md",
+      "role": "M1-010 frozen protocol report"
+    },
+    {
+      "path": "m1/reports/M1_SHORTLIST_APPROVAL.md",
+      "role": "M1-004 shortlist approval record (PENDING-HUMAN)"
+    },
+    {
+      "path": "m1/LABEL_MAPPING.md",
+      "role": "M1-007 canonical gap-label mapping"
+    },
+    {
+      "path": "m1/data_cards/arxiv_pubmed_subset.md",
+      "role": "M1-011 data card"
+    },
+    {
+      "path": "m1/data_cards/scitldr.md",
+      "role": "M1-011 data card"
+    },
+    {
+      "path": "m1/data_cards/multixscience.md",
+      "role": "M1-011 data card"
+    },
+    {
+      "path": "m1/data_cards/bagels.md",
+      "role": "M1-011 data card"
+    },
+    {
+      "path": "m1/data_cards/limitgen.md",
+      "role": "M1-011 data card"
+    },
+    {
+      "path": "m1/data_cards/recent_test.md",
+      "role": "M1-011 data card"
+    },
+    {
+      "path": "m1/data/licence_registry.yaml",
+      "role": "M1-002 dataset/paper licence registry"
+    },
+    {
+      "path": "m1/data/shortlist_licence_check.csv",
+      "role": "M1-003 30-row shortlist licence check"
+    },
+    {
+      "path": "m1/data/shortlist_final.csv",
+      "role": "M1-004 full-text shortlist inspection"
+    },
+    {
+      "path": "m1/data/corpus_manifest.csv",
+      "role": "M1-005 frozen seed corpus manifest"
+    },
+    {
+      "path": "m1/data/limitgen_source_manifest.json",
+      "role": "M1-007 LimitGen source manifest"
+    },
+    {
+      "path": "m1/data/limitgen_split_manifest.csv",
+      "role": "M1-007 LimitGen paper split manifest"
+    },
+    {
+      "path": "m1/data/external_limitations_eval.jsonl",
+      "role": "M1-007 LimitGen eval items (7,046)"
+    },
+    {
+      "path": "m1/data/bagels_split_manifest.csv",
+      "role": "M1-007 BAGELS ID-only split manifest"
+    },
+    {
+      "path": "m1/data/model_cutoff_sources.yaml",
+      "role": "M1-009 model cutoff source config"
+    },
+    {
+      "path": "m1/data/recent_test_set.csv",
+      "role": "M1-009 recent-paper test set (50 rows)"
+    },
+    {
+      "path": "config/m3/targets.yaml",
+      "role": "M1-010 frozen protocol targets"
+    },
+    {
+      "path": "src/csmc07/licences.py",
+      "role": "M1-002 programme licence gate"
+    },
+    {
+      "path": "src/csmc07/manifest.py",
+      "role": "M1-005 manifest validator"
+    },
+    {
+      "path": "src/csmc07/targets.py",
+      "role": "M1-010 targets loader"
+    },
+    {
+      "path": "src/csmc07/data/bagels.py",
+      "role": "M1-007 BAGELS fail-closed loader"
+    },
+    {
+      "path": "src/csmc07/data/limitgen.py",
+      "role": "M1-007 LimitGen loader"
+    },
+    {
+      "path": "src/csmc07/data/recent.py",
+      "role": "M1-009 recent test/contamination gate"
+    },
+    {
+      "path": "src/csmc07/data/mapping.py",
+      "role": "M1-007 label mapping helpers"
+    },
+    {
+      "path": "m1/scripts/make_data_cards.py",
+      "role": "M1-011 deterministic data-card generator"
+    },
+    {
+      "path": "m1/scripts/validate_protocol.py",
+      "role": "M1-010 protocol validator"
+    },
+    {
+      "path": "m1/scripts/audit_m1_009.py",
+      "role": "M1-009 final audit script"
+    },
+    {
+      "path": "results/M1-001/claims_check.json",
+      "role": "M1-001 claim check (28 claims)"
+    },
+    {
+      "path": "results/M1-001/external_checks.json",
+      "role": "M1-001 live HF metadata check"
+    },
+    {
+      "path": "results/M1-002/registry_check.json",
+      "role": "M1-002 registry check evidence"
+    },
+    {
+      "path": "results/M1-003/summary.json",
+      "role": "M1-003 licence check summary"
+    },
+    {
+      "path": "results/M1-004/summary.json",
+      "role": "M1-004 full-text summary"
+    },
+    {
+      "path": "results/M1-005/manifest_summary.json",
+      "role": "M1-005 manifest summary"
+    },
+    {
+      "path": "results/M1-006/decisions_check.json",
+      "role": "M1-006 decision consistency check"
+    },
+    {
+      "path": "results/M1-007/external_eval_summary.json",
+      "role": "M1-007 LimitGen eval summary"
+    },
+    {
+      "path": "results/M1-007/bagels_split_summary.json",
+      "role": "M1-007 BAGELS summary"
+    },
+    {
+      "path": "results/M1-009/summary.json",
+      "role": "M1-009 recent-test summary"
+    },
+    {
+      "path": "results/M1-009/validation_report.json",
+      "role": "M1-009 validator report (45 checks)"
+    },
+    {
+      "path": "results/M1-009/final_audit.json",
+      "role": "M1-009 final audit (6 checks)"
+    },
+    {
+      "path": "results/M1-009/contamination_check.json",
+      "role": "M1-009 contamination evidence"
+    },
+    {
+      "path": "results/M1-010/protocol_validation.json",
+      "role": "M1-010 protocol validation (13 checks)"
+    },
+    {
+      "path": "results/M1-011/cards_summary.json",
+      "role": "M1-011 generated cards summary"
+    },
+    {
+      "path": "results/M1-011/check_console.txt",
+      "role": "M1-011 --check console log"
+    },
+    {
+      "path": "results/M1-011/generate_console.txt",
+      "role": "M1-011 generation console log"
+    },
+    {
+      "path": "tests/unit/test_licences.py",
+      "role": "M1-002 tests"
+    },
+    {
+      "path": "tests/unit/test_manifest.py",
+      "role": "M1-005 tests"
+    },
+    {
+      "path": "tests/unit/test_data_limitgen.py",
+      "role": "M1-007 LimitGen tests"
+    },
+    {
+      "path": "tests/unit/test_data_bagels.py",
+      "role": "M1-007 BAGELS tests"
+    },
+    {
+      "path": "tests/unit/test_data_recent.py",
+      "role": "M1-009 recent-test tests"
+    },
+    {
+      "path": "tests/unit/test_targets.py",
+      "role": "M1-010 targets tests"
+    },
+    {
+      "path": "tests/unit/test_data_cards.py",
+      "role": "M1-011 data-card tests"
+    }
+  ],
+  "blockers": {
+    "Q-03": "PR #1 / branch handling unresolved (docs/PLAN_DELTAS.md D-01); do not merge PR #1 or copy M5 code without team direction.",
+    "Q-05": "Base paper recommendation BAGELS awaits guide confirmation (STATUS.md M0-005, PENDING-HUMAN).",
+    "Q-06b": "Fine-tune mode/checkpoints unresolved; M3-104 must freeze config/m3/protocol.yaml and tag protocol-v1 with guide OK.",
+    "Q-07": "Ollama model tag/cutoff unresolved; valid_for_all_evaluated_models=false; recent-test contamination gate PARTIAL and M3-112 full claim blocked.",
+    "Q-09": "Numeric targets approval PENDING-EXTERNAL; approval fields blank/null; H1-H5 are proposed hypotheses (NOT_RUN), not approved outcomes.",
+    "Q-10": "GPU/Colab/Kaggle budget unresolved; proposed 61.0 GPU-h cap not approved; 0.0 active GPU-h; laptop has no GPU.",
+    "licences": "Dataset-level licence UNKNOWN for arxiv, pubmed, scitldr, multixscience, bagels (PENDING-EXTERNAL); only limitgen CC-BY-4.0 cleared; recent_test/own_corpus per-paper OK only.",
+    "shortlist": "M1-004 shortlist approval PENDING-HUMAN (all 30 rows approved_by/approval_date=PENDING-HUMAN; 6 provisional Y); no approval claimed.",
+    "M1-006": "Dataset decision record DATASET_DECISIONS.md human sign-off blank/PENDING-HUMAN.",
+    "recent_test_handoff": "Before M3 fine-tuning, re-run identity + substantive 8-gram overlap checks against every M3 train/val manifest; local M1 checks cannot exclude closed-model/closed-corpus contamination.",
+    "CI_width": "No pilot run: pilot_run_exists=false, empirical_half_width=null, PENDING-EXTERNAL; analytic grid only.",
+    "M2-022/023": "Live GROBID TEI run PENDING-EXTERNAL (Docker daemon not running; run bash scripts/start_grobid.sh then python scripts/run_grobid_fixtures.py).",
+    "M2-031": "papermage mandatory adapter/comparison not yet implemented/run; must appear as third parser column or document exact install blocker.",
+    "M2-semanticscholar": "Semantic Scholar live access returned HTTP 429 unauthenticated (docs/PLAN_DELTAS.md D-04); live smoke run PENDING-EXTERNAL pending API key/rate limit."
+  }
+}
