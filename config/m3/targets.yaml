@@ -1,0 +1,890 @@
+# CSM-C07 M1-010 frozen protocol targets (pre-registration).
+# Protocol version/tag: protocol-m1-v1.  This file fixes dataset selection,
+# split sizes, metrics, proposed hypotheses, seeds, compute budget and the
+# recent-test contamination policy BEFORE any M3 experiment.  Any change after
+# the protocol-m1-v1 tag requires a new protocol version and tag; never edit
+# silently.
+#
+# Human approval (Q-09) is NOT recorded: approval fields are intentionally
+# blank/null and approval_status is PENDING-EXTERNAL.
+schema_version: 1
+protocol_id: "protocol-m1-v1"
+protocol_version: "m1-v1"
+status: "FROZEN"
+frozen_on: "2026-12-20"
+freeze_scope: >-
+  M1-010 pre-registration for M3/M2/M1 consumers: dataset selection and split
+  definitions, evaluation metrics and calculation procedures, proposed numeric
+  hypotheses (not outcomes), seeds, planning compute budget, model-comparison
+  and reproducibility requirements, and recent-test contamination policy.
+  G1 checkpoint: no M3 training or full-contract evaluation may run against a
+  different size/target until a new protocol version is tagged.
+supersedes: null
+protocol_tags:
+  m1_freeze_tag: "protocol-m1-v1"
+  m3_equal_budget_freeze_tag_later: "protocol-v1"
+  m3_note: >-
+    M3-104 must later freeze the equal-budget recipe in config/m3/protocol.yaml
+    and tag protocol-v1 before M3-105..107 start.  M3-104, M3-102, M3-112 and
+    downstream consumers must read dataset sizes, seeds and targets from this
+    frozen M1 file and must not alter them silently.
+approval:
+  question: "Q-09"
+  approval_status: "PENDING-EXTERNAL"
+  approved: false
+  team_approver: null
+  team_signature: null
+  team_date: null
+  guide_approver: null
+  guide_signature: null
+  guide_date: null
+  approval_record_path: null
+  statement: >-
+    No team or guide approval signature/date has been recorded.  Every entry
+    under numeric_targets is a PROPOSED hypothesis/threshold for human review
+    (Q-09), not an approved commitment and not an achieved result.  Blank
+    fields must be filled only by a human with a date and an approval record;
+    the agent must never fabricate approval.
+
+global:
+  master_seed: 42
+  split_seed: 42
+  data_subsample_seed: 42
+  bootstrap_seed: 42
+  evidence_root: "results/M1-010"
+  protocol_report: "m1/reports/PROTOCOL.md"
+  targets_config: "config/m3/targets.yaml"
+  seed_note: >-
+    Seed 42 is the master/frozen-split/subsampling/bootstrap seed.  Training
+    seeds 42, 43 and 44 are the planned full comparison seeds; see seeds below.
+
+datasets:
+  arxiv:
+    display_name: "arXiv long-summarisation subset (scientific_papers arXiv configuration)"
+    registry_ids: ["arxiv"]
+    use: "none"
+    status: "PENDING-EXTERNAL"
+    licence_status: "UNKNOWN"
+    licence_permits_use: false
+    licence_evidence_url: "https://huggingface.co/datasets/armanc/scientific_papers"
+    blocker: >-
+      Dataset-level licence is UNKNOWN (HF metadata license:unknown; the
+      Apache-2.0 LICENSE covers code, not article texts).  M1-006 decision is
+      use=none.  A human must record a known licence permitting the intended
+      use in m1/data/licence_registry.yaml before any download, training or
+      evaluation; no content has been downloaded by this protocol.
+    sizes:
+      train: 0
+      val: 0
+      test: 0
+    seed: 42
+    subset_definition: >-
+      HF armanc/scientific_papers, arXiv configuration.  Source is paper body
+      (article_text) with the abstract removed; target is abstract_text; strip
+      <S>/</S> sentinels and normalise whitespace.
+    selection_rule: >-
+      No rows may be loaded while licence_permits_use is false.  If a human
+      clears the licence in m1/data/licence_registry.yaml, a new protocol
+      revision must activate the pre-registered deterministic hash-ranked
+      subsample from the official train/validation/test splits (seed 42):
+      order rows by sha256(f"{seed}:arxiv:{split}:{stable_id}") ascending,
+      tie-break by canonical JSON row, take train 5,000 / val 500 / test 500.
+      Never tune on test.
+    proposed_if_cleared:
+      target_use: "summarisation-eval"
+      sizes:
+        train: 5000
+        val: 500
+        test: 500
+      selection_rule: >-
+        Deterministic sha256 hash-ranked subsample of each official split,
+        seed 42, ordering key sha256(f"{seed}:arxiv:{split}:{stable_id}") with
+        canonical-JSON tie-break; abstract removed from source and 8-gram
+        leakage assertion enforced; test untouched during tuning.
+    split_manifest: null
+    evidence:
+      - "m1/reports/DATASET_DECISIONS.md"
+      - "m1/data/licence_registry.yaml"
+      - "results/M1-002/registry_check.json"
+      - "results/M1-001/external_checks.json"
+    preprocessing: "Remove abstract from input; strip <S>/</S>; normalise whitespace; assert 8-gram leak check."
+    notes: >-
+      Published split counts recorded in DATASET_DECISIONS.md are second-hand
+      M1.1 figures, not a local data download.  No active size is claimed.
+
+  pubmed:
+    display_name: "PubMed long-summarisation subset (scientific_papers PubMed configuration)"
+    registry_ids: ["pubmed"]
+    use: "none"
+    status: "PENDING-EXTERNAL"
+    licence_status: "UNKNOWN"
+    licence_permits_use: false
+    licence_evidence_url: "https://huggingface.co/datasets/armanc/scientific_papers"
+    blocker: >-
+      Dataset-level licence is UNKNOWN (HF metadata license:unknown; PubMed
+      Central articles carry article-specific terms and the M1.1 pilot left
+      all five records not_determined).  M1-006 decision is use=none.  A human
+      must record a known licence permitting the intended use in
+      m1/data/licence_registry.yaml before any download, training or
+      evaluation; no content has been downloaded by this protocol.
+    sizes:
+      train: 0
+      val: 0
+      test: 0
+    seed: 42
+    subset_definition: >-
+      HF armanc/scientific_papers, PubMed configuration.  Source is paper body
+      with the abstract removed; target is abstract_text; strip <S>/</S>
+      sentinels and normalise whitespace.
+    selection_rule: >-
+      No rows may be loaded while licence_permits_use is false.  If a human
+      clears the licence in m1/data/licence_registry.yaml, a new protocol
+      revision must activate the pre-registered deterministic hash-ranked
+      subsample from the official train/validation/test splits (seed 42):
+      order rows by sha256(f"{seed}:pubmed:{split}:{stable_id}") ascending,
+      tie-break by canonical JSON row, take train 5,000 / val 500 / test 500.
+      Never tune on test.
+    proposed_if_cleared:
+      target_use: "summarisation-eval"
+      sizes:
+        train: 5000
+        val: 500
+        test: 500
+      selection_rule: >-
+        Deterministic sha256 hash-ranked subsample of each official split,
+        seed 42, ordering key sha256(f"{seed}:pubmed:{split}:{stable_id}") with
+        canonical-JSON tie-break; abstract removed from source and 8-gram
+        leakage assertion enforced; test untouched during tuning.
+    split_manifest: null
+    evidence:
+      - "m1/reports/DATASET_DECISIONS.md"
+      - "m1/data/licence_registry.yaml"
+      - "results/M1-002/registry_check.json"
+      - "results/M1-001/external_checks.json"
+    preprocessing: "Remove abstract from input; strip <S>/</S>; normalise whitespace; assert 8-gram leak check."
+    notes: "Per-article PubMed licences are not blanket-cleared at dataset level; no active size is claimed."
+
+  scitldr:
+    display_name: "SciTLDR (HF allenai/scitldr)"
+    registry_ids: ["scitldr"]
+    use: "none"
+    status: "PENDING-EXTERNAL"
+    licence_status: "UNKNOWN"
+    licence_permits_use: false
+    licence_evidence_url: "https://huggingface.co/datasets/allenai/scitldr"
+    blocker: >-
+      Dataset-level licence is UNKNOWN (HF metadata license:unknown; the
+      Apache-2.0 LICENSE covers repository code and does not establish rights
+      to arXiv text or crowd-written summaries).  M1-006 decision is use=none.
+      A human must record a known licence permitting the intended use in
+      m1/data/licence_registry.yaml before any download, training or
+      evaluation; no content has been downloaded by this protocol.
+    sizes:
+      train: 0
+      val: 0
+      test: 0
+    seed: 42
+    subset_definition: >-
+      SciTLDR TL;DR summarisation: source is paper abstract/text minus the
+      target; target is the TL;DR summary (no TLDR target leaked into source).
+    selection_rule: >-
+      No rows may be loaded while licence_permits_use is false.  If a human
+      clears the licence in m1/data/licence_registry.yaml, a new protocol
+      revision must activate the deterministic seed-42 hash-ranked subsample
+      from the official train/validation/test splits, capped at train 5,000 /
+      val 500 / test 500 (if an official split has fewer rows than its cap,
+      use the whole official split and record the actual count); ordering key
+      sha256(f"{seed}:scitldr:{split}:{stable_id}"), canonical-JSON tie-break.
+    proposed_if_cleared:
+      target_use: "summarisation-eval"
+      sizes:
+        train: 5000
+        val: 500
+        test: 500
+      selection_rule: >-
+        Deterministic hash-ranked subsample capped at 5,000/500/500 per
+        official split, seed 42 with canonical-JSON tie-break; use the whole
+        official split only when smaller than a cap and record actual counts.
+    split_manifest: null
+    evidence:
+      - "m1/reports/DATASET_DECISIONS.md"
+      - "m1/data/licence_registry.yaml"
+      - "results/M1-002/registry_check.json"
+      - "m1/reports/M1_AUDIT.md"
+    preprocessing: "Remove target TL;DR from input; normalise whitespace; assert target 8-gram leak check."
+    notes: "No local SciTLDR inspection/data exists; no content downloaded; no active size claimed."
+
+  multixscience:
+    display_name: "Multi-XScience dense_max (HF allenai/multixscience_dense_max)"
+    registry_ids: ["multixscience"]
+    use: "none"
+    status: "PENDING-EXTERNAL"
+    licence_status: "UNKNOWN"
+    licence_permits_use: false
+    licence_evidence_url: "https://huggingface.co/datasets/allenai/multixscience_dense_max"
+    blocker: >-
+      Dataset-level licence is UNKNOWN (HF card license:unknown conflicts with
+      the MIT code licence for yaolu/Multi-XScience; third-party paper
+      abstracts are not cleared).  M1-006 decision is use=none.  A human must
+      record a known licence permitting the intended use in
+      m1/data/licence_registry.yaml before any download, training or
+      evaluation; no content has been downloaded by this protocol.
+    sizes:
+      train: 0
+      val: 0
+      test: 0
+    seed: 42
+    subset_definition: >-
+      Multi-XScience dense_max: source is abstract plus cited-paper abstracts
+      (ref_abstract, citation markers stripped); target is the related_work
+      paragraph; remove target text from source and normalise whitespace.
+    selection_rule: >-
+      No rows may be loaded while licence_permits_use is false.  If a human
+      clears the licence in m1/data/licence_registry.yaml, a new protocol
+      revision must activate the deterministic seed-42 hash-ranked subsample
+      from the official train/validation/test splits (published counts 30,369
+      / 5,066 / 5,093 verified in results/M1-001/external_checks.json), capped
+      at train 5,000 / val 500 / test 500; ordering key
+      sha256(f"{seed}:multixscience:{split}:{stable_id}") with canonical-JSON
+      tie-break.
+    proposed_if_cleared:
+      target_use: "summarisation-eval"
+      sizes:
+        train: 5000
+        val: 500
+        test: 500
+      selection_rule: >-
+        Deterministic hash-ranked subsample capped at 5,000/500/500 per
+        official split, seed 42 with canonical-JSON tie-break; citation-marker
+        normalisation and target 8-gram leak check enforced.
+    split_manifest: null
+    evidence:
+      - "m1/reports/DATASET_DECISIONS.md"
+      - "m1/data/licence_registry.yaml"
+      - "results/M1-002/registry_check.json"
+      - "results/M1-001/external_checks.json"
+    preprocessing: "Source = abstract + cited abstracts with citation markers stripped; remove related_work target from source; normalise whitespace; 8-gram leak check."
+    notes: "Published split counts are external metadata only; no content downloaded; no active size claimed."
+
+  bagels:
+    display_name: "BAGELS limitation-generation dataset"
+    registry_ids: ["bagels"]
+    use: "none"
+    status: "PENDING-EXTERNAL"
+    licence_status: "UNKNOWN"
+    licence_permits_use: false
+    licence_evidence_url: "https://huggingface.co/datasets/IbrahimAlAzhar/limitation-generation-dataset-bagels"
+    blocker: >-
+      Dataset licence is UNKNOWN/PENDING-EXTERNAL (HF license:other with no
+      terms; no dataset licence in the BAGELS paper; GitHub LICENSE API 404).
+      M1-006 decision is use=none and the loader fails closed; no content has
+      been downloaded.  Only the ID-level manifest is present.  A human must
+      record a known licence permitting the intended use in
+      m1/data/licence_registry.yaml before any download/use; keep BAGELS
+      fail-closed until resolved.
+    sizes:
+      train: 0
+      val: 0
+      test: 0
+    seed: 42
+    subset_definition: >-
+      BAGELS limitation extraction/generation dataset (8 folders;
+      author Limitation / Reviewer Comment views; no canonical gap-category
+      labels).  ID-level manifest only: m1/data/bagels_split_manifest.csv
+      (pinned revision cf1c39780540695b86e20950fdcdc465e01fe496); no text or
+      JSON content is committed or downloaded.
+    selection_rule: >-
+      No content may be loaded while licence_permits_use is false; the loader
+      raises DatasetLicenceError.  The ID-only split was fixed by
+      hash-ranked alternating assignment seed 42 per folder (13,986 IDs:
+      dev 6,993 / test 6,993).  If a human clears the licence, a new protocol
+      revision may activate the already-frozen manifest as gap-eval only;
+      never train summarisers on BAGELS.
+    proposed_if_cleared:
+      target_use: "gap-eval"
+      sizes:
+        train: 0
+        val: 6993
+        test: 6993
+      selection_rule: >-
+        Existing m1/data/bagels_split_manifest.csv ID-level split (seed 42,
+        dev 6,993 / test 6,993); activation requires recorded licence and
+        new protocol revision; no content downloaded yet.
+    split_manifest: "m1/data/bagels_split_manifest.csv"
+    evidence:
+      - "m1/reports/DATASET_DECISIONS.md"
+      - "results/M1-007/bagels_split_summary.json"
+      - "m1/data/licence_registry.yaml"
+      - "m1/data/bagels_split_manifest.csv"
+    preprocessing: "If later cleared: normalise Title/abstractText/Limitation/Reviewer Comment; map gap labels by content only per m1/LABEL_MAPPING.md; leave mapped_label null when ambiguous."
+    notes: "Content-free manifest only; fail-closed loader; licence UNKNOWN/PENDING-EXTERNAL."
+
+  limitgen:
+    display_name: "LimitGen (yale-nlp/LimitGen) limitation/gap evaluation supplement"
+    registry_ids: ["limitgen"]
+    use: "gap-eval"
+    status: "ACTIVE"
+    licence_status: "CC-BY-4.0"
+    licence_permits_use: true
+    licence_evidence_url: "https://arxiv.org/abs/2507.02694"
+    blocker: null
+    sizes:
+      train: 0
+      val: 3485
+      test: 3561
+    seed: 42
+    subset_definition: >-
+      LimitGen-Syn + LimitGen-Human external limitation/gap evaluation
+      supplement (not a training corpus for M3 summarisers; no train split).
+      Items are mapped limitation records from m1/data/external_limitations_eval.jsonl
+      at pinned revision b31bf061d6a111245ce97e51792fdcd7e0eb9233.  Source
+      split "dev" is reported as val in this train/val/test schema.
+    selection_rule: >-
+      Use the entire frozen split manifest and JSONL: deterministic paper-level
+      hash-ranked alternating dev/test assignment per subset (seed 42), every
+      comment/record inherits its paper's split.  Evaluate mapped_label
+      non-null items only and report null-label counts separately; keep
+      LimitGen-Syn and LimitGen-Human metrics separate and pooled.
+    split_details:
+      source_val_label: "dev"
+      paper_counts:
+        dev: 721
+        test: 721
+      paper_counts_by_subset:
+        syn:
+          dev: 221
+          test: 221
+        human:
+          dev: 500
+          test: 500
+      item_counts:
+        dev: 3485
+        test: 3561
+      item_counts_by_subset:
+        syn:
+          dev: 493
+          test: 507
+        human:
+          dev: 2992
+          test: 3054
+      mapped_item_counts_by_subset_split:
+        syn:
+          dev: 374
+          test: 376
+        human:
+          dev: 1937
+          test: 1975
+    split_manifest: "m1/data/limitgen_split_manifest.csv"
+    evidence:
+      - "m1/reports/DATASET_DECISIONS.md"
+      - "results/M1-007/external_eval_summary.json"
+      - "m1/data/limitgen_split_manifest.csv"
+      - "m1/data/external_limitations_eval.jsonl"
+      - "m1/data/licence_registry.yaml"
+    preprocessing: >-
+      Whitespace-normalised text; Syn text = ground_truth and context =
+      element; Human text = each non-empty comment; mapped_label from
+      m1/LABEL_MAPPING.md (null where ambiguous); no Application Gap or Future
+      Scope Gap labels.
+    notes: >-
+      CC-BY-4.0 attribution required; only dataset-level cleared evaluation
+      dataset in config/settings.yaml.  Optional external gap-eval supplement;
+      not used for M3 summariser training.  All 7,046 items (3,485 dev/val +
+      3,561 test) are active under the frozen split.
+
+  recent_test:
+    display_name: "Recent-paper contamination-controlled test set (M1-009)"
+    registry_ids: ["recent_test"]
+    use: "summarisation-eval"
+    status: "ACTIVE"
+    licence_status: "per-paper OK only (CC BY 4.0 / CC BY-SA 4.0 / CC0 1.0)"
+    licence_permits_use: true
+    licence_evidence_url: "m1/data/recent_test_set.csv"
+    blocker: null
+    sizes:
+      train: 0
+      val: 0
+      test: 50
+    seed: 42
+    subset_definition: >-
+      Contamination-controlled recent test set: 50 accepted arXiv papers
+      submitted after cutoff 2026-10-30T04:34:32Z / 2026-10-30, primary
+      category in {cs.AI, cs.CL, cs.LG, cs.IR}, English text layer, clear
+      abstract, per-paper arXiv licence OK.  Source = parsed paper body with
+      the abstract removed; target = abstract.  Test-only; never train/val.
+    selection_rule: >-
+      Use all 50 rows in m1/data/recent_test_set.csv (accepted_count=50,
+      minimum_required=30, target=50); never cherry-pick or reorganise ids
+      after seeing scores.  Must pass M1-009 identity + substantive 8-gram
+      overlap checks against every M3 train/val manifest before any
+      fine-tuning.  Cutoff/validity governed by contamination_control below.
+    split_manifest: "m1/data/recent_test_set.csv"
+    evidence:
+      - "m1/reports/CONTAMINATION_CONTROL.md"
+      - "results/M1-009/summary.json"
+      - "results/M1-009/model_cutoffs.json"
+      - "results/M1-009/final_audit.json"
+      - "m1/data/recent_test_set.csv"
+    preprocessing: >-
+      Parse PDF (M2 router); source = paper body with abstract removed; target
+      = abstract; whitespace normalisation; assert 8-gram abstract leak check
+      and no train/val overlap.
+    notes: >-
+      M1-009 completed 50 accepted papers (CSV SHA-256
+      f7df5529506efb13417f5b2b4e5a3b1a8379c8ed6146851ec093a5fa9b759cc5).
+      M1-006 record still describes recent_test as planned; M1-009 final facts
+      supersede that wording without changing the use decision.  Full
+      contamination validity is NOT claimed: Ollama cutoff PENDING-EXTERNAL
+      (Q-07), valid_for_all_evaluated_models=false.
+
+  own_corpus:
+    display_name: "Own seed corpus (M1-005 frozen 26 OK-licensed arXiv papers)"
+    registry_ids: ["own_corpus"]
+    use: "summarisation-eval"
+    secondary_uses: ["gap-eval", "parser-test", "synthesis"]
+    status: "ACTIVE"
+    licence_status: "per-paper OK (26/26 rows licence_status=OK)"
+    licence_permits_use: true
+    licence_evidence_url: "m1/data/corpus_manifest.csv"
+    blocker: null
+    sizes:
+      train: 0
+      val: 13
+      test: 13
+    seed: 42
+    subset_definition: >-
+      M1-005 frozen seed corpus of 26 OK-licensed arXiv papers.  For
+      summarisation-eval: target = paper abstract, source = paper body with
+      abstract removed.  Auxiliary frozen flags: parser test 16; gap dev/test
+      13/13 (disjoint, disjointness 0); synthesis 21 across 3 topics (8/8/5).
+    selection_rule: >-
+      Use the frozen flags in m1/data/corpus_manifest.csv exactly: in_gap_dev
+      rows = val (13), in_gap_test rows = test (13), no train rows; parser test
+      and synthesis flags are auxiliary and must not be re-split.  No tuning on
+      test; test ids are the 13 frozen in_gap_test rows.  This small set is
+      descriptive/supplementary, not a confirmatory target dataset.
+    split_details:
+      total_papers: 26
+      train: 0
+      val_gap_dev: 13
+      test_gap_test: 13
+      parser_test: 16
+      synthesis_total: 21
+      synthesis_by_topic:
+        limitations_and_gaps: 8
+        summarization_evaluation: 8
+        scientific_literature: 5
+    split_manifest: "m1/data/corpus_manifest.csv"
+    evidence:
+      - "results/M1-005/manifest_summary.json"
+      - "m1/data/corpus_manifest.csv"
+      - "m1/reports/DATASET_DECISIONS.md"
+      - "m1/reports/M1_SHORTLIST_APPROVAL.md"
+    preprocessing: >-
+      Parse PDF; target = abstract; source = body with abstract removed;
+      whitespace normalisation; 8-gram leak assertion; PDFs live in ignored
+      data/corpus_pdfs/ and are never committed.
+    notes: >-
+      Shortlist approval remains PENDING-HUMAN (M1-004) for the upstream
+      shortlist; own corpus per-paper licences are OK.  n=26 total, val/test
+      n=13 each; no absolute score target pre-registered for this small set.
+
+metrics:
+  summarisation:
+    required_metric_ids:
+      - "rouge1"
+      - "rouge2"
+      - "rougeL"
+      - "bertscore_f1"
+      - "train_time_s"
+      - "params_total"
+      - "params_trainable"
+      - "peak_mem_gb"
+      - "inference_latency_s_per_summary"
+      - "summary_length_tokens"
+      - "compression_ratio"
+    definitions:
+      rouge1:
+        description: "ROUGE-1 F1 per document via rouge-score (stemming on); aggregate mean over documents."
+        unit: "score_0_to_1"
+      rouge2:
+        description: "ROUGE-2 F1 per document via rouge-score (stemming on); aggregate mean over documents."
+        unit: "score_0_to_1"
+      rougeL:
+        description: "ROUGE-L F1 per document via rouge-score (stemming on); primary comparison metric."
+        unit: "score_0_to_1"
+      bertscore_f1:
+        description: "BERTScore F1 via bert-score with fixed backbone roberta-large for every system (rescale_with_baseline=false; no mixed backbones)."
+        unit: "score_0_to_1"
+      train_time_s:
+        description: "Wall-clock seconds around training only (excluding validation/eval), measured per run as fixed by M3-101."
+        unit: "seconds"
+      params_total:
+        description: "Total model parameters (count_params helper from M3-101)."
+        unit: "count"
+      params_trainable:
+        description: "Trainable parameters (LoRA/PEFT or full fine-tuning; count_params helper)."
+        unit: "count"
+      peak_mem_gb:
+        description: "Peak GPU allocated memory per run in GB (bytes / 1e9; record device type if CPU)."
+        unit: "GB"
+      inference_latency_s_per_summary:
+        description: "Median wall-clock seconds per generated summary on documented hardware; report CPU and GPU separately if both available."
+        unit: "seconds"
+      summary_length_tokens:
+        description: "Generated summary token count (tokenizer recorded per model)."
+        unit: "tokens"
+      compression_ratio:
+        description: "Source token count / generated summary token count."
+        unit: "ratio"
+  gap_eval:
+    required_metric_ids:
+      - "precision"
+      - "recall"
+      - "f1"
+      - "macro_f1"
+      - "coverage"
+      - "null_count"
+    definitions:
+      precision: "Per-class precision on mapped_label non-null items; report Syn, Human and pooled separately."
+      recall: "Per-class recall on mapped_label non-null items; report Syn, Human and pooled separately."
+      f1: "Per-class F1 on mapped_label non-null items."
+      macro_f1: "Unweighted mean F1 over output classes present in the evaluation; report class set."
+      coverage: "mapped_label non-null items / total items, reported separately from classification metrics."
+      null_count: "Number of mapped_label=null items, reported separately and never silently dropped."
+  recent_test:
+    required_metric_ids:
+      - "parse_success_by_parser"
+      - "evaluated_papers"
+      - "rouge1"
+      - "rouge2"
+      - "rougeL"
+      - "bertscore_f1"
+    definitions:
+      parse_success_by_parser: "Fraction and count of the 50 recent papers successfully parsed by each parser (PyMuPDF, GROBID when available, papermage if used)."
+      evaluated_papers: "Count and ids of recent papers actually scored; never silently exclude failed papers."
+      rouge1: "Same ROUGE-1 F1 definition as summarisation metrics."
+      rouge2: "Same ROUGE-2 F1 definition as summarisation metrics."
+      rougeL: "Same ROUGE-L F1 definition as summarisation metrics."
+      bertscore_f1: "Same BERTScore F1 definition as summarisation metrics."
+
+statistics:
+  bootstrap:
+    resamples: 1000
+    seed: 42
+    ci_level: 0.95
+    method: "percentile bootstrap over documents (resample document ids with replacement; per-document score vectors)"
+    paired_method: "paired bootstrap using the same resampled document ids for both systems; difference = systemA - systemB"
+  aggregation: >-
+    Report mean per-document score with 95% bootstrap CI.  For each model
+    comparison report paired bootstrap CI of the difference (each model vs
+    best).  If more than one training seed is run, report per-seed values and
+    mean +/- std across seeds; never pool seeds as independent examples.
+  multiple_comparisons: >-
+    Report all pre-specified hypotheses and datasets; no selective omission.
+    Any claim based on multiple pairwise comparisons must state that 95% CIs
+    are unadjusted/descriptive unless a Holm-Bonferroni adjustment is applied
+    and reported.
+
+seeds:
+  master: 42
+  split: 42
+  data_subsample: 42
+  bootstrap: 42
+  training_seeds: [42, 43, 44]
+  n_training_seeds: 3
+  minimum_acceptable_training_seeds: 1
+  shortfall_rule: >-
+    If GPU budget/availability prevents all three seeds, complete seed 42 for
+    every planned cell first, mark seeds 43 and 44 PENDING-EXTERNAL with the
+    exact command, record the actual number of seeds run, and never claim
+    3-seed robustness or silently drop seeds.  All 3 seeds use the same data,
+    steps, batch and decoding; only the seed differs.
+
+numeric_targets:
+  approval_status: "PENDING-EXTERNAL"
+  approval_question: "Q-09"
+  status_note: >-
+    Every entry is a PROPOSED hypothesis/threshold for team/guide approval
+    (Q-09) and is NOT an outcome.  No M3 run has been performed at
+    protocol-m1-v1 freeze; evidence_status is NOT_RUN.  Approval fields are
+    blank/null; never claim these targets were approved or met.
+  absolute_score_policy: >-
+    No absolute ROUGE/BERTScore cut-off is assumed or invented without a
+    pilot and human evaluation.  Absolute scores are reported descriptively;
+    confirmatory claims use the pre-registered relative paired-bootstrap
+    criteria below.
+  hypotheses:
+    - id: "H1"
+      name: "fine_tuned_beats_pretrained_rougeL"
+      status: "PROPOSED_PENDING_APPROVAL"
+      statement: >-
+        Each core fine-tuned model (BART, T5, PEGASUS) beats its own
+        pretrained checkpoint on the frozen test split in ROUGE-L F1.
+      metric: "rougeL"
+      rule: >-
+        Mean paired difference (fine-tuned - pretrained) > 0 with the 95%
+        paired-bootstrap CI (1000 resamples, seed 42) excluding 0; report all
+        seeds and datasets, no test-time tuning.
+      applies_to: ["arxiv", "pubmed", "scitldr", "multixscience"]
+      activation: "conditional on licence clearance and actual M3 fine-tuning runs"
+      evidence_status: "NOT_RUN"
+    - id: "H2"
+      name: "best_fine_tuned_beats_lead3"
+      status: "PROPOSED_PENDING_APPROVAL"
+      statement: >-
+        The best fine-tuned core model selected on validation only beats the
+        Lead-3 (first 3 sentences) baseline on the frozen test split in
+        ROUGE-L F1.
+      metric: "rougeL"
+      rule: >-
+        Mean paired difference (best fine-tuned model - Lead-3) > 0 with the
+        95% paired-bootstrap CI (1000 resamples, seed 42) excluding 0; model
+        selection uses validation only.
+      applies_to: ["arxiv", "pubmed", "scitldr", "multixscience"]
+      activation: "conditional on licence clearance and actual M3 runs"
+      evidence_status: "NOT_RUN"
+    - id: "H3"
+      name: "sectionwise_beats_truncation_rougeL"
+      status: "PROPOSED_PENDING_APPROVAL"
+      statement: >-
+        Section-wise summarise-then-combine improves ROUGE-L F1 over the
+        truncation baseline for at least one fine-tuned core model on at least
+        one licensed dataset, with all model/dataset results reported.
+      metric: "rougeL"
+      rule: >-
+        For at least one pre-specified (model, dataset) pair, mean paired
+        difference (section-wise - truncation) > 0 with the 95% paired-bootstrap
+        CI (1000 resamples, seed 42) excluding 0; report every pair even when
+        not significant.
+      applies_to: ["arxiv", "pubmed", "scitldr", "multixscience"]
+      activation: "conditional on licence clearance and actual M3 runs"
+      evidence_status: "NOT_RUN"
+    - id: "H4"
+      name: "recent_test_beats_lead3_rougeL_with_validity_gate"
+      status: "PROPOSED_PENDING_APPROVAL"
+      statement: >-
+        On the 50-paper recent_test set, the fine-tuned core model selected on
+        validation beats Lead-3 on ROUGE-L F1, and any full contamination
+        statement is allowed only after the M3-112 contamination gate returns
+        full validity.
+      metric: "rougeL"
+      rule: >-
+        Mean paired difference (fine-tuned model - Lead-3) > 0 with the 95%
+        paired-bootstrap CI (1000 resamples, seed 42) excluding 0 on the
+        evaluated recent papers (require >= 30 papers with parse+abstract for
+        a recent-set claim); report all 50 attempted and parse failures.
+        Contamination validity is reported separately: current gate status is
+        PARTIAL and full_contamination_validity=false until Q-07 is resolved.
+      applies_to: ["recent_test"]
+      activation: "conditional on licence clearance, model availability and M3-112 parse results"
+      evidence_status: "NOT_RUN"
+    - id: "H5"
+      name: "limitgen_macro_f1_beats_majority"
+      status: "PROPOSED_PENDING_APPROVAL"
+      statement: >-
+        If LimitGen is used for gap-eval, the classifier's macro-F1 on
+        mapped_label non-null test items beats the majority-class baseline.
+      metric: "macro_f1"
+      rule: >-
+        Mean paired difference (classifier - majority-class baseline) > 0 with
+        the 95% paired-bootstrap CI (1000 resamples, seed 42) excluding 0 on
+        mapped_label non-null test items; report Syn, Human and pooled
+        separately, plus coverage and null_count.  Optional external supplement;
+        no M3 summariser training.
+      applies_to: ["limitgen"]
+      activation: "optional external gap-eval; requires a classifier implementation later"
+      evidence_status: "NOT_RUN"
+
+ci_width:
+  pilot_run_exists: false
+  status: "PENDING-EXTERNAL"
+  empirical_half_width: null
+  pilot_run: null
+  n_for_planning: 500
+  normal_approx_formula: "half_width ~= 1.96 * sigma / sqrt(n) (normal approximation for planning only, not an empirical bootstrap result)"
+  analytic_sensitivity:
+    - sigma: 0.05
+      half_width: 0.0043827
+    - sigma: 0.10
+      half_width: 0.0087654
+    - sigma: 0.20
+      half_width: 0.0175308
+    - sigma: 0.50
+      half_width: 0.0438269
+  required_pilot: >-
+    No pilot run exists at M1-010 freeze, so the expected bootstrap CI
+    half-width for test n=500 cannot be computed from a pilot and is NOT
+    assumed.  Before any full M3 training/evaluation claim, run a pilot with
+    the M3-111 metric/bootstrap harness on validation data, save per-document
+    scores, compute the empirical 95% bootstrap CI half-width (1000 resamples,
+    seed 42) and record it in results/M3-111 (or the relevant results/M3-*
+    folder).  If observed CI width is unacceptable, do not silently alter
+    sizes/targets: log a protocol deviation and issue a new protocol version.
+  notes: >-
+    The table above is an analytic normal-approximation sensitivity grid for
+    n=500 (bounded per-document scores); it is NOT a pilot estimate and not an
+    assumed SD.  Active evaluation sets are smaller (recent_test n=50:
+    worst-case analytic half-width ~0.1386; own_corpus val/test n=13 each:
+    worst-case ~0.2718), so their estimates are wider and descriptive; no
+    empirical half-width is claimed for any n at freeze.
+
+compute_budget:
+  status: "PROPOSED_PENDING_EXTERNAL"
+  question: "Q-10"
+  gpu_available_locally: false
+  hardware_assumption: "One NVIDIA T4 16 GB (Colab/Kaggle) for GPU training; 16 GB RAM CPU-only laptop for smoke tests and inference; no local GPU."
+  training_defaults:
+    optimizer_steps_per_run: 2000
+    effective_batch_size: 16
+    core_models: ["bart", "t5", "pegasus"]
+    long_baseline_models: ["led", "longt5"]
+    core_datasets_if_cleared: ["arxiv", "pubmed", "scitldr", "multixscience"]
+    training_seeds: [42, 43, 44]
+    priority_order: ["arxiv", "pubmed", "scitldr", "multixscience"]
+  gpu_hours:
+    active_now: 0.0
+    per_run_cap: 1.0
+    pilot_cap: 1.0
+    core_runs_if_all_cleared: 36
+    long_baseline_runs_if_all_cleared: 24
+    total_training_runs_if_all_cleared: 60
+    total_gpu_hours_cap_if_all_cleared: 61.0
+    computation: "(36 core + 24 long-baseline) * 1.0 GPU-h per-run cap + 1.0 pilot cap = 61.0 GPU-h"
+  exclusions: >-
+    No GPU run has been performed and 0 GPU-hours are active now (all
+    official training datasets are licence-blocked).  This is a proposed
+    planning cap pending Q-10, not a measured runtime or an approved
+    allocation.  A run hitting the per-run cap must checkpoint/resume, count
+    elapsed GPU time and log PROTOCOL-DEVIATION rather than silently changing
+    steps/batch/model.  If GPU/Colab/Kaggle budget is unavailable, planned
+    runs stay PENDING-EXTERNAL with exact commands.
+
+comparison:
+  official_scope: >-
+    M3 equal-budget model comparison: fine-tuned BART/T5/PEGASUS at equal
+    budgets, pretrained baselines, section-wise summarise-then-combine,
+    LED/LongT5 long-input baselines, local Ollama LLM baseline, Lead-k/random
+    baselines; metrics include ROUGE, BERTScore, training time, parameter counts.
+  core_fine_tuned_models: ["bart", "t5", "pegasus"]
+  long_input_models: ["led", "longt5"]
+  local_llm: "ollama_local_llm (tag/digest and card cutoff PENDING-EXTERNAL, Q-07)"
+  baselines: ["pretrained_bart", "pretrained_t5", "pretrained_pegasus", "lead_3", "random_k_sentences_with_seed"]
+  equal_budget:
+    required: true
+    reference_task: "M3-104 (freeze config/m3/protocol.yaml and tag protocol-v1 before M3-105..107 start)"
+    status: "PENDING-M3-104"
+    rules:
+      - "same train/val/test ids, ordering and data seed across models"
+      - "same optimizer steps (2000) and effective batch size (16)"
+      - "same LR schedule type, weight decay and precision policy"
+      - "same training seed list [42, 43, 44]; seed-42-first shortfall rule"
+      - "same PEFT recipe where applicable (LoRA rank/alpha/dropout/module mapping recorded per architecture)"
+      - "same decoding/generation parameters for all systems on a dataset"
+      - "validation used for any tuning/model selection; test evaluated once"
+  decoding:
+    beam_size: 4
+    no_repeat_ngram_size: 3
+    length_penalty: 1.0
+    max_new_tokens_short_models: 256
+    t5_prefix: "summarize: "
+  checkpoints_status: "PENDING-EXTERNAL Q-06b (exact checkpoints/mode must be frozen in M3-104 config/m3/protocol.yaml and approved by guide)"
+  proposed_checkpoint_candidates:
+    bart: "facebook/bart-base"
+    t5: "t5-base"
+    pegasus: "google/pegasus-large or google/pegasus-arxiv (pick one and record)"
+    led: "allenai/led-base-16384"
+    longt5: "google/long-t5-tglobal-base"
+  run_summary_contract: >-
+    Every completed run writes RunSummary {run_id, task_id, model, dataset,
+    params_total, params_trainable, train_time_s, steps, effective_batch, gpu,
+    peak_mem_gb, seed, protocol_hash, config_hash, git_commit, artefacts,
+    metrics, status} plus preds_{split}.jsonl and per-document scores.  Unrun
+    cells are listed explicitly with PENDING-EXTERNAL and exact commands.
+
+reproducibility:
+  required_artifacts:
+    - "RunSummary JSON with protocol_hash, config_hash, git_commit, seed, env.json"
+    - "preds_{split}.jsonl with {id, prediction, model, run_id}"
+    - "per-document score files for ROUGE-1/2/L and BERTScore and timings"
+    - "training log CSV, generation config, checkpoint/adapter reference"
+    - "env.json with package versions, GPU/CPU info and code commit"
+  protocol_hash_required: true
+  config_hash_required: true
+  git_commit_required: true
+  env_json_required: true
+  lock_file: "requirements.lock"
+  val_test_policy: "Tune/select only on validation; evaluate test once; never train or tune on recent_test or test splits; M1-009 50 recent papers never enter M3 train/val."
+  no_result_without_run: "No metric value may be typed or claimed without a saved run artifact under results/<task>/."
+  entrypoint_rule: "Scripts/configs live in the repo; exact commands are logged per run; GPU stages are resumable and CPU smoke-tested."
+
+gap_eval:
+  dataset: "limitgen"
+  licence: "CC-BY-4.0"
+  use: "gap-eval"
+  source_revision: "b31bf061d6a111245ce97e51792fdcd7e0eb9233"
+  split_manifest: "m1/data/limitgen_split_manifest.csv"
+  items_path: "m1/data/external_limitations_eval.jsonl"
+  split_items:
+    dev_val: 3485
+    test: 3561
+    total: 7046
+  mapped_items:
+    total: 4662
+    null_items: 2384
+    note: "750/1000 Syn mapped (null 250: review/citation/description); 3912/6046 Human mapped (null 2134: experimental design); report Syn/Human separately and pooled; never map to Application Gap or Future Scope Gap."
+  reporting: "Evaluate mapped_label non-null items only; report coverage and null_count separately; use frozen dev/test split; no tuning on test."
+
+contamination_control:
+  dataset: "recent_test"
+  policy_report: "m1/reports/CONTAMINATION_CONTROL.md"
+  evidence_files:
+    - "results/M1-009/model_cutoffs.json"
+    - "results/M1-009/summary.json"
+    - "results/M1-009/final_audit.json"
+    - "m1/data/recent_test_set.csv"
+  cutoff_timestamp_utc: "2026-10-30T04:34:32Z"
+  cutoff_date: "2026-10-30"
+  cutoff_base_utc: "2026-10-28T04:34:32Z"
+  safety_margin_hours: 48
+  inclusion_rule: "submitted_date_utc > cutoff_timestamp_utc AND submitted_date > cutoff_date; per-paper licence OK; allowed categories cs.CL/cs.LG/cs.AI/cs.IR; no identity or substantive 8-gram overlap with available training/dev references"
+  accepted_papers: 50
+  minimum_papers: 30
+  target_papers: 50
+  reference_pool_pdfs: 37
+  valid_for_all_evaluated_models: false
+  all_evaluated_model_cutoffs_recorded: false
+  pending_model_cutoffs:
+    - id: "ollama_local_llm"
+      blocker: >-
+        The Ollama model tag is not selected yet (Q-07). No card-stated
+        knowledge/pretraining cutoff can be recorded until a human/team
+        chooses the tag and verifies its model card; any selected LLM whose
+        stated cutoff is later than the computed M1-009 cutoff requires
+        recomputation and re-collection of the recent test set before M3-112
+        claims.
+  m3_112_full_claim_permitted: false
+  closed_model_caveat_required: true
+  gate:
+    status_function: "csmc07.data.recent.contamination_validity_status"
+    enforce_function: "csmc07.data.recent.require_full_contamination_validity"
+    error_type: "csmc07.data.recent.ContaminationGateError"
+    current_status: "PARTIAL"
+  rules:
+    - "recent_test is test-only; its 50 accepted papers must never appear in any M3 train/val split."
+    - "Before any fine-tuning, re-run identity (arxiv_id/title/DOI) and normalized substantive 8-gram checks against every M3 train/val manifest; reject any match."
+    - "M3-112 must call require_full_contamination_validity(cutoff_evidence) before claiming full contamination-controlled validity; current call raises ContaminationGateError due to Ollama/Q-07."
+    - "Until Q-07 is resolved, M3-112 may report only a PARTIAL/PENDING-EXTERNAL contamination-validity statement for the local LLM, with the Ollama cutoff listed as unknown/PENDING-EXTERNAL; never report full contamination-controlled validity."
+    - "If the selected Ollama model card states a cutoff later than the recorded cutoff (2026-10-30T04:34:32Z), recompute the cutoff with its source URL and re-collect/revalidate the recent test set before M3-112; log the protocol impact."
+    - "Local overlap checks against 37 reference PDFs and future train/val manifests do not exclude contamination in closed-model/closed-corpus pretraining (C4, BooksCorpus, undisclosed web/crawl corpora); this caveat remains required even if the code gate later opens."
+    - "M3-112 must report n attempted/evaluated, parse success per parser, all metric values with 95% CI, and the contamination-validity status; no cherry-picking of recent papers."
+
+reproducibility_evidence:
+  validation_script: "m1/scripts/validate_protocol.py"
+  evidence_dir: "results/M1-010"
+  outputs:
+    - "results/M1-010/protocol_validation.json"
+    - "results/M1-010/validation_console.txt"
+    - "results/M1-010/test_log.txt"
+  command: "python m1/scripts/validate_protocol.py"
+  tag_command: "git tag -a protocol-m1-v1 -m 'M1-010 protocol freeze protocol-m1-v1' && git push origin protocol-m1-v1"

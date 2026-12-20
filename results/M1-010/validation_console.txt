@@ -1,0 +1,104 @@
+{
+  "protocol_id": "protocol-m1-v1",
+  "protocol_version": "m1-v1",
+  "status": "FROZEN",
+  "frozen_on": "2026-12-20",
+  "targets_path": "config/m3/targets.yaml",
+  "targets_sha256": "42b95bcbcc06a466816fc90df3d76c2857b8498f08177d4da2581da5e32850ad",
+  "report_path": "m1/reports/PROTOCOL.md",
+  "report_sha256": "514b52fe941b000ab89eedee675ede4595f549963555ae62544d130e21f48c1e",
+  "approval_q09": {
+    "approval_status": "PENDING-EXTERNAL",
+    "approved": false
+  },
+  "datasets": {
+    "arxiv": {
+      "train": 0,
+      "val": 0,
+      "test": 0
+    },
+    "pubmed": {
+      "train": 0,
+      "val": 0,
+      "test": 0
+    },
+    "scitldr": {
+      "train": 0,
+      "val": 0,
+      "test": 0
+    },
+    "multixscience": {
+      "train": 0,
+      "val": 0,
+      "test": 0
+    },
+    "bagels": {
+      "train": 0,
+      "val": 0,
+      "test": 0
+    },
+    "limitgen": {
+      "train": 0,
+      "val": 3485,
+      "test": 3561
+    },
+    "recent_test": {
+      "train": 0,
+      "val": 0,
+      "test": 50
+    },
+    "own_corpus": {
+      "train": 0,
+      "val": 13,
+      "test": 13
+    }
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "status": "PROPOSED_PENDING_APPROVAL",
+      "evidence_status": "NOT_RUN"
+    },
+    {
+      "id": "H2",
+      "status": "PROPOSED_PENDING_APPROVAL",
+      "evidence_status": "NOT_RUN"
+    },
+    {
+      "id": "H3",
+      "status": "PROPOSED_PENDING_APPROVAL",
+      "evidence_status": "NOT_RUN"
+    },
+    {
+      "id": "H4",
+      "status": "PROPOSED_PENDING_APPROVAL",
+      "evidence_status": "NOT_RUN"
+    },
+    {
+      "id": "H5",
+      "status": "PROPOSED_PENDING_APPROVAL",
+      "evidence_status": "NOT_RUN"
+    }
+  ],
+  "ci_width": {
+    "pilot_run_exists": false,
+    "status": "PENDING-EXTERNAL",
+    "empirical_half_width": null,
+    "analytic_n": 500
+  },
+  "compute_budget": {
+    "status": "PROPOSED_PENDING_EXTERNAL",
+    "question": "Q-10",
+    "active_now_gpu_hours": 0.0,
+    "proposed_cap_gpu_hours": 61.0,
+    "total_runs_if_all_cleared": 60
+  },
+  "contamination_gate": {
+    "status": "PARTIAL",
+    "m3_112_full_claim_permitted": false,
+    "closed_model_caveat_required": true,
+    "require_full_raised": true
+  }
+}
+checks=13 passed=True
+wrote results/M1-010/protocol_validation.json
