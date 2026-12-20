@@ -1,0 +1,5 @@
+# Deterministic M1-011 dataset-card artefacts and generator.
+# Keep LF line endings on every platform so card/summary hashes and --check are stable.
+m1/data_cards/*.md text eol=lf
+results/M1-011/cards_summary.json text eol=lf
+m1/scripts/make_data_cards.py text eol=lf
