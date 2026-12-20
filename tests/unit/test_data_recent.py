@@ -16,10 +16,12 @@ from csmc07.data.recent import (
     OK_LICENCE_LABELS,
     RECENT_TEST_FIELDS,
     TARGET_RECENT_TEST_PAPERS,
+    ContaminationGateError,
     RecentTestSetError,
     build_identity_index,
     classify_licence_url,
     compute_cutoff,
+    contamination_validity_status,
     dedupe_candidate_records,
     duplicate_report,
     eight_gram_overlap_sets,
@@ -40,6 +42,7 @@ from csmc07.data.recent import (
     parse_abs_metadata,
     parse_bool,
     parse_utc_timestamp,
+    require_full_contamination_validity,
     screen_relevance,
     serialize_recent_rows,
     strip_publisher_boilerplate,
@@ -773,6 +776,59 @@ def test_tracked_csv_traceability_and_evidence_counts(
         assert cont_by_id[aid]["identity_conflicts"] == []
         assert cont_by_id[aid]["reference_8gram_overlap_count"] == 0
         assert cont_by_id[aid]["raw_reference_8gram_overlap_count"] is not None
+
+
+def test_contamination_gate_blocks_full_validity_until_all_model_cutoffs_recorded(
+    cutoffs, summary
+):
+    status = contamination_validity_status(cutoffs)
+    assert status["status"] == "PARTIAL"
+    assert status["full_contamination_validity"] is False
+    assert status["m3_112_full_claim_permitted"] is False
+    assert status["valid_for_all_evaluated_models"] is False
+    assert status["all_evaluated_model_cutoffs_recorded"] is False
+    assert [m["id"] for m in status["pending_model_cutoffs"]] == ["ollama_local_llm"]
+    assert any("Q-07" in blocker for blocker in status["blockers"])
+    assert status["closed_model_caveat_required"] is True
+    with pytest.raises(ContaminationGateError, match="Q-07"):
+        require_full_contamination_validity(cutoffs)
+    # The summarized cutoff block also fails closed (no all-recorded flag).
+    assert contamination_validity_status(summary["cutoff"])["full_contamination_validity"] is False
+    with pytest.raises(ContaminationGateError):
+        require_full_contamination_validity(summary["cutoff"])
+
+
+def test_contamination_gate_requires_complete_cutoffs_but_keeps_closed_model_caveat():
+    complete = {
+        "valid_for_all_evaluated_models": True,
+        "all_evaluated_model_cutoffs_recorded": True,
+        "pending_model_cutoffs": [],
+    }
+    status = require_full_contamination_validity(complete)
+    assert status["status"] == "FULL"
+    assert status["full_contamination_validity"] is True
+    assert status["m3_112_full_claim_permitted"] is True
+    assert status["blockers"] == []
+    assert status["closed_model_caveat_required"] is True
+
+    inconsistent = {
+        "valid_for_all_evaluated_models": True,
+        "all_evaluated_model_cutoffs_recorded": True,
+        "pending_model_cutoffs": [{"id": "ollama_local_llm", "blocker": "Q-07"}],
+    }
+    with pytest.raises(ContaminationGateError, match="ollama_local_llm"):
+        require_full_contamination_validity(inconsistent)
+    for bad in (
+        {"valid_for_all_evaluated_models": False, "pending_model_cutoffs": []},
+        {"valid_for_all_evaluated_models": True, "all_evaluated_model_cutoffs_recorded": False},
+        {"valid_for_all_evaluated_models": True},
+    ):
+        assert contamination_validity_status(bad)["full_contamination_validity"] is False
+
+
+def test_contamination_gate_rejects_non_mapping():
+    with pytest.raises(TypeError, match="mapping"):
+        contamination_validity_status([])  # type: ignore[arg-type]
 
 
 def test_contamination_evidence_and_report_caveats(contamination, summary):

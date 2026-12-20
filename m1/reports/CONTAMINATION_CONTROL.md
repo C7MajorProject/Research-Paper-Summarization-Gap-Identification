@@ -222,6 +222,24 @@ train/val. If the selected Ollama LLM has a card-stated cutoff later than
 `2026-10-30T04:34:32Z`, recompute the cutoff with its source URL and re-collect
 this test set before M3-112 evaluation claims.
 
+**Enforced M3-112 claim gate (code):**
+`csmc07.data.recent.contamination_validity_status(cutoff_evidence)` returns
+`status: "PARTIAL"`, `full_contamination_validity: false` and
+`m3_112_full_claim_permitted: false` for the current `model_cutoffs.json`
+(Ollama is still `PENDING-EXTERNAL`, Q-07);
+`require_full_contamination_validity(cutoff_evidence)` raises
+`ContaminationGateError` with the pending blocker until every evaluated model
+cutoff is recorded. Even after the gate opens, `closed_model_caveat_required`
+stays `true`: passing local overlap checks never proves zero contamination for
+closed models/corpora and must not be reported as such. M3-112 must call this
+gate before any full contamination-controlled validity claim.
+
+**Final audit (2026-12-19):** `python m1/scripts/audit_m1_009.py
+--live-sources` verified all six closure checks (reference pool 37/37,
+cutoff/source live match, 50-row provenance, no restricted committed content,
+`valid_for_all_evaluated_models=false` preserved, and the M3-112 gate blocks a
+full claim); `results/M1-009/final_audit.json` (`overall_passed: true`).
+
 ## 7. Reproduce
 
 ```bash
@@ -229,6 +247,7 @@ python m1/scripts/fetch_model_cutoffs.py
 python m1/scripts/collect_recent_candidates.py
 python m1/scripts/build_recent_test_set.py
 python m1/scripts/validate_recent_test_set.py
+python m1/scripts/audit_m1_009.py --live-sources
 python -m pytest -o addopts="" tests/unit -q
 ```
 
@@ -248,6 +267,7 @@ committed.
 | `m1/scripts/collect_recent_candidates.py` | topic + legacy candidate collection script |
 | `m1/scripts/build_recent_test_set.py` | screening/licence/PDF/overlap build script |
 | `m1/scripts/validate_recent_test_set.py` | independent validation script |
+| `m1/scripts/audit_m1_009.py` | six-item final audit script |
 | `results/M1-009/model_cutoffs.json` | model/dataset cutoff derivation + URLs + metadata checks |
 | `results/M1-009/arxiv_candidates.json` | pinned 765-candidate snapshot + 6 query records |
 | `results/M1-009/screening_log.json` | prefilter counts + all 131 checked candidates |
@@ -256,6 +276,8 @@ committed.
 | `results/M1-009/contamination_check.json` | reference pool, candidate/identity/8-gram results, pairwise overlaps, caveat |
 | `results/M1-009/summary.json` | authoritative counts, hashes, caveats |
 | `results/M1-009/validation_report.json` | independent validation checks |
+| `results/M1-009/final_audit.json` | final six-item audit evidence (+ live source re-check) |
+| `results/M1-009/final_audit_console.txt` | final audit console log |
 | `results/M1-009/test_log.txt` | final test-suite log |
 | `results/M1-009/*_console.txt` | collection/build/cutoff console logs |
 

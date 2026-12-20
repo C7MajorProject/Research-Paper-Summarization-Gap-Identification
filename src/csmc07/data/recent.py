@@ -216,6 +216,68 @@ class RecentTestSetError(ValueError):
     """Raised when the recent test set violates its schema or policy."""
 
 
+class ContaminationGateError(RuntimeError):
+    """Raised when a full contamination-controlled claim is not yet supported."""
+
+
+def contamination_validity_status(cutoff_evidence: dict[str, Any]) -> dict[str, Any]:
+    """Return whether a full contamination-controlled validity claim is allowed.
+
+    Full validity is permitted only when every evaluated model's cutoff is
+    recorded (``valid_for_all_evaluated_models is True``), no model cutoff is
+    pending, and the all-recorded flag is not false.  Local overlap checks
+    always remain insufficient to exclude closed-model/closed-corpus
+    pretraining contamination, so ``closed_model_caveat_required`` is always
+    true even after the gate opens.
+    """
+    if not isinstance(cutoff_evidence, dict):
+        raise TypeError("cutoff_evidence must be a mapping")
+    valid_all = cutoff_evidence.get("valid_for_all_evaluated_models") is True
+    pending = [m for m in (cutoff_evidence.get("pending_model_cutoffs") or []) if isinstance(m, dict)]
+    recorded_all = cutoff_evidence.get("all_evaluated_model_cutoffs_recorded") is True
+    full = bool(valid_all and recorded_all and not pending)
+    blockers: list[str] = []
+    for model in pending:
+        model_id = str(model.get("id") or "unknown_model")
+        blocker = str(model.get("blocker") or "").strip()
+        blockers.append(f"{model_id}: {blocker}" if blocker else f"{model_id}: cutoff pending")
+    if not full:
+        if not valid_all:
+            blockers.append("valid_for_all_evaluated_models is not true")
+        if not recorded_all:
+            blockers.append("all_evaluated_model_cutoffs_recorded is not true")
+        if not blockers:
+            blockers.append("model cutoff evidence incomplete")
+    return {
+        "status": "FULL" if full else "PARTIAL",
+        "full_contamination_validity": full,
+        "m3_112_full_claim_permitted": full,
+        "valid_for_all_evaluated_models": valid_all,
+        "all_evaluated_model_cutoffs_recorded": recorded_all,
+        "pending_model_cutoffs": pending,
+        "blockers": blockers,
+        "closed_model_caveat_required": True,
+    }
+
+
+def require_full_contamination_validity(cutoff_evidence: dict[str, Any]) -> dict[str, Any]:
+    """Raise :class:`ContaminationGateError` unless full validity is supported.
+
+    M3-112 must call this (or check ``m3_112_full_claim_permitted``) before
+    claiming the recent test set is post-cutoff for every evaluated model.
+    Passing the gate never removes the closed-model contamination caveat.
+    """
+    status = contamination_validity_status(cutoff_evidence)
+    if not status["full_contamination_validity"]:
+        detail = "; ".join(status["blockers"])
+        raise ContaminationGateError(
+            "Full contamination-controlled recent-test-set validity is not permitted: "
+            f"{detail}. Record the missing model cutoff(s), recompute/re-collect if needed, "
+            "and keep M3-112 limited to a partial/pending-validity statement."
+        )
+    return status
+
+
 # ---------------------------------------------------------------------------
 # Date/cutoff helpers
 # ---------------------------------------------------------------------------
