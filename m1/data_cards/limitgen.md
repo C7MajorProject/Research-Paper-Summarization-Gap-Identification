@@ -170,7 +170,7 @@ Tracked evidence files and hashes computed by the generator:
 |---|---|---|
 | `config/m3/targets.yaml` | 42b95bcbcc06a466816fc90df3d76c2857b8498f08177d4da2581da5e32850ad | 41975 |
 | `m1/data/licence_registry.yaml` | 96017e6fcc2e8d02532755271daa67ecd083681ee4bd7d183225100555653b76 | 8796 |
-| `config/settings.yaml` | 8dfb96c6939f460a499a1836bea2d485d2b64293e503e500d15f1fc5ecb554b9 | 1020 |
+| `config/settings.yaml` | 5d2e8c7bebabfa3f1731a25dce7cbdc3595002bc13b0c24193355067a722a6bd | 1295 |
 | `results/M1-002/hf_dataset_metadata.json` | 7dfd9bf93bf6fb5f46175d41a57d04df418b1d61adc8361c760d8c925d619298 | 11782 |
 | `results/M1-002/registry_check.json` | d6ae8c36ae6b91fd7c326bc6a2c1337048493519fb48b14a83ec73bc91505817 | 4890 |
 | `results/M1-002/github_license_checks.json` | 37a83fdd3f4356949b4c9591d626775bc0db0176658f2154342060fd5ef13850 | 1443 |
