@@ -1,0 +1,263 @@
+{
+  "captured_at_utc": "2026-12-20T15:47:03.885491+00:00",
+  "frozen_protocol_m1": {
+    "targets_sha256": "42b95bcbcc06a466816fc90df3d76c2857b8498f08177d4da2581da5e32850ad",
+    "protocol_m1_v1_tag_present": true,
+    "protocol_v1_tag_present": false,
+    "protocol_id": "protocol-m1-v1",
+    "protocol_version": "m1-v1",
+    "status": "FROZEN",
+    "frozen_on": "2026-12-20",
+    "approval_field": {
+      "question": "Q-09",
+      "approval_status": "PENDING-EXTERNAL",
+      "approved": false,
+      "team_approver": null,
+      "team_signature": null,
+      "team_date": null,
+      "guide_approver": null,
+      "guide_signature": null,
+      "guide_date": null,
+      "approval_record_path": null,
+      "statement": "No team or guide approval signature/date has been recorded.  Every entry under numeric_targets is a PROPOSED hypothesis/threshold for human review (Q-09), not an approved commitment and not an achieved result.  Blank fields must be filled only by a human with a date and an approval record; the agent must never fabricate approval."
+    },
+    "numeric_targets_approval_status": "PENDING-EXTERNAL",
+    "numeric_targets_approval_question": "Q-09",
+    "compute_budget_status": "PROPOSED_PENDING_EXTERNAL",
+    "compute_budget_question": "Q-10",
+    "gpu_available_locally": false,
+    "ci_width": {
+      "pilot_run_exists": false,
+      "status": "PENDING-EXTERNAL",
+      "empirical_half_width": null,
+      "pilot_run": null,
+      "n_for_planning": 500,
+      "normal_approx_formula": "half_width ~= 1.96 * sigma / sqrt(n) (normal approximation for planning only, not an empirical bootstrap result)",
+      "analytic_sensitivity": [
+        {
+          "sigma": 0.05,
+          "half_width": 0.0043827
+        },
+        {
+          "sigma": 0.1,
+          "half_width": 0.0087654
+        },
+        {
+          "sigma": 0.2,
+          "half_width": 0.0175308
+        },
+        {
+          "sigma": 0.5,
+          "half_width": 0.0438269
+        }
+      ],
+      "required_pilot": "No pilot run exists at M1-010 freeze, so the expected bootstrap CI half-width for test n=500 cannot be computed from a pilot and is NOT assumed.  Before any full M3 training/evaluation claim, run a pilot with the M3-111 metric/bootstrap harness on validation data, save per-document scores, compute the empirical 95% bootstrap CI half-width (1000 resamples, seed 42) and record it in results/M3-111 (or the relevant results/M3-* folder).  If observed CI width is unacceptable, do not silently alter sizes/targets: log a protocol deviation and issue a new protocol version.",
+      "notes": "The table above is an analytic normal-approximation sensitivity grid for n=500 (bounded per-document scores); it is NOT a pilot estimate and not an assumed SD.  Active evaluation sets are smaller (recent_test n=50: worst-case analytic half-width ~0.1386; own_corpus val/test n=13 each: worst-case ~0.2718), so their estimates are wider and descriptive; no empirical half-width is claimed for any n at freeze."
+    },
+    "datasets": {
+      "arxiv": {
+        "use": "none",
+        "licence_status": "UNKNOWN",
+        "licence_permits_use": false,
+        "sizes": {
+          "train": 0,
+          "val": 0,
+          "test": 0
+        },
+        "status": "PENDING-EXTERNAL"
+      },
+      "pubmed": {
+        "use": "none",
+        "licence_status": "UNKNOWN",
+        "licence_permits_use": false,
+        "sizes": {
+          "train": 0,
+          "val": 0,
+          "test": 0
+        },
+        "status": "PENDING-EXTERNAL"
+      },
+      "scitldr": {
+        "use": "none",
+        "licence_status": "UNKNOWN",
+        "licence_permits_use": false,
+        "sizes": {
+          "train": 0,
+          "val": 0,
+          "test": 0
+        },
+        "status": "PENDING-EXTERNAL"
+      },
+      "multixscience": {
+        "use": "none",
+        "licence_status": "UNKNOWN",
+        "licence_permits_use": false,
+        "sizes": {
+          "train": 0,
+          "val": 0,
+          "test": 0
+        },
+        "status": "PENDING-EXTERNAL"
+      },
+      "bagels": {
+        "use": "none",
+        "licence_status": "UNKNOWN",
+        "licence_permits_use": false,
+        "sizes": {
+          "train": 0,
+          "val": 0,
+          "test": 0
+        },
+        "status": "PENDING-EXTERNAL"
+      },
+      "limitgen": {
+        "use": "gap-eval",
+        "licence_status": "CC-BY-4.0",
+        "licence_permits_use": true,
+        "sizes": {
+          "train": 0,
+          "val": 3485,
+          "test": 3561
+        },
+        "status": "ACTIVE"
+      },
+      "recent_test": {
+        "use": "summarisation-eval",
+        "licence_status": "per-paper OK only (CC BY 4.0 / CC BY-SA 4.0 / CC0 1.0)",
+        "licence_permits_use": true,
+        "sizes": {
+          "train": 0,
+          "val": 0,
+          "test": 50
+        },
+        "status": "ACTIVE"
+      },
+      "own_corpus": {
+        "use": "summarisation-eval",
+        "licence_status": "per-paper OK (26/26 rows licence_status=OK)",
+        "licence_permits_use": true,
+        "sizes": {
+          "train": 0,
+          "val": 13,
+          "test": 13
+        },
+        "status": "ACTIVE"
+      }
+    },
+    "m3_questions_pending": [
+      "Q-06b fine-tune mode (LoRA/PEFT vs full) and exact checkpoints",
+      "Q-07 Ollama model tag and pre-training cutoff (contamination gate PARTIAL)",
+      "Q-09 numeric targets approval (approval=null, hypotheses PROPOSED_PENDING_APPROVAL)",
+      "Q-10 GPU/Colab budget (compute_budget status PROPOSED_PENDING_EXTERNAL)"
+    ]
+  },
+  "m3_expected_paths": {
+    "absent": {
+      "train/": "train",
+      "notebooks/colab_finetune.ipynb": "notebooks/colab_finetune.ipynb",
+      "config/m3/base.yaml": "config/m3/base.yaml",
+      "config/m3/protocol.yaml": "config/m3/protocol.yaml",
+      "config/m3/bart.yaml": "config/m3/bart.yaml",
+      "config/m3/t5.yaml": "config/m3/t5.yaml",
+      "config/m3/pegasus.yaml": "config/m3/pegasus.yaml",
+      "config/m3/led.yaml": "config/m3/led.yaml",
+      "config/m3/longt5.yaml": "config/m3/longt5.yaml",
+      "config/m3/llm.yaml": "config/m3/llm.yaml",
+      "config/summarizers.yaml": "config/summarizers.yaml",
+      "Makefile": "Makefile",
+      "docs/M3_COMPUTE_PLAN.md": "docs/M3_COMPUTE_PLAN.md",
+      "docs/M3_REPRODUCE.md": "docs/M3_REPRODUCE.md",
+      "requirements-train.txt": "requirements-train.txt",
+      "scripts/prepare_m3_data.py": "scripts/prepare_m3_data.py",
+      "scripts/run_m3_all.sh": "scripts/run_m3_all.sh",
+      "scripts/run_baselines.py": "scripts/run_baselines.py",
+      "scripts/run_llm_baseline.py": "scripts/run_llm_baseline.py",
+      "scripts/make_comparison_table.py": "scripts/make_comparison_table.py",
+      "src/csmc07/data/summ_datasets.py": "src/csmc07/data/summ_datasets.py",
+      "src/csmc07/summarization/": "src/csmc07/summarization",
+      "src/csmc07/llm/client.py": "src/csmc07/llm/client.py",
+      "src/csmc07/evaluation/": "src/csmc07/evaluation",
+      "src/csmc07/train/": "src/csmc07/train",
+      "prompts/": "prompts"
+    },
+    "present": {}
+  },
+  "environment": {
+    "python": "3.10.7 (tags/v3.10.7:6cc6b13, Sep  5 2022, 14:08:36) [MSC v.1933 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu_count": 12,
+    "torch_version": "2.5.1+cpu",
+    "torch_cuda_available": false,
+    "nvidia_smi": null,
+    "nvidia_smi_present": false,
+    "packages": {
+      "torch": "2.5.1",
+      "transformers": "4.46.3",
+      "peft": "0.13.2",
+      "accelerate": "1.0.1",
+      "datasets": "3.0.1",
+      "sentencepiece": "0.2.0",
+      "rouge-score": "0.1.2",
+      "bert-score": "0.3.13",
+      "nltk": "3.10.4",
+      "evaluate": null,
+      "huggingface-hub": "0.36.2",
+      "ollama": null,
+      "papermage": "0.20.0",
+      "semanticscholar": null
+    },
+    "ollama_version": "ollama version is 0.40.22",
+    "ollama_models_cli": {
+      "cmd": [
+        "ollama",
+        "list"
+      ],
+      "returncode": 0,
+      "stdout": "NAME                ID              SIZE      MODIFIED    \nqwen3:8b            500a1f067a9f    5.2 GB    4 weeks ago    \nqwen2.5-coder:7b    dae161e27b0e    4.7 GB    4 weeks ago",
+      "stderr": ""
+    },
+    "ollama_api_tags": {
+      "status_code": 200,
+      "models": [
+        "qwen3:8b",
+        "qwen2.5-coder:7b"
+      ]
+    },
+    "semantic_scholar_api_key_present": false,
+    "hf_token_present": false
+  },
+  "inputs_present": {
+    "targets_yaml": true,
+    "recent_test_set_csv": true,
+    "recent_test_set_sha256": "f7df5529506efb13417f5b2b4e5a3b1a8379c8ed6146851ec093a5fa9b759cc5",
+    "recent_test_set_rows": 50,
+    "corpus_manifest_csv": true,
+    "corpus_manifest_rows": 26,
+    "corpus_pdfs": 26,
+    "recent_pdfs": 63,
+    "limitgen_human_files": 12
+  },
+  "git": {
+    "head": "c3ee96a3be2d5ca87b03cfbc5f362b7431143e65",
+    "branch": "agent/m0-m3",
+    "tags": [
+      "protocol-m1-v1"
+    ],
+    "status_short": [
+      "?? results/VALIDATION/"
+    ]
+  },
+  "verdict": {
+    "m3_implemented": false,
+    "m3_runnable_now": false,
+    "blockers": [
+      "All M3 task paths absent (M3-101..M3-115 unimplemented).",
+      "protocol-v1 tag and config/m3/protocol.yaml absent; only protocol-m1-v1 targets.yaml frozen.",
+      "approval field is null; numeric target approval Q-09 PENDING-EXTERNAL; compute budget Q-10 PROPOSED_PENDING_EXTERNAL.",
+      "No GPU locally (torch.cuda.is_available()=False, no nvidia-smi) -> GPU training cells PENDING-GPU-RUN only after code exists.",
+      "Dataset licences for arxiv/pubmed/scitldr/multixscience/bagels are UNKNOWN with use=none; only limitgen (gap-eval) and per-paper licensed recent_test/own_corpus active.",
+      "Q-06b (fine-tune mode/checkpoints) and Q-07 (Ollama tag/cutoff; contamination gate PARTIAL, m3_112_full_claim_permitted=false) unresolved.",
+      "No pilot CI (pilot_run_exists=false, empirical_half_width=null)."
+    ]
+  }
+}
