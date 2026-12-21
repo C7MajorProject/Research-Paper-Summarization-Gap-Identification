@@ -1,6 +1,8 @@
 """Tests for PDF intake & validation (M2-010)."""
 from __future__ import annotations
 
+import threading
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import fitz
@@ -148,3 +150,25 @@ def test_no_text_layer_still_valid_for_ingestion(tmp_path):
     doc.close()
     res = ingest_pdf(str(p), settings=s)
     assert res.ok and res.page_count == 1
+
+
+def test_concurrent_identical_ingest_is_thread_safe(tmp_path):
+    """Regression: prefetch threads ingesting identical bytes must not race ``os.replace``."""
+    s = _settings(tmp_path)
+    pdf = _make_pdf(tmp_path / "paper.pdf")
+    data = pdf.read_bytes()
+    workers = 8
+    barrier = threading.Barrier(workers)
+
+    def _run(_: int):
+        barrier.wait()
+        return ingest_pdf(data, filename="paper.pdf", settings=s)
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        results = list(pool.map(_run, range(workers)))
+
+    assert all(r.ok and r.error is None for r in results), [(r.ok, r.error) for r in results]
+    assert len({r.paper_id for r in results}) == 1
+    assert len({r.path for r in results}) == 1
+    assert Path(results[0].path).exists()
+    assert list(s.pdfs_dir.glob(".*.tmp")) == []
