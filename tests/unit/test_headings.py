@@ -10,6 +10,7 @@ CASES = [
     # Introduction family
     ("1 Introduction", "introduction"),
     ("1. Introduction", "introduction"),
+    ("B.1 Introduction", "introduction"),
     ("I. Introduction", "introduction"),
     ("A. Introduction", "introduction"),
     ("INTRODUCTION", "introduction"),
@@ -17,6 +18,7 @@ CASES = [
     ("Background and Motivation", "introduction"),
     # Related work
     ("2 Related Work", "related_work"),
+    ("A.2 Related Work", "related_work"),
     ("II. RELATED WORK", "related_work"),
     ("2.1 Related Work", "related_work"),
     ("Related Works", "related_work"),
@@ -99,6 +101,11 @@ def test_unknown_heading_is_other():
         ("Introduction", "Introduction"),
         ("  5.2  Limitations ", "Limitations"),
         ("XII. Conclusion", "Conclusion"),
+        ("A.1 Details", "Details"),
+        ("A.1.2 Results", "Results"),
+        ("B.5 Method", "Method"),
+        ("C.1 Failure Case Study", "Failure Case Study"),
+        ("A.1 Research Fields in IntraBench", "Research Fields in IntraBench"),
     ],
 )
 def test_strip_numbering(raw: str, expected: str):

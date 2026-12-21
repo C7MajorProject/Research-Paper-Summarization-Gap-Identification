@@ -49,7 +49,7 @@ def _parsed(parser: str, title: str = "A Title", n_sections: int = 3, text: str 
         ))
     return ParsedPaper(
         paper_id=PID,
-        metadata=PaperRecord(paper_id=PID, title=title, provider="upload", retrieved_at=utcnow()),
+        metadata=PaperRecord(paper_id=PID, title=title, provider="parsed", retrieved_at=utcnow()),
         sections=sections, full_text=text,
         parser=ParserInfo(name=parser, version=version, status=status),
     )

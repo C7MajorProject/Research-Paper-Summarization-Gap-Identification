@@ -30,6 +30,7 @@ def test_title_authors_abstract(parsed: ParsedPaper):
     assert [a.name for a in parsed.metadata.authors] == ["Ada Lovelace", "Alan Turing"]
     assert parsed.metadata.authors[0].affiliation == "Analytical Engine Lab"
     assert parsed.metadata.abstract and "synthetic paper for TEI converter tests" in parsed.metadata.abstract
+    assert parsed.metadata.provider == "parsed"
 
 
 def test_sections_nested_heading_paths(parsed: ParsedPaper):
@@ -132,9 +133,28 @@ def test_unresolved_marker_reduces_linkage():
         '</analytic></biblStruct></listBibl></div></back></text></TEI>'
     )
     p = tei_to_parsed(xml, PID)
-    markers = [m for m in p.sections[0].paragraphs[0].citation_markers]
-    assert markers == ["b0", "missing"]
-    assert len([m for m in markers if m in {r.ref_id for r in p.references}]) == 1
+    para = p.sections[0].paragraphs[0]
+    # Contract: citation_markers only contain valid resolved Reference.ref_id tokens.
+    assert para.citation_markers == ["b0"]
+    assert len([m for m in para.citation_markers if m in {r.ref_id for r in p.references}]) == 1
+    contexts = {(c.marker, c.ref_id) for c in para.citation_contexts}
+    assert ("[1]", "b0") in contexts
+    assert ("[9]", None) in contexts
+
+
+def test_numeric_marker_fallback_resolves_and_preserves_contexts():
+    xml = (
+        '<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader/><text><body>'
+        '<div><head>1 Introduction</head><p>See [1] and [5].</p></div>'
+        '</body><back><div><listBibl><biblStruct xml:id="b0"><analytic><title>T</title>'
+        '</analytic></biblStruct></listBibl></div></back></text></TEI>'
+    )
+    p = tei_to_parsed(xml, PID)
+    para = p.sections[0].paragraphs[0]
+    assert para.citation_markers == ["b0"]
+    contexts = {(c.marker, c.ref_id) for c in para.citation_contexts}
+    assert ("[1]", "b0") in contexts
+    assert ("[5]", None) in contexts
 
 
 @pytest.mark.parametrize(
