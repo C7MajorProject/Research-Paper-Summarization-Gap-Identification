@@ -337,7 +337,7 @@
       "datasets": [
         "limitgen"
       ],
-      "sha256": "3ea6ed78855d9e2b63a1d4fdd140bc6a2822959eeb9a432313fa37bc1dc3b344",
+      "sha256": "135f9ba7603fb5d53b347032838d08233e4882727667f5f858d7342c446566ca",
       "bytes": 15729,
       "facts": {
         "hf_revision": "b31bf061d6a111245ce97e51792fdcd7e0eb9233",
@@ -378,8 +378,8 @@
         },
         {
           "path": "config/settings.yaml",
-          "sha256": "8dfb96c6939f460a499a1836bea2d485d2b64293e503e500d15f1fc5ecb554b9",
-          "bytes": 1020
+          "sha256": "5d2e8c7bebabfa3f1731a25dce7cbdc3595002bc13b0c24193355067a722a6bd",
+          "bytes": 1295
         },
         {
           "path": "results/M1-002/hf_dataset_metadata.json",
