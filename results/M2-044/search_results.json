@@ -1,0 +1,120 @@
+{
+  "n_queries": 10,
+  "n_queries_ok": 0,
+  "n_queries_failed": 10,
+  "total_results": 0,
+  "api_key_present": false,
+  "live_api_available": false,
+  "results": [
+    {
+      "query": "research gap identification in scientific papers",
+      "captured_at_utc": "2026-12-21T03:13:23.747010+00:00",
+      "n_results": 0,
+      "n_after_dedup": 0,
+      "duplicate_rate_before": null,
+      "duplicate_rate_after": null,
+      "status": "ERROR",
+      "error_status_code": 429,
+      "error": "HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/search"
+    },
+    {
+      "query": "abstractive summarization of scientific papers",
+      "captured_at_utc": "2026-12-21T03:13:24.975880+00:00",
+      "n_results": 0,
+      "n_after_dedup": 0,
+      "duplicate_rate_before": null,
+      "duplicate_rate_after": null,
+      "status": "ERROR",
+      "error_status_code": 429,
+      "error": "HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/search"
+    },
+    {
+      "query": "limitations and future work extraction from papers",
+      "captured_at_utc": "2026-12-21T03:13:26.420293+00:00",
+      "n_results": 0,
+      "n_after_dedup": 0,
+      "duplicate_rate_before": null,
+      "duplicate_rate_after": null,
+      "status": "ERROR",
+      "error_status_code": 429,
+      "error": "HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/search"
+    },
+    {
+      "query": "retrieval augmented generation for scientific literature",
+      "captured_at_utc": "2026-12-21T03:13:28.249611+00:00",
+      "n_results": 0,
+      "n_after_dedup": 0,
+      "duplicate_rate_before": null,
+      "duplicate_rate_after": null,
+      "status": "ERROR",
+      "error_status_code": 429,
+      "error": "HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/search"
+    },
+    {
+      "query": "multi-document summarization",
+      "captured_at_utc": "2026-12-21T03:13:29.683194+00:00",
+      "n_results": 0,
+      "n_after_dedup": 0,
+      "duplicate_rate_before": null,
+      "duplicate_rate_after": null,
+      "status": "ERROR",
+      "error_status_code": 429,
+      "error": "HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/search"
+    },
+    {
+      "query": "transformer language models for text summarization",
+      "captured_at_utc": "2026-12-21T03:13:30.695177+00:00",
+      "n_results": 0,
+      "n_after_dedup": 0,
+      "duplicate_rate_before": null,
+      "duplicate_rate_after": null,
+      "status": "ERROR",
+      "error_status_code": 429,
+      "error": "HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/search"
+    },
+    {
+      "query": "evaluation benchmarks for scientific summarization",
+      "captured_at_utc": "2026-12-21T03:13:32.368079+00:00",
+      "n_results": 0,
+      "n_after_dedup": 0,
+      "duplicate_rate_before": null,
+      "duplicate_rate_after": null,
+      "status": "ERROR",
+      "error_status_code": 429,
+      "error": "HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/search"
+    },
+    {
+      "query": "citation-aware scientific summarization",
+      "captured_at_utc": "2026-12-21T03:13:33.882680+00:00",
+      "n_results": 0,
+      "n_after_dedup": 0,
+      "duplicate_rate_before": null,
+      "duplicate_rate_after": null,
+      "status": "ERROR",
+      "error_status_code": 429,
+      "error": "HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/search"
+    },
+    {
+      "query": "dataset construction for paper summarization",
+      "captured_at_utc": "2026-12-21T03:13:35.419203+00:00",
+      "n_results": 0,
+      "n_after_dedup": 0,
+      "duplicate_rate_before": null,
+      "duplicate_rate_after": null,
+      "status": "ERROR",
+      "error_status_code": 429,
+      "error": "HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/search"
+    },
+    {
+      "query": "automatic related work generation",
+      "captured_at_utc": "2026-12-21T03:13:37.160851+00:00",
+      "n_results": 0,
+      "n_after_dedup": 0,
+      "duplicate_rate_before": null,
+      "duplicate_rate_after": null,
+      "status": "ERROR",
+      "error_status_code": 429,
+      "error": "HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/search"
+    }
+  ]
+}

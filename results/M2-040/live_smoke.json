@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-21T03:10:21.941138+00:00",
+  "api_key_present": false,
+  "base_url": "https://api.semanticscholar.org/graph/v1",
+  "queries": [
+    {
+      "query": "research gap identification",
+      "timestamp_utc": "2026-12-21T03:10:18.622630+00:00",
+      "status_code": 429,
+      "body_preview": "{\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}"
+    },
+    {
+      "query": "abstractive summarization scientific papers",
+      "timestamp_utc": "2026-12-21T03:10:20.465896+00:00",
+      "status_code": 429,
+      "body_preview": "{\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}"
+    },
+    {
+      "query": "retrieval augmented generation",
+      "timestamp_utc": "2026-12-21T03:10:21.475878+00:00",
+      "status_code": 429,
+      "body_preview": "{\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}"
+    }
+  ]
+}

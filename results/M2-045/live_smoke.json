@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-21T03:10:23.617472+00:00",
+  "api_key_present": false,
+  "references": {
+    "captured_at_utc": "2026-12-21T03:10:21.942143+00:00",
+    "api_key_present": false,
+    "endpoint": "/paper/DOI:10.48550/arXiv.1706.03762/references",
+    "status_code": 200,
+    "total_keys": [
+      "citingPaperInfo",
+      "data",
+      "next",
+      "offset"
+    ],
+    "total": null,
+    "n_data": 3,
+    "saved_fixture": "tests/fixtures/s2/references_attention.json"
+  },
+  "citations": {
+    "captured_at_utc": "2026-12-21T03:10:22.945353+00:00",
+    "endpoint": "/paper/DOI:10.48550/arXiv.1706.03762/citations",
+    "status_code": 200,
+    "body_preview": "{\"offset\": 0, \"next\": 3, \"data\": [{\"citingPaper\": {\"paperId\": \"ae7e5536eb8be4a425e08408d8f80ab53a8ec83c\", \"externalIds\": {\"DBLP\": \"journals/pr/FuSGHTB27\", \"DOI\": \"10.1016/j.patcog.2026.114919\", \"CorpusId\": 292159700}, \"url\": \"https://www.semanticscholar.org/paper/ae7e5536eb8be4a425e08408d8f80ab53a8ec83c\", \"title\": \"Adaptive multi-directional Mamba diffusion model for single image super-resolution\""
+  }
+}
