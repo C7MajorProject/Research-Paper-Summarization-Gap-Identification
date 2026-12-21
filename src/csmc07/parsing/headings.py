@@ -23,6 +23,7 @@ import re
 _NUMBERING_RE = re.compile(
     r"^\s*(?:"
     r"(?:\d+(?:\.\d+)*\.?)"
+    r"|(?:[A-Za-z](?:\.\d+)+\.?)"
     r"|(?:[IVXLCDM]+\.)"
     r"|(?:[A-Za-z]\.)"
     r")\s+",

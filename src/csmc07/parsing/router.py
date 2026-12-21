@@ -118,7 +118,7 @@ class ParserRouter:
 
     def _failed(self, paper_id: str, parser_name: str, pdf_path: str, errors: list[str],
                 version: str | None = None) -> ParsedPaper:
-        record = PaperRecord(paper_id=paper_id, title="", provider="upload", retrieved_at=utcnow())
+        record = PaperRecord(paper_id=paper_id, title="", provider="parsed", retrieved_at=utcnow())
         return ParsedPaper(
             paper_id=paper_id, metadata=record, pdf_path=pdf_path,
             parser=ParserInfo(name=parser_name, version=version, status="failed",

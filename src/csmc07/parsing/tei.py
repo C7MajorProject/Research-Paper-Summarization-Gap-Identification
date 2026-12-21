@@ -181,6 +181,16 @@ def tei_to_parsed(
     authors = _authors_from_header(root)
     abstract = _abstract_from_header(root)
 
+    # ---- references (parsed first so citation markers can be validated) ----
+    references: list[Reference] = []
+    for i, bibl in enumerate(_xp(root, "//ns:back//ns:listBibl//ns:biblStruct")):
+        references.append(_parse_reference(bibl, i))
+    # if back has no biblStruct, check body listBibl
+    if not references:
+        for i, bibl in enumerate(_xp(body, ".//ns:listBibl//ns:biblStruct")):
+            references.append(_parse_reference(bibl, i))
+    valid_ref_ids = {r.ref_id for r in references}
+
     # ---- body sections ----
     sections: list[Section] = []
     full_parts: list[str] = []
@@ -232,26 +242,56 @@ def tei_to_parsed(
             page = boxes[0].page if boxes else sec.page_start
             markers: list[str] = []
             contexts: list[CitationContext] = []
-            for ref in _xp(p, ".//ns:ref[@type='bibr']"):
+            ref_tags = _xp(p, ".//ns:ref[@type='bibr']")
+            for ref in ref_tags:
                 target = (ref.get("target") or "").strip()
-                ref_id = target.lstrip("#") if target else None
-                marker_text = _norm("".join(ref.itertext())) or (ref_id or "")
+                raw_ref_id = target.lstrip("#") if target else None
+                ref_id = raw_ref_id if raw_ref_id in valid_ref_ids else None
+                marker_text = _norm("".join(ref.itertext())) or (raw_ref_id or "")
                 if ref_id and ref_id not in markers:
                     markers.append(ref_id)
                 if marker_text and marker_text in text:
                     idx = text.find(marker_text)
                     sent = _sentence_for(text, idx, idx + len(marker_text))
-                elif ref_id and ref_id in text:
-                    idx = text.find(ref_id)
-                    sent = _sentence_for(text, idx, idx + len(ref_id))
+                elif raw_ref_id and raw_ref_id in text:
+                    idx = text.find(raw_ref_id)
+                    sent = _sentence_for(text, idx, idx + len(raw_ref_id))
                 else:
                     sent = _sentence_for(text, 0, 0)
                 if sent:
                     contexts.append(CitationContext(marker=marker_text, ref_id=ref_id, sentence=sent))
-            # also capture numeric markers when refs were removed/unlinked
-            if not markers:
+            # capture numeric markers when no linked <ref> tags are present;
+            # resolve [n] by reference order and never emit raw markers in citation_markers
+            if not ref_tags:
                 for m in re.finditer(r"\[(\d+(?:\s*[,;\u2013-]\s*\d+)*)\]", text):
-                    markers.append(m.group(0))
+                    raw_marker = m.group(0)
+                    numbers: list[int] = []
+                    for piece in re.split(r"[,;]", m.group(1)):
+                        piece = piece.strip()
+                        rng = re.match(r"^(\d+)\s*[\u2013-]\s*(\d+)$", piece)
+                        if rng:
+                            a, b = int(rng.group(1)), int(rng.group(2))
+                            if 0 < a <= b <= a + 30:
+                                numbers.extend(range(a, b + 1))
+                        elif piece.isdigit():
+                            numbers.append(int(piece))
+                    resolved = [
+                        references[n - 1].ref_id for n in numbers if 1 <= n <= len(references)
+                    ]
+                    for ref_id in resolved:
+                        if ref_id not in markers:
+                            markers.append(ref_id)
+                    sent = _sentence_for(text, m.start(), m.end())
+                    if sent:
+                        if resolved:
+                            for ref_id in resolved:
+                                contexts.append(
+                                    CitationContext(marker=raw_marker, ref_id=ref_id, sentence=sent)
+                                )
+                        else:
+                            contexts.append(
+                                CitationContext(marker=raw_marker, ref_id=None, sentence=sent)
+                            )
             start = char_cursor
             end = start + len(text)
             para = Paragraph(
@@ -269,22 +309,12 @@ def tei_to_parsed(
         if sec.paragraphs:
             sections.append(sec)
 
-    # ---- references ----
-    references: list[Reference] = []
-    for i, bibl in enumerate(_xp(root, "//ns:back//ns:listBibl//ns:biblStruct")):
-        ref = _parse_reference(bibl, i)
-        references.append(ref)
-    # if back has no biblStruct, check body listBibl
-    if not references:
-        for i, bibl in enumerate(_xp(body, ".//ns:listBibl//ns:biblStruct")):
-            references.append(_parse_reference(bibl, i))
-
     metadata = PaperRecord(
         paper_id=paper_id,
         title=title or (Path(pdf_path).stem if pdf_path else ""),
         authors=authors,
         abstract=abstract,
-        provider="upload",
+        provider="parsed",
         retrieved_at=utcnow(),
     )
     info = ParserInfo(name=parser_name, version=parser_version, status="ok", duration_ms=0, errors=[])
