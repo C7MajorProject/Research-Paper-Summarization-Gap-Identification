@@ -1,0 +1,59 @@
+{
+  "parser": "pymupdf",
+  "parser_status": "ok",
+  "n_sections": 4,
+  "n_chunks": 4,
+  "chunk_tokenizer": "sentence-transformers/all-MiniLM-L6-v2",
+  "chunk_max_tokens": 256,
+  "chunk_overlap": 0,
+  "chunk_token_counts": [
+    65,
+    63,
+    55,
+    45
+  ],
+  "chunk_section_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+  ],
+  "chunk_ids": [
+    "p_922ffc916fd9:pymupdf:0",
+    "p_922ffc916fd9:pymupdf:1",
+    "p_922ffc916fd9:pymupdf:2",
+    "p_922ffc916fd9:pymupdf:3"
+  ],
+  "chunk_texts_preview": [
+    "We present a synthetic paper used only for software tests. It has an abstract, two body sections and",
+    "Recent work studies abstractive summarization of scientific papers [1]. However, existing systems ar",
+    "We train a small encoder-decoder model with a cross entropy loss. A limitation of our approach is th",
+    "Table 1 reports the scores on the toy corpus. The proposed method improves ROUGE-L by a small margin"
+  ],
+  "all_chunks_within_max": true,
+  "embedding_model": "all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "embedding_dtype": "float32",
+  "embedding_shape": [
+    4,
+    384
+  ],
+  "first_call_seconds_cold_including_model_load": 15.797,
+  "second_call_seconds_cache_hit": 0.0026,
+  "vectors_identical_on_cache_hit": true,
+  "vector_norms": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "cosine_chunk0_chunk1": 0.687744,
+  "cache_rows_for_model": 4,
+  "persisted_chunk_embedding_rows": 4,
+  "loaded_models": [
+    "all-MiniLM-L6-v2"
+  ],
+  "parse_seconds": 0.036,
+  "chunk_seconds": 6.813,
+  "timestamp_utc": "2026-12-21T05:26:52.970414+00:00"
+}

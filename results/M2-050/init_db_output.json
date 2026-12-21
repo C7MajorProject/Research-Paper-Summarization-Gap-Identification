@@ -1,0 +1,11 @@
+{
+  "command": [
+    "C:\\Users\\devir\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "scripts/init_db.py",
+    "--database-url",
+    "sqlite:///C:/Users/devir/AppData/Local/Temp/m2_050_l6a5ho62/init.sqlite"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"database_url\": \"sqlite:///C:/Users/devir/AppData/Local/Temp/m2_050_l6a5ho62/init.sqlite\",\n  \"tables\": [\n    \"analyses\",\n    \"chunk_embeddings\",\n    \"chunks\",\n    \"embeddings\",\n    \"merge_events\",\n    \"paper_links\",\n    \"papers\",\n    \"parsed_papers\",\n    \"pdf_files\",\n    \"runs\",\n    \"stage_timings\"\n  ],\n  \"counts\": {\n    \"papers\": 0,\n    \"pdf_files\": 0,\n    \"parsed_papers\": 0,\n    \"analyses\": 0,\n    \"runs\": 0,\n    \"merge_events\": 0,\n    \"paper_links\": 0,\n    \"chunks\": 0,\n    \"embeddings\": 0,\n    \"chunk_embeddings\": 0,\n    \"stage_timings\": 0\n  }\n}",
+  "stderr": ""
+}
