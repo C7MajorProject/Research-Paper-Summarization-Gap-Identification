@@ -1,0 +1,271 @@
+{
+  "scenario": "1_offline_search_dedup_fetch_parse_analyze",
+  "generated_at": "2026-12-21T05:47:43.004307+00:00",
+  "mode": "offline",
+  "mocks": {
+    "semantic_scholar_search": "respx: GET /paper/search returns 3 manifest arXiv rows + 1 weak-title duplicate",
+    "pdf_downloads": "respx: PDF URLs serve synthetic test PDF bytes",
+    "parser": "pymupdf (forced)"
+  },
+  "query": "research gaps in scientific summarization",
+  "search": {
+    "http_status": 200,
+    "provider_records_returned": 4,
+    "deduped_results": 3,
+    "errors": [],
+    "results": [
+      {
+        "paper_id": "p_1c42b9a82c13",
+        "title": "Disco-RAG: Discourse-Aware Retrieval-Augmented Generation",
+        "year": 2026,
+        "arxiv_id": "2601.04377",
+        "doi": null,
+        "provider": "semantic_scholar",
+        "pdf_url": "https://pdfs.example.test/2601.04377.pdf",
+        "merged_from": [
+          "p_f36e53f22338"
+        ]
+      },
+      {
+        "paper_id": "p_26fb50751855",
+        "title": "SECite: Analyzing and Summarizing Citations in Software Engineering Literature",
+        "year": 2026,
+        "arxiv_id": "2601.07939",
+        "doi": null,
+        "provider": "semantic_scholar",
+        "pdf_url": "https://pdfs.example.test/2601.07939.pdf",
+        "merged_from": []
+      },
+      {
+        "paper_id": "p_9226f72814c4",
+        "title": "FactSim: Fact-Checking for Opinion Summarization",
+        "year": 2026,
+        "arxiv_id": "2602.08709",
+        "doi": null,
+        "provider": "semantic_scholar",
+        "pdf_url": "https://pdfs.example.test/2602.08709.pdf",
+        "merged_from": []
+      }
+    ],
+    "merge_events_stored": 1
+  },
+  "fetched": [
+    {
+      "paper_id": "p_1c42b9a82c13",
+      "ok": true,
+      "sha256": "579f7f3af5a5f4026ed2a0ae0ce9a7512e2af5b7d3ec00504f1782c10dc315c4",
+      "size_bytes": 3323,
+      "page_count": 2
+    },
+    {
+      "paper_id": "p_26fb50751855",
+      "ok": true,
+      "sha256": "579f7f3af5a5f4026ed2a0ae0ce9a7512e2af5b7d3ec00504f1782c10dc315c4",
+      "size_bytes": 3323,
+      "page_count": 2
+    },
+    {
+      "paper_id": "p_9226f72814c4",
+      "ok": true,
+      "sha256": "579f7f3af5a5f4026ed2a0ae0ce9a7512e2af5b7d3ec00504f1782c10dc315c4",
+      "size_bytes": 3323,
+      "page_count": 2
+    }
+  ],
+  "batch": {
+    "run_id": "eaed07319ed1448da3ddd2a21d98003a",
+    "status": "completed",
+    "error": null,
+    "failures": {},
+    "papers": [
+      {
+        "paper_id": "p_1c42b9a82c13",
+        "title": "A Synthetic Study of Gaps in Research Summarization",
+        "provider": "parsed",
+        "arxiv_id": "2601.04377",
+        "doi": null,
+        "year": 2026,
+        "pdf_url": "https://pdfs.example.test/2601.04377.pdf",
+        "parsed_status": {
+          "name": "pymupdf",
+          "version": "1.28.2",
+          "status": "ok",
+          "duration_ms": 30,
+          "errors": [],
+          "fallback_from": null
+        },
+        "gap_analysis_present": false,
+        "summaries_count": 0,
+        "errors": [],
+        "sections": 4,
+        "references": 2,
+        "full_text_chars": 1095,
+        "chunks": 4,
+        "chunk_tokens_min": 45,
+        "chunk_tokens_max": 65,
+        "analyses_stored": 1
+      },
+      {
+        "paper_id": "p_26fb50751855",
+        "title": "A Synthetic Study of Gaps in Research Summarization",
+        "provider": "parsed",
+        "arxiv_id": "2601.07939",
+        "doi": null,
+        "year": 2026,
+        "pdf_url": "https://pdfs.example.test/2601.07939.pdf",
+        "parsed_status": {
+          "name": "pymupdf",
+          "version": "1.28.2",
+          "status": "ok",
+          "duration_ms": 15,
+          "errors": [],
+          "fallback_from": null
+        },
+        "gap_analysis_present": false,
+        "summaries_count": 0,
+        "errors": [],
+        "sections": 4,
+        "references": 2,
+        "full_text_chars": 1095,
+        "chunks": 4,
+        "chunk_tokens_min": 45,
+        "chunk_tokens_max": 65,
+        "analyses_stored": 1
+      },
+      {
+        "paper_id": "p_9226f72814c4",
+        "title": "A Synthetic Study of Gaps in Research Summarization",
+        "provider": "parsed",
+        "arxiv_id": "2602.08709",
+        "doi": null,
+        "year": 2026,
+        "pdf_url": "https://pdfs.example.test/2602.08709.pdf",
+        "parsed_status": {
+          "name": "pymupdf",
+          "version": "1.28.2",
+          "status": "ok",
+          "duration_ms": 17,
+          "errors": [],
+          "fallback_from": null
+        },
+        "gap_analysis_present": false,
+        "summaries_count": 0,
+        "errors": [],
+        "sections": 4,
+        "references": 2,
+        "full_text_chars": 1095,
+        "chunks": 4,
+        "chunk_tokens_min": 45,
+        "chunk_tokens_max": 65,
+        "analyses_stored": 1
+      }
+    ],
+    "timings": [
+      {
+        "paper_id": "p_1c42b9a82c13",
+        "stage": "ingest",
+        "duration_ms": 14,
+        "parser": null,
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_1c42b9a82c13",
+        "stage": "parse",
+        "duration_ms": 35,
+        "parser": "pymupdf",
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_1c42b9a82c13",
+        "stage": "chunk",
+        "duration_ms": 10105,
+        "parser": "pymupdf",
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_26fb50751855",
+        "stage": "ingest",
+        "duration_ms": 12,
+        "parser": null,
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_26fb50751855",
+        "stage": "parse",
+        "duration_ms": 19,
+        "parser": "pymupdf",
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_26fb50751855",
+        "stage": "chunk",
+        "duration_ms": 21,
+        "parser": "pymupdf",
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_9226f72814c4",
+        "stage": "ingest",
+        "duration_ms": 11,
+        "parser": null,
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_9226f72814c4",
+        "stage": "parse",
+        "duration_ms": 22,
+        "parser": "pymupdf",
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_9226f72814c4",
+        "stage": "chunk",
+        "duration_ms": 16,
+        "parser": "pymupdf",
+        "model": null,
+        "hardware": "Windows AMD64"
+      }
+    ],
+    "config_snapshot_s2_api_key_value": null,
+    "table_counts": {
+      "papers": 3,
+      "pdf_files": 3,
+      "parsed_papers": 3,
+      "analyses": 4,
+      "runs": 1,
+      "merge_events": 1,
+      "paper_links": 0,
+      "chunks": 12,
+      "embeddings": 0,
+      "chunk_embeddings": 0,
+      "stage_timings": 9
+    }
+  },
+  "analyze": {
+    "http_status": 200,
+    "gap_analysis": null,
+    "summaries": [],
+    "errors": [
+      "GAP_ANALYSIS_UNAVAILABLE: optional M2-060 gap-engine bridge is not implemented; returning parse/status metadata only"
+    ],
+    "summarizers_request_status": 501,
+    "summarizers_request_error": {
+      "code": "SUMMARIZERS_NOT_IMPLEMENTED",
+      "message": "summarizer execution requires M3 models, which are not implemented; no summary was fabricated",
+      "paper_id": "p_1c42b9a82c13"
+    }
+  },
+  "limitations": [
+    "Semantic Scholar search is mocked with respx because live unauthenticated search is rate-limited (HTTP 429); see live_s2_attempt.json.",
+    "Mocked PDF URLs serve the synthetic test PDF bytes; scenario1_grobid_realpdfs.json covers live GROBID over the three real manifest PDFs.",
+    "gap_analysis is None because the optional M2-060 bridge is not implemented; this endpoint returns parse/status analysis only."
+  ]
+}

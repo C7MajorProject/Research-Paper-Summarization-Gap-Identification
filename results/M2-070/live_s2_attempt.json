@@ -1,0 +1,23 @@
+{
+  "scenario": "live_semantic_scholar_attempt",
+  "generated_at": "2026-12-21T05:49:05.376922+00:00",
+  "mode": "live network attempt (no retries, timeout 10s)",
+  "provider": "semantic_scholar",
+  "base_url": "https://api.semanticscholar.org/graph/v1",
+  "query": "limitations of retrieval augmented generation in scientific summarization",
+  "limit": 5,
+  "timeout_s": 10,
+  "max_retries": 0,
+  "semantic_scholar_api_key_present": false,
+  "outcome": "error",
+  "error_type": "ProviderError",
+  "http_status": 429,
+  "provider_error_provider": "semantic_scholar",
+  "message": "HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/search",
+  "last_errors": [],
+  "duration_s": 0.83,
+  "notes": [
+    "No Semantic Scholar API key is present in this environment; unauthenticated /paper/search has been returning HTTP 429 rate limits.",
+    "Scenario 1 search results are respx-mocked; this file records the real live attempt honestly."
+  ]
+}

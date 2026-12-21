@@ -1,0 +1,431 @@
+{
+  "scenario": "2_upload_batch_embeddings_retrieval_exports",
+  "generated_at": "2026-12-21T05:48:49.119955+00:00",
+  "status": "completed",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "chunk_tokenizer": "sentence-transformers/all-MiniLM-L6-v2",
+  "chunk_max_tokens": 256,
+  "upload": {
+    "http_status": 200,
+    "files": [
+      {
+        "paper_id": "p_579f7f3af5a5",
+        "ok": true,
+        "error": null,
+        "size_bytes": 3323,
+        "page_count": 2,
+        "sha256": "579f7f3af5a5f4026ed2a0ae0ce9a7512e2af5b7d3ec00504f1782c10dc315c4"
+      },
+      {
+        "paper_id": "p_cc241a0b005c",
+        "ok": true,
+        "error": null,
+        "size_bytes": 1118,
+        "page_count": 1,
+        "sha256": "cc241a0b005ce6029c77341b0cb8a1dc7359b093cd0dfd0fffa5a6af7a7fd79e"
+      },
+      {
+        "paper_id": "p_9fe98d7e7114",
+        "ok": false,
+        "error": "NOT_PDF",
+        "size_bytes": 16,
+        "page_count": 0,
+        "sha256": "9fe98d7e711441561123c9f25e2bd027dfa37902234599fb1fd22950045fa0ea"
+      }
+    ],
+    "valid_count": 2,
+    "invalid_count": 1
+  },
+  "parsed": [
+    {
+      "paper_id": "p_579f7f3af5a5",
+      "parser": {
+        "name": "pymupdf",
+        "version": "1.28.2",
+        "status": "ok",
+        "duration_ms": 19,
+        "errors": [],
+        "fallback_from": null
+      },
+      "metadata_title": "A Synthetic Study of Gaps in Research Summarization",
+      "metadata_provider": "parsed",
+      "sections": [
+        "Abstract",
+        "1 Introduction",
+        "2 Method",
+        "3 Results"
+      ],
+      "references": 2,
+      "full_text_chars": 1095
+    },
+    {
+      "paper_id": "p_cc241a0b005c",
+      "parser": {
+        "name": "pymupdf",
+        "version": "1.28.2",
+        "status": "ok",
+        "duration_ms": 8,
+        "errors": [],
+        "fallback_from": null
+      },
+      "metadata_title": "p_cc241a0b005c",
+      "metadata_provider": "parsed",
+      "sections": [
+        "1 Introduction"
+      ],
+      "references": 0,
+      "full_text_chars": 90
+    }
+  ],
+  "analyze": {
+    "parse_status_only": {
+      "http_status": 200,
+      "gap_analysis": null,
+      "summaries": [],
+      "errors": [
+        "GAP_ANALYSIS_UNAVAILABLE: optional M2-060 gap-engine bridge is not implemented; returning parse/status metadata only"
+      ]
+    },
+    "summarizers_request": {
+      "http_status": 501,
+      "error": {
+        "code": "SUMMARIZERS_NOT_IMPLEMENTED",
+        "message": "summarizer execution requires M3 models, which are not implemented; no summary was fabricated",
+        "paper_id": "p_579f7f3af5a5"
+      }
+    },
+    "legacy_analyze_request": {
+      "http_status": 501,
+      "error": {
+        "code": "LEGACY_ANALYZER_UNAVAILABLE",
+        "message": "POST /api/v0/analyze requires the optional M2-060 gap engine and M2-061 legacy converter, which are not implemented in M2; no legacy analysis payload was fabricated",
+        "paper_id": "p_579f7f3af5a5"
+      }
+    }
+  },
+  "batch": {
+    "run_id": "1b7ea8889d664355a4e4fccaeff12666",
+    "status": "completed",
+    "error": null,
+    "failures": {},
+    "papers": [
+      {
+        "paper_id": "p_579f7f3af5a5",
+        "title": "A Synthetic Study of Gaps in Research Summarization",
+        "provider": "parsed",
+        "arxiv_id": null,
+        "doi": null,
+        "year": null,
+        "pdf_url": null,
+        "parsed_status": {
+          "name": "pymupdf",
+          "version": "1.28.2",
+          "status": "ok",
+          "duration_ms": 17,
+          "errors": [],
+          "fallback_from": null
+        },
+        "gap_analysis_present": false,
+        "summaries_count": 0,
+        "errors": []
+      },
+      {
+        "paper_id": "p_cc241a0b005c",
+        "title": "p_cc241a0b005c",
+        "provider": "parsed",
+        "arxiv_id": null,
+        "doi": null,
+        "year": null,
+        "pdf_url": null,
+        "parsed_status": {
+          "name": "pymupdf",
+          "version": "1.28.2",
+          "status": "ok",
+          "duration_ms": 9,
+          "errors": [],
+          "fallback_from": null
+        },
+        "gap_analysis_present": false,
+        "summaries_count": 0,
+        "errors": []
+      }
+    ],
+    "chunks": [
+      {
+        "paper_id": "p_579f7f3af5a5",
+        "n_chunks": 4,
+        "tokenizer": "sentence-transformers/all-MiniLM-L6-v2",
+        "max_tokens": 256,
+        "tokens_min": 45,
+        "tokens_max": 65,
+        "tokens_total": 228,
+        "embeddings_stored": 4,
+        "embedding_dim": 384,
+        "embedding_norm_min": 1.0,
+        "embedding_norm_max": 1.0,
+        "chunks": [
+          {
+            "chunk_id": "p_579f7f3af5a5:pymupdf:0",
+            "seq": 0,
+            "section_id": "s1",
+            "heading_norm": "abstract",
+            "token_count": 65,
+            "tokenizer": "sentence-transformers/all-MiniLM-L6-v2",
+            "chars": 319,
+            "embedding_dim": 384,
+            "embedding_norm": 1.0
+          },
+          {
+            "chunk_id": "p_579f7f3af5a5:pymupdf:1",
+            "seq": 1,
+            "section_id": "s2",
+            "heading_norm": "introduction",
+            "token_count": 63,
+            "tokenizer": "sentence-transformers/all-MiniLM-L6-v2",
+            "chars": 309,
+            "embedding_dim": 384,
+            "embedding_norm": 1.0
+          },
+          {
+            "chunk_id": "p_579f7f3af5a5:pymupdf:2",
+            "seq": 2,
+            "section_id": "s3",
+            "heading_norm": "method",
+            "token_count": 55,
+            "tokenizer": "sentence-transformers/all-MiniLM-L6-v2",
+            "chars": 256,
+            "embedding_dim": 384,
+            "embedding_norm": 1.0
+          },
+          {
+            "chunk_id": "p_579f7f3af5a5:pymupdf:3",
+            "seq": 3,
+            "section_id": "s4",
+            "heading_norm": "results",
+            "token_count": 45,
+            "tokenizer": "sentence-transformers/all-MiniLM-L6-v2",
+            "chars": 205,
+            "embedding_dim": 384,
+            "embedding_norm": 1.0
+          }
+        ]
+      },
+      {
+        "paper_id": "p_cc241a0b005c",
+        "n_chunks": 1,
+        "tokenizer": "sentence-transformers/all-MiniLM-L6-v2",
+        "max_tokens": 256,
+        "tokens_min": 16,
+        "tokens_max": 16,
+        "tokens_total": 16,
+        "embeddings_stored": 1,
+        "embedding_dim": 384,
+        "embedding_norm_min": 1.0,
+        "embedding_norm_max": 1.0,
+        "chunks": [
+          {
+            "chunk_id": "p_cc241a0b005c:pymupdf:0",
+            "seq": 0,
+            "section_id": "s1",
+            "heading_norm": "introduction",
+            "token_count": 16,
+            "tokenizer": "sentence-transformers/all-MiniLM-L6-v2",
+            "chars": 90,
+            "embedding_dim": 384,
+            "embedding_norm": 1.0
+          }
+        ]
+      }
+    ],
+    "embeddings_stored_total": 5,
+    "cache": {
+      "model": "all-MiniLM-L6-v2",
+      "first_chunk_id": "p_579f7f3af5a5:pymupdf:0",
+      "cached_vector_found": true,
+      "cached_vector_matches_stored": true,
+      "repeat_embedding_matches_cache": true
+    },
+    "retrieval": {
+      "query": "limitation of our approach is the small dataset size and the missing human evaluation",
+      "method": "cosine similarity over persisted chunk embeddings",
+      "top_score": 0.462849,
+      "top_paper_id": "p_579f7f3af5a5",
+      "top_chunk_id": "p_579f7f3af5a5:pymupdf:2",
+      "top_text_contains_missing_human_evaluation": true,
+      "top_k": [
+        {
+          "rank": 1,
+          "score": 0.462849,
+          "paper_id": "p_579f7f3af5a5",
+          "chunk_id": "p_579f7f3af5a5:pymupdf:2",
+          "heading_norm": "method",
+          "text_excerpt": "We train a small encoder-decoder model with a cross entropy loss. A limitation of our approach is the small dataset size and the missing human evaluation. We use gradient descent with a fixed learning rate. Results show that the method is f"
+        },
+        {
+          "rank": 2,
+          "score": 0.37153,
+          "paper_id": "p_579f7f3af5a5",
+          "chunk_id": "p_579f7f3af5a5:pymupdf:0",
+          "heading_norm": "abstract",
+          "text_excerpt": "We present a synthetic paper used only for software tests. It has an abstract, two body sections and a short reference list. In this paper we propose a simple baseline and note one limitation: results are only evaluated on one small corpus."
+        },
+        {
+          "rank": 3,
+          "score": 0.351097,
+          "paper_id": "p_579f7f3af5a5",
+          "chunk_id": "p_579f7f3af5a5:pymupdf:3",
+          "heading_norm": "results",
+          "text_excerpt": "Table 1 reports the scores on the toy corpus. The proposed method improves ROUGE-L by a small margin. Performance drops on the second domain, which suggests a dataset gap. We did not run an ablation study."
+        },
+        {
+          "rank": 4,
+          "score": 0.312816,
+          "paper_id": "p_579f7f3af5a5",
+          "chunk_id": "p_579f7f3af5a5:pymupdf:1",
+          "heading_norm": "introduction",
+          "text_excerpt": "Recent work studies abstractive summarization of scientific papers [1]. However, existing systems are evaluated on a single dataset and lack statistical testing. In this paper we introduce a synthetic benchmark for unit tests. Our main cont"
+        },
+        {
+          "rank": 5,
+          "score": -0.013649,
+          "paper_id": "p_cc241a0b005c",
+          "chunk_id": "p_cc241a0b005c:pymupdf:0",
+          "heading_norm": "introduction",
+          "text_excerpt": "Left column first paragraph with alpha text.\n\nLeft column second paragraph with beta text."
+        }
+      ]
+    },
+    "timings": [
+      {
+        "paper_id": "p_579f7f3af5a5",
+        "stage": "ingest",
+        "duration_ms": 8,
+        "parser": null,
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_579f7f3af5a5",
+        "stage": "parse",
+        "duration_ms": 23,
+        "parser": "pymupdf",
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_579f7f3af5a5",
+        "stage": "chunk",
+        "duration_ms": 134,
+        "parser": "pymupdf",
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_579f7f3af5a5",
+        "stage": "other",
+        "duration_ms": 23269,
+        "parser": "pymupdf",
+        "model": "all-MiniLM-L6-v2",
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_cc241a0b005c",
+        "stage": "ingest",
+        "duration_ms": 9,
+        "parser": null,
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_cc241a0b005c",
+        "stage": "parse",
+        "duration_ms": 16,
+        "parser": "pymupdf",
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_cc241a0b005c",
+        "stage": "chunk",
+        "duration_ms": 19,
+        "parser": "pymupdf",
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_cc241a0b005c",
+        "stage": "other",
+        "duration_ms": 93,
+        "parser": "pymupdf",
+        "model": "all-MiniLM-L6-v2",
+        "hardware": "Windows AMD64"
+      }
+    ],
+    "config_snapshot_s2_api_key": "***",
+    "config_snapshot_contains_secret": false,
+    "table_counts": {
+      "papers": 2,
+      "pdf_files": 2,
+      "parsed_papers": 2,
+      "analyses": 4,
+      "runs": 1,
+      "merge_events": 0,
+      "paper_links": 0,
+      "chunks": 5,
+      "embeddings": 6,
+      "chunk_embeddings": 5,
+      "stage_timings": 8
+    }
+  },
+  "health": {
+    "status": "ok",
+    "grobid": false,
+    "models_loaded": [
+      "all-MiniLM-L6-v2"
+    ]
+  },
+  "exports": {
+    "json": {
+      "http_status": 200,
+      "content_disposition": "attachment; filename=\"batch_1b7ea8889d664355a4e4fccaeff12666.json\"",
+      "content_length_chars": 4628,
+      "run_id": "1b7ea8889d664355a4e4fccaeff12666",
+      "papers": 2,
+      "contains_demo_secret": false
+    },
+    "markdown": {
+      "http_status": 200,
+      "content_disposition": "attachment; filename=\"batch_1b7ea8889d664355a4e4fccaeff12666.md\"",
+      "content_length_chars": 2742,
+      "first_lines": [
+        "# CSM-C07 M2 Batch Report — 1b7ea8889d664355a4e4fccaeff12666",
+        "",
+        "- status: `completed`",
+        "- succeeded: 2",
+        "- failed: 0",
+        "- created_at: 2026-12-21T05:48:25.069542",
+        "- finished_at: 2026-12-21T05:48:48.945076",
+        ""
+      ]
+    },
+    "invalid_format": {
+      "http_status": 400,
+      "error": {
+        "code": "INVALID_FORMAT",
+        "message": "format must be 'json' or 'md'"
+      }
+    }
+  },
+  "links_not_computed": {
+    "http_status": 404,
+    "error": {
+      "code": "LINKS_NOT_FOUND",
+      "message": "no related-paper links have been computed for this paper",
+      "paper_id": "p_579f7f3af5a5"
+    }
+  },
+  "limitations": [
+    "Real sentence-transformers all-MiniLM-L6-v2 embeddings run on CPU (USE_TF=0); retrieval is an in-process cosine scan over persisted chunk embeddings, not a vector index.",
+    "The two_column fixture has no detectable title heading, so its parsed title falls back to the stored paper_id."
+  ]
+}

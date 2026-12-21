@@ -1,0 +1,212 @@
+{
+  "generated_at": "2026-12-21T05:49:10.529449+00:00",
+  "script": "scripts/demo_m2.py",
+  "python": "3.10.7",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "environment": {
+    "use_tf": "0",
+    "tf_cpp_min_log_level": "3",
+    "grobid_url": "http://localhost:8070",
+    "grobid_alive": true,
+    "grobid_version": "0.8.2-SNAPSHOT",
+    "semantic_scholar_api_key_present": false,
+    "embedding_model": "all-MiniLM-L6-v2",
+    "chunk_tokenizer": "sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "scenarios": {
+    "scenario1_offline": {
+      "status": "completed",
+      "evidence": "results/M2-070/scenario1_offline_search.json",
+      "run_id": "eaed07319ed1448da3ddd2a21d98003a",
+      "search_results": 3,
+      "merge_events": 1,
+      "papers_ok": 3,
+      "failures": {},
+      "parser": "pymupdf",
+      "chunks_total": 12,
+      "mocked": [
+        "semantic_scholar_search",
+        "pdf_downloads"
+      ],
+      "duration_s": 11.57
+    },
+    "scenario1_grobid_realpdfs": {
+      "status": "completed",
+      "evidence": "results/M2-070/scenario1_grobid_realpdfs.json",
+      "run_id": "3b0d59b1f1634132be56c251cf8c6445",
+      "grobid_version": "0.8.2-SNAPSHOT",
+      "search_results": 3,
+      "papers_ok": 3,
+      "failures": {},
+      "parser": "grobid",
+      "chunks_total": 127,
+      "mocked": [
+        "semantic_scholar_search",
+        "pdf_downloads"
+      ],
+      "live": [
+        "grobid_parse",
+        "chunking"
+      ],
+      "duration_s": 41.35
+    },
+    "scenario2_upload_batch_embeddings": {
+      "status": "completed",
+      "evidence": "results/M2-070/scenario2_upload_batch_embeddings.json",
+      "run_id": "1b7ea8889d664355a4e4fccaeff12666",
+      "upload_valid": 2,
+      "upload_invalid": 1,
+      "papers_ok": 2,
+      "failures": {},
+      "chunks_total": 5,
+      "embeddings_stored_total": 5,
+      "embedding_model": "all-MiniLM-L6-v2",
+      "embedding_dim": 384,
+      "top_score": 0.462849,
+      "top_paper_matches": true,
+      "top_text_matches": true,
+      "cache_vector_matches": true,
+      "secret_redacted": true,
+      "timings_stages": [
+        "chunk",
+        "ingest",
+        "other",
+        "parse"
+      ],
+      "duration_s": 24.64
+    },
+    "scenario3_grobid_fallback": {
+      "status": "completed",
+      "evidence": "results/M2-070/scenario3_grobid_fallback.json",
+      "run_id": "1d3d6865bdb04a3c8136446443698ea7",
+      "health_grobid": false,
+      "auto_parser": "pymupdf",
+      "auto_status": "fallback",
+      "auto_fallback_from": "grobid",
+      "forced_grobid_http_status": 422,
+      "forced_grobid_error_code": "PARSE_FAILED",
+      "batch_run_status": "completed",
+      "chunks_total": 4,
+      "duration_s": 8.22
+    },
+    "scenario4_links": {
+      "status": "completed",
+      "evidence": "results/M2-070/scenario4_links.json",
+      "run_id": "04638a4bbf3a4971819d5d588d0c4a1b",
+      "links_status": "OK",
+      "matched_by": "title",
+      "n_parsed_refs": 2,
+      "n_matched_refs": 1,
+      "ref_both_b0": true,
+      "citations_count": 1,
+      "persisted": true,
+      "mocked": [
+        "semantic_scholar_graph"
+      ],
+      "duration_s": 1.16
+    },
+    "scenario5_failure_isolation": {
+      "status": "completed",
+      "evidence": "results/M2-070/scenario5_failure_isolation.json",
+      "run_id": "3b07f31004da43c9b52eef492638c754",
+      "papers_ok": 1,
+      "failures_count": 4,
+      "failures": {
+        "p_1515c00c5fa7": "CORRUPT",
+        "p_ccac6254fcd7": "PARSE_FAILED: NO_TEXT_LAYER",
+        "input:3": "NOT_FOUND",
+        "p_bc1507528c3c": "LICENCE_BLOCKED"
+      },
+      "progress_order_ok": true,
+      "progress_statuses": [
+        "ok",
+        "failed",
+        "failed",
+        "failed",
+        "failed"
+      ],
+      "api_run_id": "07fa3968128a4296a9f742e5fc5cb7af",
+      "api_run_status": "completed",
+      "api_failures": {
+        "p_ffffffffffff": "PAPER_NOT_FOUND"
+      },
+      "duration_s": 2.01
+    },
+    "grobid_live": {
+      "status": "completed",
+      "evidence": "results/M2-070/grobid_live.json",
+      "alive": true,
+      "version": "0.8.2-SNAPSHOT",
+      "parser": "grobid",
+      "sections": 2,
+      "references": 2,
+      "citation_markers": 2,
+      "chunks_total": 2,
+      "duration_s": 4.71
+    },
+    "live_s2_attempt": {
+      "status": "recorded",
+      "evidence": "results/M2-070/live_s2_attempt.json",
+      "outcome": "error",
+      "http_status": 429,
+      "result_count": null,
+      "error_type": "ProviderError",
+      "duration_s": 0.83
+    },
+    "api_examples": {
+      "status": "completed",
+      "evidence": "results/M2-063/api_examples.json",
+      "example_count": 21,
+      "status_counts": {
+        "200": 7,
+        "202": 1,
+        "400": 3,
+        "404": 3,
+        "422": 2,
+        "501": 4,
+        "502": 1
+      }
+    },
+    "openapi_summary": {
+      "status": "completed",
+      "evidence": "results/M2-063/openapi_summary.json",
+      "openapi": "3.1.0",
+      "path_count": 11,
+      "operation_count": 11,
+      "schema_count": 29,
+      "exported_matches_app": true
+    },
+    "pipeline_integration_evidence": {
+      "status": "completed",
+      "evidence": "results/M2-062/pipeline_integration_evidence.json",
+      "checks_passed": {
+        "ordering_and_failure_isolation": true,
+        "timings_and_run_persistence": true,
+        "config_snapshot_redaction": true,
+        "chunk_embedding_cache_retrieval": true,
+        "parser_auto_fallback": true,
+        "links_crosscheck_and_persistence": true
+      },
+      "live_grobid_scenario1_status": "completed"
+    }
+  },
+  "evidence_files": [
+    "results/M2-070/scenario1_offline_search.json",
+    "results/M2-070/scenario1_grobid_realpdfs.json",
+    "results/M2-070/scenario2_upload_batch_embeddings.json",
+    "results/M2-070/scenario3_grobid_fallback.json",
+    "results/M2-070/scenario4_links.json",
+    "results/M2-070/scenario5_failure_isolation.json",
+    "results/M2-070/grobid_live.json",
+    "results/M2-070/live_s2_attempt.json",
+    "results/M2-063/api_examples.json",
+    "results/M2-063/openapi_summary.json",
+    "results/M2-062/pipeline_integration_evidence.json"
+  ],
+  "limitations": [
+    "Live unauthenticated Semantic Scholar search remains rate-limited (HTTP 429); scenario 1 search and scenario 4 graph calls are respx-mocked and the live attempt is recorded in live_s2_attempt.json.",
+    "The optional M2-060 gap-engine bridge and M2-061 legacy converter are not implemented; /papers/{id}/analyze returns parse/status only and /api/v0/analyze returns a structured 501.",
+    "M3 summarizers are not implemented; summary requests return structured 501.",
+    "GROBID live checks require the local Docker container; if unavailable the GROBID scenarios are marked skipped with the reason recorded."
+  ]
+}

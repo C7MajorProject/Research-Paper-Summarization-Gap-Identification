@@ -1,0 +1,45 @@
+﻿python : C:\Users\devir\AppData\Local\Programs\Python\Python310\lib\site-packages\pytest_asyncio\plugin.py:207: 
+PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+At line:1 char:32
++ ... NG="utf-8"; python -m pytest tests/api/test_api.py -v -o addopts="" 2 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\devir\...cope" is unset.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+The event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of 
+pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop 
+scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", 
+"class", "module", "package", "session"
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+============================= test session starts =============================
+platform win32 -- Python 3.10.7, pytest-8.3.4, pluggy-1.6.0 -- C:\Users\devir\AppData\Local\Programs\Python\Python310\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\devir\OneDrive\Documents\pulakesi\college project\Project By Team\Research-Paper-Summarization-Gap-Identification
+configfile: pyproject.toml
+plugins: anyio-4.16.0, Faker-33.1.0, asyncio-0.25.0, cov-7.1.0, respx-0.23.1
+asyncio: mode=strict, asyncio_default_fixture_loop_scope=None
+collecting ... collected 20 items
+
+tests/api/test_api.py::test_health_and_models_loaded PASSED              [  5%]
+tests/api/test_api.py::test_health_grobid_down_still_reports PASSED      [ 10%]
+tests/api/test_api.py::test_error_envelope_for_unknown_route_and_method PASSED [ 15%]
+tests/api/test_api.py::test_cors_headers_for_configured_origin PASSED    [ 20%]
+tests/api/test_api.py::test_openapi_document_lists_all_contract_paths PASSED [ 25%]
+tests/api/test_api.py::test_upload_valid_pdf_persists_paper_and_pdf PASSED [ 30%]
+tests/api/test_api.py::test_upload_invalid_file_returns_per_file_error PASSED [ 35%]
+tests/api/test_api.py::test_upload_without_files_returns_envelope PASSED [ 40%]
+tests/api/test_api.py::test_upload_too_large_is_reported_per_file PASSED [ 45%]
+tests/api/test_api.py::test_search_dedups_persists_and_forwards_filters PASSED [ 50%]
+tests/api/test_api.py::test_search_provider_failure_returns_502_envelope PASSED [ 55%]
+tests/api/test_api.py::test_search_validation_errors_use_envelope PASSED [ 60%]
+tests/api/test_api.py::test_fetch_pdf_success_licence_block_and_missing_url PASSED [ 65%]
+tests/api/test_api.py::test_parse_persists_parsed_paper_and_handles_errors PASSED [ 70%]
+tests/api/test_api.py::test_analyze_parse_status_only_and_structured_501 PASSED [ 75%]
+tests/api/test_api.py::test_analyze_disabled_bridge_with_run_gap_engine_true_returns_501 PASSED [ 80%]
+tests/api/test_api.py::test_links_endpoint_returns_persisted_links PASSED [ 85%]
+tests/api/test_api.py::test_batch_background_success_failure_export_and_validation PASSED [ 90%]
+tests/api/test_api.py::test_legacy_analyze_validates_and_reports_missing_bridge PASSED [ 95%]
+tests/api/test_api.py::test_non_api_package_does_not_import_api_or_ui_frameworks PASSED [100%]
+
+============================= 20 passed in 31.27s =============================

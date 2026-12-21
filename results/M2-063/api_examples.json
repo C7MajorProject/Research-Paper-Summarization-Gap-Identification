@@ -1,0 +1,438 @@
+{
+  "generated_at": "2026-12-21T05:49:09.552342+00:00",
+  "api_title": "CSM-C07 M2 API",
+  "health": {
+    "status": "ok",
+    "grobid": false,
+    "models_loaded": []
+  },
+  "example_count": 21,
+  "status_counts": {
+    "200": 7,
+    "202": 1,
+    "400": 3,
+    "404": 3,
+    "422": 2,
+    "501": 4,
+    "502": 1
+  },
+  "error_envelope_shape": {
+    "error": {
+      "code": "str",
+      "message": "str",
+      "paper_id": "optional str"
+    }
+  },
+  "examples": [
+    {
+      "name": "health_ok",
+      "method": "GET",
+      "path": "/health",
+      "request": {},
+      "status_code": 200,
+      "body": {
+        "status": "ok",
+        "grobid": false,
+        "models_loaded": []
+      }
+    },
+    {
+      "name": "upload_no_files",
+      "method": "POST",
+      "path": "/papers/upload",
+      "request": {},
+      "status_code": 400,
+      "body": {
+        "error": {
+          "code": "NO_FILES",
+          "message": "at least one PDF file is required in multipart field 'files[]'"
+        }
+      }
+    },
+    {
+      "name": "upload_mixed_valid_invalid",
+      "method": "POST",
+      "path": "/papers/upload",
+      "request": {
+        "files": [
+          "synthetic_paper.pdf",
+          "notes.txt (not a PDF)"
+        ]
+      },
+      "status_code": 200,
+      "body": [
+        {
+          "paper_id": "p_579f7f3af5a5",
+          "ok": true,
+          "error": null,
+          "size_bytes": 3323,
+          "page_count": 2
+        },
+        {
+          "paper_id": "p_07bcbca5e5cf",
+          "ok": false,
+          "error": "NOT_PDF",
+          "size_bytes": 9,
+          "page_count": 0
+        }
+      ],
+      "note": "Per-file validation; invalid files do not abort valid uploads."
+    },
+    {
+      "name": "fetch_pdf_without_pdf_url",
+      "method": "POST",
+      "path": "/papers/fetch-pdf",
+      "request": {
+        "paper_id": "p_579f7f3af5a5"
+      },
+      "status_code": 400,
+      "body": {
+        "error": {
+          "code": "NO_PDF_URL",
+          "message": "paper record has no pdf_url; PDF fetching is only attempted for records with an open-access PDF URL",
+          "paper_id": "p_579f7f3af5a5"
+        }
+      }
+    },
+    {
+      "name": "parse_pymupdf_ok",
+      "method": "POST",
+      "path": "/papers/p_579f7f3af5a5/parse",
+      "request": {
+        "parser": "pymupdf",
+        "force": true
+      },
+      "status_code": 200,
+      "body": {
+        "paper_id": "p_579f7f3af5a5",
+        "parser": {
+          "name": "pymupdf",
+          "version": "1.28.2",
+          "status": "ok",
+          "duration_ms": 84,
+          "errors": [],
+          "fallback_from": null
+        },
+        "metadata_title": "A Synthetic Study of Gaps in Research Summarization",
+        "metadata_provider": "parsed",
+        "sections": 4,
+        "references": 2,
+        "full_text_chars": 1095
+      },
+      "note": "Success body summarized; schema is ParsedPaper."
+    },
+    {
+      "name": "parse_unknown_paper",
+      "method": "POST",
+      "path": "/papers/p_ffffffffffff/parse",
+      "request": {
+        "parser": "pymupdf"
+      },
+      "status_code": 404,
+      "body": {
+        "error": {
+          "code": "PAPER_NOT_FOUND",
+          "message": "unknown paper_id: p_ffffffffffff",
+          "paper_id": "p_ffffffffffff"
+        }
+      }
+    },
+    {
+      "name": "links_not_computed",
+      "method": "GET",
+      "path": "/papers/p_579f7f3af5a5/links",
+      "request": {},
+      "status_code": 404,
+      "body": {
+        "error": {
+          "code": "LINKS_NOT_FOUND",
+          "message": "no related-paper links have been computed for this paper",
+          "paper_id": "p_579f7f3af5a5"
+        }
+      }
+    },
+    {
+      "name": "analyze_parse_status_only",
+      "method": "POST",
+      "path": "/papers/p_579f7f3af5a5/analyze",
+      "request": {},
+      "status_code": 200,
+      "body": {
+        "paper_id": "p_579f7f3af5a5",
+        "parsed_status": {
+          "name": "pymupdf",
+          "version": "1.28.2",
+          "status": "ok",
+          "duration_ms": 84,
+          "errors": [],
+          "fallback_from": null
+        },
+        "gap_analysis": null,
+        "summaries": [],
+        "errors": [
+          "GAP_ANALYSIS_UNAVAILABLE: optional M2-060 gap-engine bridge is not implemented; returning parse/status metadata only"
+        ]
+      },
+      "note": "No gaps or summaries are fabricated; full body is a PaperAnalysis."
+    },
+    {
+      "name": "analyze_summarizers_not_implemented",
+      "method": "POST",
+      "path": "/papers/p_579f7f3af5a5/analyze",
+      "request": {
+        "summarizers": [
+          "bart"
+        ]
+      },
+      "status_code": 501,
+      "body": {
+        "error": {
+          "code": "SUMMARIZERS_NOT_IMPLEMENTED",
+          "message": "summarizer execution requires M3 models, which are not implemented; no summary was fabricated",
+          "paper_id": "p_579f7f3af5a5"
+        }
+      }
+    },
+    {
+      "name": "batch_gap_engine_not_implemented",
+      "method": "POST",
+      "path": "/batch",
+      "request": {
+        "paper_ids": [
+          "p_579f7f3af5a5"
+        ],
+        "options": {
+          "run_gap_engine": true,
+          "chunk": false
+        }
+      },
+      "status_code": 501,
+      "body": {
+        "error": {
+          "code": "GAP_ENGINE_NOT_IMPLEMENTED",
+          "message": "run_gap_engine=true requires the optional M2-060/M2-061 analysis bridge, which is not implemented"
+        }
+      }
+    },
+    {
+      "name": "batch_summarizers_not_implemented",
+      "method": "POST",
+      "path": "/batch",
+      "request": {
+        "paper_ids": [
+          "p_579f7f3af5a5"
+        ],
+        "options": {
+          "summarizers": [
+            "bart"
+          ],
+          "chunk": false
+        }
+      },
+      "status_code": 501,
+      "body": {
+        "error": {
+          "code": "SUMMARIZERS_NOT_IMPLEMENTED",
+          "message": "summarizers require M3 models, which are not implemented"
+        }
+      }
+    },
+    {
+      "name": "legacy_analyze_unavailable",
+      "method": "POST",
+      "path": "/api/v0/analyze",
+      "request": {
+        "file": "synthetic_paper.pdf"
+      },
+      "status_code": 501,
+      "body": {
+        "error": {
+          "code": "LEGACY_ANALYZER_UNAVAILABLE",
+          "message": "POST /api/v0/analyze requires the optional M2-060 gap engine and M2-061 legacy converter, which are not implemented in M2; no legacy analysis payload was fabricated",
+          "paper_id": "p_579f7f3af5a5"
+        }
+      },
+      "note": "Upload is validated and stored before the structured 501."
+    },
+    {
+      "name": "legacy_analyze_invalid_pdf",
+      "method": "POST",
+      "path": "/api/v0/analyze",
+      "request": {
+        "file": "bad.txt (not a PDF)"
+      },
+      "status_code": 422,
+      "body": {
+        "error": {
+          "code": "INVALID_PDF",
+          "message": "uploaded file is not a valid PDF: NOT_PDF",
+          "paper_id": "p_07bcbca5e5cf"
+        }
+      }
+    },
+    {
+      "name": "search_invalid_year_range",
+      "method": "POST",
+      "path": "/search",
+      "request": {
+        "query": "x",
+        "year_min": 2024,
+        "year_max": 2020
+      },
+      "status_code": 422,
+      "body": {
+        "error": {
+          "code": "INVALID_YEAR_RANGE",
+          "message": "year_min must be <= year_max"
+        }
+      }
+    },
+    {
+      "name": "export_invalid_format",
+      "method": "GET",
+      "path": "/batch/unknown/export?format=pdf",
+      "request": {},
+      "status_code": 400,
+      "body": {
+        "error": {
+          "code": "INVALID_FORMAT",
+          "message": "format must be 'json' or 'md'"
+        }
+      }
+    },
+    {
+      "name": "batch_run_not_found",
+      "method": "GET",
+      "path": "/batch/unknown",
+      "request": {},
+      "status_code": 404,
+      "body": {
+        "error": {
+          "code": "RUN_NOT_FOUND",
+          "message": "unknown run_id: unknown"
+        }
+      }
+    },
+    {
+      "name": "search_provider_failure",
+      "method": "POST",
+      "path": "/search",
+      "request": {
+        "query": "limitations in summarization"
+      },
+      "status_code": 502,
+      "body": {
+        "error": {
+          "code": "PROVIDER_ERROR",
+          "message": "HTTP 503 from https://api.s2.test/graph/v1/paper/search"
+        }
+      },
+      "note": "Semantic Scholar /paper/search simulated HTTP 503 via respx."
+    },
+    {
+      "name": "batch_accepted",
+      "method": "POST",
+      "path": "/batch",
+      "request": {
+        "paper_ids": [
+          "p_579f7f3af5a5"
+        ],
+        "options": {
+          "prefer_parser": "pymupdf",
+          "force_parse": true,
+          "chunk": true
+        }
+      },
+      "status_code": 202,
+      "body": {
+        "run_id": "c845f0e6d5024ba9b13b8d1beca9034f"
+      }
+    },
+    {
+      "name": "batch_run_completed",
+      "method": "GET",
+      "path": "/batch/c845f0e6d5024ba9b13b8d1beca9034f",
+      "request": {},
+      "status_code": 200,
+      "body": {
+        "run_id": "c845f0e6d5024ba9b13b8d1beca9034f",
+        "status": "completed",
+        "papers": [
+          {
+            "paper_id": "p_579f7f3af5a5",
+            "title": "A Synthetic Study of Gaps in Research Summarization",
+            "provider": "parsed",
+            "arxiv_id": null,
+            "doi": null,
+            "year": null,
+            "pdf_url": null,
+            "parsed_status": {
+              "name": "pymupdf",
+              "version": "1.28.2",
+              "status": "ok",
+              "duration_ms": 39,
+              "errors": [],
+              "fallback_from": null
+            },
+            "gap_analysis_present": false,
+            "summaries_count": 0,
+            "errors": []
+          }
+        ],
+        "failures": {}
+      },
+      "note": "Result body summarized; full run body includes serialized BatchResult."
+    },
+    {
+      "name": "batch_export_json",
+      "method": "GET",
+      "path": "/batch/c845f0e6d5024ba9b13b8d1beca9034f/export?format=json",
+      "request": {},
+      "status_code": 200,
+      "body": {
+        "run_id": "c845f0e6d5024ba9b13b8d1beca9034f",
+        "papers": 1,
+        "failures": {},
+        "content_disposition": "attachment; filename=\"batch_c845f0e6d5024ba9b13b8d1beca9034f.json\""
+      }
+    },
+    {
+      "name": "batch_export_markdown",
+      "method": "GET",
+      "path": "/batch/c845f0e6d5024ba9b13b8d1beca9034f/export?format=md",
+      "request": {},
+      "status_code": 200,
+      "body": {
+        "content_disposition": "attachment; filename=\"batch_c845f0e6d5024ba9b13b8d1beca9034f.md\"",
+        "first_lines": [
+          "# CSM-C07 M2 Batch Report — c845f0e6d5024ba9b13b8d1beca9034f",
+          "",
+          "- status: `completed`",
+          "- succeeded: 1",
+          "- failed: 0",
+          "- created_at: 2026-12-21T05:49:09.035740",
+          "- finished_at: 2026-12-21T05:49:09.414945",
+          ""
+        ]
+      }
+    }
+  ],
+  "table_counts_after_examples": {
+    "papers": 1,
+    "pdf_files": 1,
+    "parsed_papers": 1,
+    "analyses": 2,
+    "runs": 1,
+    "merge_events": 0,
+    "paper_links": 0,
+    "chunks": 4,
+    "embeddings": 0,
+    "chunk_embeddings": 0,
+    "stage_timings": 3
+  },
+  "notes": [
+    "All error responses match the DATA_AND_API_CONTRACTS error envelope.",
+    "Successful parse/analyze/batch/export bodies are summarized where noted; error bodies are verbatim.",
+    "502 example uses respx to simulate a Semantic Scholar HTTP 503."
+  ]
+}
