@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Any
 
 import yaml
-from pydantic import BaseModel, Field, ValidationError
+from pydantic import BaseModel, Field, ValidationError, model_validator
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_SETTINGS_PATH = REPO_ROOT / "config" / "settings.yaml"
@@ -54,6 +54,32 @@ class Settings(BaseModel):
     rating_features: list[str] = Field(default_factory=list)
     evaluation_datasets: list[str] = Field(default_factory=list)
     ollama_host: str = "http://localhost:11434"
+    # M2-047 chunking / embedding defaults (override per call when needed).
+    chunk_tokenizer: str = "sentence-transformers/all-MiniLM-L6-v2"
+    chunk_max_tokens: int = 256
+    chunk_overlap: int = 0
+    embedding_model: str = "all-MiniLM-L6-v2"
+    embedding_batch_size: int = 32
+    # M2-050: when set, SQLAlchemy uses this URL instead of paths.db.
+    database_url: str | None = None
+    # M2-062 / M2-063 runtime options.
+    batch_max_workers: int = 1
+    run_gap_engine: bool = False
+    api_cors_origins: list[str] = Field(
+        default_factory=lambda: ["http://localhost:3000", "http://localhost:8501"]
+    )
+
+    @model_validator(mode="after")
+    def _validate_m2_options(self) -> Settings:
+        if self.chunk_max_tokens <= 0:
+            raise ValueError("chunk_max_tokens must be > 0")
+        if self.chunk_overlap < 0 or self.chunk_overlap >= self.chunk_max_tokens:
+            raise ValueError("chunk_overlap must satisfy 0 <= overlap < chunk_max_tokens")
+        if self.embedding_batch_size <= 0:
+            raise ValueError("embedding_batch_size must be > 0")
+        if self.batch_max_workers <= 0:
+            raise ValueError("batch_max_workers must be > 0")
+        return self
 
     # convenience resolved paths
     @property
@@ -92,6 +118,8 @@ _ENV_MAP = {
     "CSMC07_MAX_PDF_MB": "max_pdf_mb",
     "CSMC07_SEED": "seed",
     "CSMC07_OLLAMA_HOST": "ollama_host",
+    "CSMC07_DATABASE_URL": "database_url",
+    "CSMC07_EMBEDDING_MODEL": "embedding_model",
 }
 
 

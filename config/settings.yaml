@@ -21,6 +21,16 @@ paths:
   s2_cache: "data/cache/s2"
   db: "data/csmc07.sqlite"
 seed: 42
+chunk_tokenizer: "sentence-transformers/all-MiniLM-L6-v2"
+chunk_max_tokens: 256
+chunk_overlap: 0
+embedding_model: "all-MiniLM-L6-v2"
+embedding_batch_size: 32
+batch_max_workers: 1
+run_gap_engine: false
+api_cors_origins:
+  - "http://localhost:3000"
+  - "http://localhost:8501"
 rating_features:
   - arxiv
   - scitldr
