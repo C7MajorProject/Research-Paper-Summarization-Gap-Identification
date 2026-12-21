@@ -46,8 +46,22 @@ and falls back to PyMuPDF.
 - Live TEI fixtures for the 4 reference PDFs are produced by
   `python scripts/run_grobid_fixtures.py` when the service is up.
 
+## Version pin (Batch B)
+
+- Compose pins `grobid/grobid:0.8.1@sha256:201340c63c3457ea2068271d8fd68509ed2efc5d07737c3dbf65be31cc49ff6c`
+  (official multi-arch RepoDigest for the `0.8.1` tag).
+- The official `0.8.1` image **ships** `grobid-*-0.8.2-SNAPSHOT.jar` and
+  reports `0.8.2-SNAPSHOT` from `/api/version`; its image label says `0.8.1`.
+  This is an upstream packaging detail of the pinned image, not local drift.
+- Intended production version: the pinned `0.8.1` Docker tag/digest.
+  `ParserInfo.version` records the live `/api/version` response
+  (`0.8.2-SNAPSHOT` for this image).
+- Evidence: `results/M2-022/image_version_evidence.json`,
+  `results/M2-022/version_evidence.md`.
+
 ## Status
 
 - Client + mocked tests: implemented/tested.
-- Live TEI for the 4 reference PDFs: requires the Docker image/GROBID service;
-  record outcome in `results/M2-022/` when run.
+- Live service + 30-paper batch rerun on 2026-12-21 against the pinned digest;
+  evidence in `results/VALIDATION/phase2/` (`grobid_live_console.txt`,
+  `grobid_pytest_live.txt`, `realpdf_grobid.json`).
