@@ -1,0 +1,737 @@
+{
+  "branch": "agent/m0-m3",
+  "head": "c3ee96a3be2d5ca87b03cfbc5f362b7431143e65",
+  "generated_at": "2026-12-21",
+  "purpose": "Revised Phase 1 commit manifest: category-separated, explicit paths, never git add .",
+  "dirty_total": 310,
+  "commits": [
+    {
+      "order": 1,
+      "category": "tests",
+      "message": "test(m1): update data-card tests for regenerated limitgen card",
+      "match": [
+        "tests/unit/test_data_cards.py"
+      ],
+      "paths": [
+        "tests/unit/test_data_cards.py"
+      ]
+    },
+    {
+      "order": 2,
+      "category": "docs/report",
+      "message": "docs(m1): regenerate limitgen data card and closure report",
+      "match": [
+        "m1/data_cards/limitgen.md",
+        "m1/reports/M1_CLOSURE.md"
+      ],
+      "paths": [
+        "m1/data_cards/limitgen.md",
+        "m1/reports/M1_CLOSURE.md"
+      ]
+    },
+    {
+      "order": 3,
+      "category": "evidence",
+      "message": "chore(m1): record M1-008 and M1-011 closure evidence",
+      "match": [
+        "results/M1-008/closure_validation.json",
+        "results/M1-011/cards_summary.json",
+        "results/M1-011/check_console.txt",
+        "results/M1-011/generate_console.txt"
+      ],
+      "paths": [
+        "results/M1-008/closure_validation.json",
+        "results/M1-011/cards_summary.json",
+        "results/M1-011/check_console.txt",
+        "results/M1-011/generate_console.txt"
+      ]
+    },
+    {
+      "order": 4,
+      "category": "source",
+      "message": "fix(ingestion): serialize concurrent store_pdf writes on Windows",
+      "match": [
+        "src/csmc07/ingestion/store.py"
+      ],
+      "paths": [
+        "src/csmc07/ingestion/store.py"
+      ]
+    },
+    {
+      "order": 5,
+      "category": "tests",
+      "message": "test(ingestion): add concurrent store_pdf regression test",
+      "match": [
+        "tests/unit/test_ingestion.py"
+      ],
+      "paths": [
+        "tests/unit/test_ingestion.py"
+      ]
+    },
+    {
+      "order": 6,
+      "category": "evidence",
+      "message": "chore(ingestion): record concurrency fix test log",
+      "match": [
+        "results/M2-010/test_log_concurrency_fix.txt"
+      ],
+      "paths": [
+        "results/M2-010/test_log_concurrency_fix.txt"
+      ]
+    },
+    {
+      "order": 7,
+      "category": "source/config",
+      "message": "feat(config): add retrieval/storage settings and S2 cache configuration",
+      "match": [
+        ".env.example",
+        "config/settings.yaml",
+        "src/csmc07/config.py"
+      ],
+      "paths": [
+        ".env.example",
+        "config/settings.yaml",
+        "src/csmc07/config.py"
+      ]
+    },
+    {
+      "order": 8,
+      "category": "source/contract",
+      "message": "feat(contract): add additive PaperLinks.errors field and schema doc",
+      "match": [
+        "src/csmc07/schemas.py",
+        "docs/schemas/PaperLinks.json"
+      ],
+      "paths": [
+        "docs/schemas/PaperLinks.json",
+        "src/csmc07/schemas.py"
+      ]
+    },
+    {
+      "order": 9,
+      "category": "source",
+      "message": "fix(parsing): generic PyMuPDF/GROBID/TEI remediation",
+      "match": [
+        "src/csmc07/parsing/headings.py",
+        "src/csmc07/parsing/pymupdf_parser.py",
+        "src/csmc07/parsing/router.py",
+        "src/csmc07/parsing/tei.py"
+      ],
+      "paths": [
+        "src/csmc07/parsing/headings.py",
+        "src/csmc07/parsing/pymupdf_parser.py",
+        "src/csmc07/parsing/router.py",
+        "src/csmc07/parsing/tei.py"
+      ]
+    },
+    {
+      "order": 10,
+      "category": "tests",
+      "message": "test(parsing): add parser remediation regression tests",
+      "match": [
+        "tests/unit/test_headings.py",
+        "tests/unit/test_pymupdf_parser.py",
+        "tests/unit/test_router.py",
+        "tests/unit/test_tei.py"
+      ],
+      "paths": [
+        "tests/unit/test_headings.py",
+        "tests/unit/test_pymupdf_parser.py",
+        "tests/unit/test_router.py",
+        "tests/unit/test_tei.py"
+      ]
+    },
+    {
+      "order": 11,
+      "category": "infra/docs",
+      "message": "chore(grobid): pin compose digest and document setup",
+      "match": [
+        "docker/docker-compose.grobid.yml",
+        "docs/GROBID_SETUP.md"
+      ],
+      "paths": [
+        "docker/docker-compose.grobid.yml",
+        "docs/GROBID_SETUP.md"
+      ]
+    },
+    {
+      "order": 12,
+      "category": "scripts",
+      "message": "chore(grobid): add version evidence collection script",
+      "match": [
+        "scripts/collect_grobid_version_evidence.py"
+      ],
+      "paths": [
+        "scripts/collect_grobid_version_evidence.py"
+      ]
+    },
+    {
+      "order": 13,
+      "category": "evidence",
+      "message": "chore(grobid): record GROBID version evidence",
+      "match": [
+        "results/M2-022/image_version_evidence.json",
+        "results/M2-022/version_evidence.md"
+      ],
+      "paths": [
+        "results/M2-022/image_version_evidence.json",
+        "results/M2-022/version_evidence.md"
+      ]
+    },
+    {
+      "order": 14,
+      "category": "source",
+      "message": "feat(retrieval): add Semantic Scholar client, dedup, PDF fetch and links",
+      "match": [
+        "src/csmc07/retrieval/"
+      ],
+      "paths": [
+        "src/csmc07/retrieval/__init__.py",
+        "src/csmc07/retrieval/base.py",
+        "src/csmc07/retrieval/dedup.py",
+        "src/csmc07/retrieval/dedup_eval.py",
+        "src/csmc07/retrieval/http.py",
+        "src/csmc07/retrieval/links.py",
+        "src/csmc07/retrieval/normalize.py",
+        "src/csmc07/retrieval/pdf_fetch.py",
+        "src/csmc07/retrieval/semantic_scholar.py",
+        "src/csmc07/retrieval/semantic_scholar_graph.py"
+      ]
+    },
+    {
+      "order": 15,
+      "category": "tests",
+      "message": "test(retrieval): add retrieval unit tests and S2 fixture",
+      "match": [
+        "tests/unit/test_retrieval_dedup.py",
+        "tests/unit/test_retrieval_dedup_pairs.py",
+        "tests/unit/test_retrieval_graph.py",
+        "tests/unit/test_retrieval_http.py",
+        "tests/unit/test_retrieval_normalize.py",
+        "tests/unit/test_retrieval_pdf_fetch.py",
+        "tests/unit/test_retrieval_semantic_scholar.py",
+        "tests/fixtures/s2/references_attention.json"
+      ],
+      "paths": [
+        "tests/fixtures/s2/references_attention.json",
+        "tests/unit/test_retrieval_dedup.py",
+        "tests/unit/test_retrieval_dedup_pairs.py",
+        "tests/unit/test_retrieval_graph.py",
+        "tests/unit/test_retrieval_http.py",
+        "tests/unit/test_retrieval_normalize.py",
+        "tests/unit/test_retrieval_pdf_fetch.py",
+        "tests/unit/test_retrieval_semantic_scholar.py"
+      ]
+    },
+    {
+      "order": 16,
+      "category": "scripts",
+      "message": "chore(retrieval): add retrieval evaluation scripts",
+      "match": [
+        "scripts/run_dedup_eval.py",
+        "scripts/run_links_report.py",
+        "scripts/run_pdf_fetch_stats.py",
+        "scripts/run_retrieval_eval.py"
+      ],
+      "paths": [
+        "scripts/run_dedup_eval.py",
+        "scripts/run_links_report.py",
+        "scripts/run_pdf_fetch_stats.py",
+        "scripts/run_retrieval_eval.py"
+      ]
+    },
+    {
+      "order": 17,
+      "category": "docs/report",
+      "message": "docs(retrieval): add M2 retrieval report",
+      "match": [
+        "docs/M2_RETRIEVAL_REPORT.md"
+      ],
+      "paths": [
+        "docs/M2_RETRIEVAL_REPORT.md"
+      ]
+    },
+    {
+      "order": 18,
+      "category": "evidence",
+      "message": "chore(retrieval): record M2-040..M2-046 retrieval evidence",
+      "match": [
+        "results/M2-040/",
+        "results/M2-042/",
+        "results/M2-043/",
+        "results/M2-044/",
+        "results/M2-045/",
+        "results/M2-046/"
+      ],
+      "paths": [
+        "results/M2-040/api_notes.md",
+        "results/M2-040/live_smoke.json",
+        "results/M2-042/dedup_eval.json",
+        "results/M2-043/fetch_stats.json",
+        "results/M2-044/eval_report.md",
+        "results/M2-044/manual_relevance_template.csv",
+        "results/M2-044/numbers.json",
+        "results/M2-044/queries.json",
+        "results/M2-044/search_results.json",
+        "results/M2-045/links_fetch_report.json",
+        "results/M2-045/live_smoke.json",
+        "results/M2-046/links_report.md",
+        "results/M2-046/paper_links.json"
+      ]
+    },
+    {
+      "order": 19,
+      "category": "source",
+      "message": "feat(parsing): add Papermage VILA heuristic adapter",
+      "match": [
+        "src/csmc07/parsing/papermage_parser.py"
+      ],
+      "paths": [
+        "src/csmc07/parsing/papermage_parser.py"
+      ]
+    },
+    {
+      "order": 20,
+      "category": "tests",
+      "message": "test(parsing): add Papermage adapter unit tests",
+      "match": [
+        "tests/unit/test_papermage_parser.py"
+      ],
+      "paths": [
+        "tests/unit/test_papermage_parser.py"
+      ]
+    },
+    {
+      "order": 21,
+      "category": "source",
+      "message": "feat(pipeline): add chunking, embeddings and SQLite storage",
+      "match": [
+        "src/csmc07/parsing/chunking.py",
+        "src/csmc07/analysis/",
+        "src/csmc07/storage/"
+      ],
+      "paths": [
+        "src/csmc07/analysis/__init__.py",
+        "src/csmc07/analysis/embeddings.py",
+        "src/csmc07/parsing/chunking.py",
+        "src/csmc07/storage/__init__.py",
+        "src/csmc07/storage/models.py",
+        "src/csmc07/storage/repo.py"
+      ]
+    },
+    {
+      "order": 22,
+      "category": "tests",
+      "message": "test(pipeline): add chunking, embeddings and storage tests",
+      "match": [
+        "tests/unit/test_chunking.py",
+        "tests/unit/test_embeddings.py",
+        "tests/unit/test_storage.py"
+      ],
+      "paths": [
+        "tests/unit/test_chunking.py",
+        "tests/unit/test_embeddings.py",
+        "tests/unit/test_storage.py"
+      ]
+    },
+    {
+      "order": 23,
+      "category": "scripts",
+      "message": "chore(storage): add DB init script",
+      "match": [
+        "scripts/init_db.py"
+      ],
+      "paths": [
+        "scripts/init_db.py"
+      ]
+    },
+    {
+      "order": 24,
+      "category": "evidence",
+      "message": "chore(pipeline): record M2-047 and M2-050 evidence",
+      "match": [
+        "results/M2-047/",
+        "results/M2-050/"
+      ],
+      "paths": [
+        "results/M2-047/env.json",
+        "results/M2-047/real_chunk_embed.json",
+        "results/M2-047/real_chunk_embed_console.txt",
+        "results/M2-047/test_log.txt",
+        "results/M2-050/env.json",
+        "results/M2-050/init_db_output.json",
+        "results/M2-050/storage_verification.json",
+        "results/M2-050/test_log.txt"
+      ]
+    },
+    {
+      "order": 25,
+      "category": "source",
+      "message": "feat(pipeline): add batch pipeline and HTTP API",
+      "match": [
+        "src/csmc07/pipeline.py",
+        "src/csmc07/api/"
+      ],
+      "paths": [
+        "src/csmc07/api/__init__.py",
+        "src/csmc07/api/errors.py",
+        "src/csmc07/api/main.py",
+        "src/csmc07/api/routes_batch.py",
+        "src/csmc07/api/routes_legacy.py",
+        "src/csmc07/api/routes_papers.py",
+        "src/csmc07/api/routes_search.py",
+        "src/csmc07/pipeline.py"
+      ]
+    },
+    {
+      "order": 26,
+      "category": "tests",
+      "message": "test(pipeline): add pipeline, API and M2 e2e tests",
+      "match": [
+        "tests/unit/test_pipeline.py",
+        "tests/api/test_api.py",
+        "tests/integration/test_m2_end_to_end.py"
+      ],
+      "paths": [
+        "tests/api/test_api.py",
+        "tests/integration/test_m2_end_to_end.py",
+        "tests/unit/test_pipeline.py"
+      ]
+    },
+    {
+      "order": 27,
+      "category": "scripts/docs",
+      "message": "chore(api): add demo/export scripts and OpenAPI artifact",
+      "match": [
+        "scripts/demo_m2.py",
+        "scripts/export_openapi.py",
+        "docs/openapi.json"
+      ],
+      "paths": [
+        "docs/openapi.json",
+        "scripts/demo_m2.py",
+        "scripts/export_openapi.py"
+      ]
+    },
+    {
+      "order": 28,
+      "category": "docs/report",
+      "message": "docs(m2): add M2 completion report",
+      "match": [
+        "docs/M2_COMPLETION_REPORT.md"
+      ],
+      "paths": [
+        "docs/M2_COMPLETION_REPORT.md"
+      ]
+    },
+    {
+      "order": 29,
+      "category": "evidence",
+      "message": "chore(pipeline): record M2-062, M2-063 and M2-070 evidence",
+      "match": [
+        "results/M2-062/",
+        "results/M2-063/",
+        "results/M2-070/"
+      ],
+      "paths": [
+        "results/M2-062/env.json",
+        "results/M2-062/pipeline_integration_evidence.json",
+        "results/M2-062/test_log.txt",
+        "results/M2-063/api_examples.json",
+        "results/M2-063/env.json",
+        "results/M2-063/openapi_summary.json",
+        "results/M2-063/test_log.txt",
+        "results/M2-070/demo_console.txt",
+        "results/M2-070/demo_results.json",
+        "results/M2-070/env.json",
+        "results/M2-070/full_test_log.txt",
+        "results/M2-070/grobid_live.json",
+        "results/M2-070/integration_grobid_test_log.txt",
+        "results/M2-070/integration_offline_test_log.txt",
+        "results/M2-070/live_s2_attempt.json",
+        "results/M2-070/scenario1_grobid_realpdfs.json",
+        "results/M2-070/scenario1_offline_search.json",
+        "results/M2-070/scenario2_upload_batch_embeddings.json",
+        "results/M2-070/scenario3_grobid_fallback.json",
+        "results/M2-070/scenario4_links.json",
+        "results/M2-070/scenario5_failure_isolation.json"
+      ]
+    },
+    {
+      "order": 30,
+      "category": "docs/status",
+      "message": "docs(status): update STATUS and CHANGELOG for M2 remediation",
+      "match": [
+        "STATUS.md",
+        "CHANGELOG.md"
+      ],
+      "paths": [
+        "CHANGELOG.md",
+        "STATUS.md"
+      ]
+    },
+    {
+      "order": 31,
+      "category": "docs/report",
+      "message": "docs(validation): add independent validation reports",
+      "match": [
+        "results/VALIDATION/README.md",
+        "results/VALIDATION/reports/"
+      ],
+      "paths": [
+        "results/VALIDATION/README.md",
+        "results/VALIDATION/reports/BLOCKER_REGISTER.md",
+        "results/VALIDATION/reports/FAILED_TEST_REPORT.md",
+        "results/VALIDATION/reports/LATENCY_RESOURCE_REPORT.md",
+        "results/VALIDATION/reports/M2_REMEDIATION_REPORT.md",
+        "results/VALIDATION/reports/M2_TEST_REPORT.md",
+        "results/VALIDATION/reports/M2_VALIDATION_AUDIT.md",
+        "results/VALIDATION/reports/M3_READINESS_REPORT.md",
+        "results/VALIDATION/reports/MODEL_COMPARISON_REPORT.md",
+        "results/VALIDATION/reports/REPRODUCTION_COMMANDS.md",
+        "results/VALIDATION/reports/TRACEABILITY_MATRIX.md"
+      ]
+    },
+    {
+      "order": 32,
+      "category": "scripts",
+      "message": "chore(validation): add validation reproduction scripts",
+      "match": [
+        "results/VALIDATION/scripts/"
+      ],
+      "paths": [
+        "results/VALIDATION/scripts/build_heading_review_sheet.py",
+        "results/VALIDATION/scripts/build_phase4_review_pack.py",
+        "results/VALIDATION/scripts/collect_env.py",
+        "results/VALIDATION/scripts/make_parser_comparison.py",
+        "results/VALIDATION/scripts/probe_s2_arxiv.py",
+        "results/VALIDATION/scripts/run_m2_grobid_live.py",
+        "results/VALIDATION/scripts/run_m2_ingestion_robustness.py",
+        "results/VALIDATION/scripts/run_m2_integration_checks.py",
+        "results/VALIDATION/scripts/run_m2_papermage_raw.py",
+        "results/VALIDATION/scripts/run_m2_papermage_vila.py",
+        "results/VALIDATION/scripts/run_m2_realpdfs.py",
+        "results/VALIDATION/scripts/run_m2_retrieval_live.py",
+        "results/VALIDATION/scripts/run_m2_router.py",
+        "results/VALIDATION/scripts/run_m2_router_live_up.py",
+        "results/VALIDATION/scripts/run_m2_schema_validation.py",
+        "results/VALIDATION/scripts/run_m3_readiness.py"
+      ]
+    },
+    {
+      "order": 33,
+      "category": "evidence",
+      "message": "chore(validation): add phase1 readiness and audit evidence",
+      "match": [
+        "results/VALIDATION/phase1/"
+      ],
+      "paths": [
+        "results/VALIDATION/phase1/PHASE1_COMMIT_MANIFEST_2026-12-21.json",
+        "results/VALIDATION/phase1/PHASE1_COMMIT_MANIFEST_REVISED_2026-12-21.json",
+        "results/VALIDATION/phase1/PHASE1_INVENTORY_2026-12-21.md",
+        "results/VALIDATION/phase1/PHASE1_MANIFEST_REVISION_2026-12-21.md",
+        "results/VALIDATION/phase1/PHASE1_READINESS.md",
+        "results/VALIDATION/phase1/baseline_pytest_raw.txt",
+        "results/VALIDATION/phase1/env.json",
+        "results/VALIDATION/phase1/env_phase1_audit_2026-12-21.json",
+        "results/VALIDATION/phase1/full_suite_phase1_rerun_2026-12-21.exitcode.txt",
+        "results/VALIDATION/phase1/full_suite_phase1_rerun_2026-12-21.txt",
+        "results/VALIDATION/phase1/gitignore_proposal_2026-12-21.diff",
+        "results/VALIDATION/phase1/m2_unit_tests.txt",
+        "results/VALIDATION/phase1/requirement_to_test_matrix.json",
+        "results/VALIDATION/phase1/s2_no_key_probe_2026-12-21.json",
+        "results/VALIDATION/phase1/s2_no_key_probe_search_cooldown_2026-12-21.json",
+        "results/VALIDATION/phase1/test_baseline.txt"
+      ]
+    },
+    {
+      "order": 34,
+      "category": "evidence",
+      "message": "chore(validation): add phase2 parser/GROBID/router/papermage evidence",
+      "match": [
+        "results/VALIDATION/phase2/"
+      ],
+      "paths": [
+        "results/VALIDATION/phase2/HEADING_REVIEW_README.md",
+        "results/VALIDATION/phase2/grobid_live_console.txt",
+        "results/VALIDATION/phase2/grobid_live_console_rerun.txt",
+        "results/VALIDATION/phase2/grobid_pytest_live.txt",
+        "results/VALIDATION/phase2/grobid_pytest_live_rerun.txt",
+        "results/VALIDATION/phase2/heading_review_build_console.txt",
+        "results/VALIDATION/phase2/heading_review_pack.json",
+        "results/VALIDATION/phase2/heading_review_sheet.csv",
+        "results/VALIDATION/phase2/heading_review_summary.csv",
+        "results/VALIDATION/phase2/ingestion_robustness.json",
+        "results/VALIDATION/phase2/m2_integration_and_absence.json",
+        "results/VALIDATION/phase2/m2_integration_and_absence_console.txt",
+        "results/VALIDATION/phase2/make_parser_comparison_rerun.txt",
+        "results/VALIDATION/phase2/papermage_blocker.json",
+        "results/VALIDATION/phase2/papermage_install.txt",
+        "results/VALIDATION/phase2/papermage_install_dryrun.txt",
+        "results/VALIDATION/phase2/papermage_main_env_error.txt",
+        "results/VALIDATION/phase2/papermage_pinned_import.txt",
+        "results/VALIDATION/phase2/papermage_pinned_import2.txt",
+        "results/VALIDATION/phase2/papermage_pinned_install.txt",
+        "results/VALIDATION/phase2/papermage_pinned_install_predictors.txt",
+        "results/VALIDATION/phase2/papermage_predictors_dryrun.txt",
+        "results/VALIDATION/phase2/papermage_raw_console.txt",
+        "results/VALIDATION/phase2/papermage_raw_pdfplumber.json",
+        "results/VALIDATION/phase2/papermage_raw_progress.json",
+        "results/VALIDATION/phase2/papermage_vila_console.txt",
+        "results/VALIDATION/phase2/papermage_vila_probe.json",
+        "results/VALIDATION/phase2/papermage_vila_probe_console.txt",
+        "results/VALIDATION/phase2/papermage_vila_results.json",
+        "results/VALIDATION/phase2/parser_comparison.json",
+        "results/VALIDATION/phase2/parser_comparison.md",
+        "results/VALIDATION/phase2/parser_comparison_console.txt",
+        "results/VALIDATION/phase2/pip_check_after_papermage.txt",
+        "results/VALIDATION/phase2/provisional_heading_gold.json",
+        "results/VALIDATION/phase2/provisional_heading_gold_papermage_subset.json",
+        "results/VALIDATION/phase2/pytest_batchA_contract_tests.txt",
+        "results/VALIDATION/phase2/pytest_batchA_targeted_final.txt",
+        "results/VALIDATION/phase2/pytest_batchD_papermage_final.txt",
+        "results/VALIDATION/phase2/pytest_batchE_retrieval.txt",
+        "results/VALIDATION/phase2/pytest_batchE_retrieval_final.txt",
+        "results/VALIDATION/phase2/pytest_collect.txt",
+        "results/VALIDATION/phase2/pytest_full_after_batchA.txt",
+        "results/VALIDATION/phase2/pytest_papermage_parser.txt",
+        "results/VALIDATION/phase2/pytest_pymupdf_refs_fix.txt",
+        "results/VALIDATION/phase2/pytest_unit_after_batchA.txt",
+        "results/VALIDATION/phase2/pytest_unit_collect_final.txt",
+        "results/VALIDATION/phase2/pytest_unit_final.txt",
+        "results/VALIDATION/phase2/pytest_unit_final2.txt",
+        "results/VALIDATION/phase2/pytest_unit_remediation_final.txt",
+        "results/VALIDATION/phase2/realpdf_grobid.json",
+        "results/VALIDATION/phase2/realpdf_pymupdf.json",
+        "results/VALIDATION/phase2/realpdf_pymupdf_console.txt",
+        "results/VALIDATION/phase2/realpdf_pymupdf_console_rerun.txt",
+        "results/VALIDATION/phase2/realpdf_pymupdf_console_rerun2.txt",
+        "results/VALIDATION/phase2/realpdf_pymupdf_console_rerun3.txt",
+        "results/VALIDATION/phase2/router_live_down.json",
+        "results/VALIDATION/phase2/router_live_down_console.txt",
+        "results/VALIDATION/phase2/router_live_up.json",
+        "results/VALIDATION/phase2/router_live_up_console.txt",
+        "results/VALIDATION/phase2/schema_validation.json",
+        "results/VALIDATION/phase2/schema_validation_console.txt"
+      ]
+    },
+    {
+      "order": 35,
+      "category": "evidence",
+      "message": "chore(validation): add phase3 M3 readiness and phase4 review pack",
+      "match": [
+        "results/VALIDATION/phase3/",
+        "results/VALIDATION/phase4/"
+      ],
+      "paths": [
+        "results/VALIDATION/phase3/bert_score_install.txt",
+        "results/VALIDATION/phase3/m3_readiness.json",
+        "results/VALIDATION/phase3/m3_readiness_console.txt",
+        "results/VALIDATION/phase4/README.md",
+        "results/VALIDATION/phase4/manual_review_sheet.csv",
+        "results/VALIDATION/phase4/review_pack.json"
+      ]
+    },
+    {
+      "order": 36,
+      "category": "repo config",
+      "message": "chore(repo): ignore backup, diagnostics and local database artifacts",
+      "match": [],
+      "pending_edit": ".gitignore",
+      "paths": []
+    }
+  ],
+  "excluded_from_commit": {
+    "retain_locally_backup_diagnostics": {
+      "reason": "backup/duplicate or scratch diagnostics; retained on disk, never committed",
+      "paths": [
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_live_console.txt",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2601.04377.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2601.07939.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2602.08709.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2603.23849.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2604.01452.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2604.03583.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2604.22861.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2605.05546.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2606.05436.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2606.05494.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2606.10921.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2606.18381.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2607.15829.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2608.07250.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2608.10047.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2608.11973.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2608.14055.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2608.14626.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2608.26145.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2608.26150.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2609.05505.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2609.17291.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2609.19601.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2609.22248.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2610.09529.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2610.38267.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/Attention_Is_All_You_Need_Transformers_.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/BART_Denoising_Sequence-to-Sequence_Pre-training.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/PEGASUS_Pre-training_with_Extracted_Gap-sentences_for_Abstractive_Summarization.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/SciBERT_A_Pretrained_Language_Model_for_Scientific_Text.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_pytest_live.txt",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/provisional_heading_gold.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/realpdf_grobid.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/realpdf_pymupdf.json",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/realpdf_pymupdf_console.txt",
+        "results/VALIDATION/phase2/diag_after_figref.txt",
+        "results/VALIDATION/phase2/diag_current.txt",
+        "results/VALIDATION/phase2/diag_fix1.txt",
+        "results/VALIDATION/phase2/diag_fix3.txt",
+        "results/VALIDATION/phase2/diag_fix4.txt",
+        "results/VALIDATION/phase2/diag_fix5.txt",
+        "results/VALIDATION/phase2/diag_fix6.txt",
+        "results/VALIDATION/phase2/diag_fix7.txt",
+        "results/VALIDATION/phase2/diag_fix8.txt",
+        "results/VALIDATION/phase2/diag_fix9.txt",
+        "results/VALIDATION/phase2/diag_latest.txt",
+        "results/VALIDATION/scripts/diag_metrics.py"
+      ]
+    },
+    "held_public_repo_licensing_review": {
+      "reason": "GROBID parsed JSON contains full extracted paper text; do not publish in a PUBLIC repo without owner decision (preserve locally)",
+      "paths": [
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2601.04377.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2601.07939.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2602.08709.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2603.23849.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2604.01452.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2604.03583.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2604.22861.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2605.05546.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2606.05436.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2606.05494.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2606.10921.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2606.18381.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2607.15829.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2608.07250.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2608.10047.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2608.11973.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2608.14055.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2608.14626.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2608.26145.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2608.26150.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2609.05505.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2609.17291.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2609.19601.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2609.22248.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2610.09529.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/2610.38267.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/Attention_Is_All_You_Need_Transformers_.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/BART_Denoising_Sequence-to-Sequence_Pre-training.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/PEGASUS_Pre-training_with_Extracted_Gap-sentences_for_Abstractive_Summarization.json",
+        "results/VALIDATION/phase2/grobid_outputs/parsed/SciBERT_A_Pretrained_Language_Model_for_Scientific_Text.json"
+      ]
+    }
+  },
+  "unassigned": [],
+  "gitignore_proposal": "results/VALIDATION/phase1/gitignore_proposal_2026-12-21.diff (separate commit #36 after approval)",
+  "rule": "No git add . ; explicit paths only; no commit/push before owner approval."
+}

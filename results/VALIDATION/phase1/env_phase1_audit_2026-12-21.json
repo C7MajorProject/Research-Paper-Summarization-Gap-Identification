@@ -1,0 +1,39 @@
+{
+  "captured_at_utc": "2026-12-21T16:20:00Z",
+  "branch": "agent/m0-m3",
+  "head": "c3ee96a3be2d5ca87b03cfbc5f362b7431143e65",
+  "repository_visibility": "PUBLIC",
+  "remote": "https://github.com/C7MajorProject/Research-Paper-Summarization-Gap-Identification.git",
+  "python": "3.10.7",
+  "python_executable": "C:\\Users\\devir\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "env": {
+    "USE_TF": "0"
+  },
+  "packages": {
+    "fastapi": "0.115.6",
+    "httpx": "0.28.1",
+    "jsonschema": "4.26.0",
+    "psycopg2-binary": "2.9.10",
+    "pydantic": "2.10.4",
+    "pymupdf": "1.28.2",
+    "pytest": "8.3.4",
+    "pyyaml": "6.0.3",
+    "rapidfuzz": "3.14.5",
+    "respx": "0.23.1",
+    "ruff": "0.17.8",
+    "sentence-transformers": "3.2.1",
+    "sqlalchemy": "2.0.36",
+    "torch": "2.5.1",
+    "transformers": "4.46.3",
+    "uvicorn": "0.34.0"
+  },
+  "grobid": {
+    "url": "http://localhost:8070",
+    "isalive_status": 200,
+    "isalive_body": "true"
+  },
+  "full_suite_command": "python -m pytest tests/unit tests/api tests/integration tests/characterization -v -o addopts=\"\"",
+  "full_suite_log": "results/VALIDATION/phase1/full_suite_phase1_rerun_2026-12-21.txt",
+  "full_suite_exitcode_file": "results/VALIDATION/phase1/full_suite_phase1_rerun_2026-12-21.exitcode.txt"
+}

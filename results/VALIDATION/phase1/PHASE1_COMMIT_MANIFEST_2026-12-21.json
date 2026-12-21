@@ -1,0 +1,193 @@
+{
+  "branch": "agent/m0-m3",
+  "dirty_total": 307,
+  "commits": [
+    {
+      "order": 1,
+      "message": "test(m1): regenerate limitgen data card and closure evidence",
+      "include": [
+        "m1/data_cards/limitgen.md",
+        "m1/reports/M1_CLOSURE.md",
+        "results/M1-008/closure_validation.json",
+        "results/M1-011/cards_summary.json",
+        "results/M1-011/check_console.txt",
+        "results/M1-011/generate_console.txt",
+        "tests/unit/test_data_cards.py"
+      ]
+    },
+    {
+      "order": 2,
+      "message": "fix(ingestion): serialize concurrent store_pdf writes on Windows",
+      "include": [
+        "src/csmc07/ingestion/store.py",
+        "tests/unit/test_ingestion.py",
+        "results/M2-010/test_log_concurrency_fix.txt"
+      ]
+    },
+    {
+      "order": 3,
+      "message": "feat(config): retrieval/storage settings and additive PaperLinks.errors contract",
+      "include": [
+        ".env.example",
+        "config/settings.yaml",
+        "src/csmc07/config.py",
+        "src/csmc07/schemas.py",
+        "docs/schemas/PaperLinks.json"
+      ]
+    },
+    {
+      "order": 4,
+      "message": "fix(parsing): generic PyMuPDF/GROBID/TEI remediation and GROBID digest pin",
+      "include": [
+        "src/csmc07/parsing/headings.py",
+        "src/csmc07/parsing/pymupdf_parser.py",
+        "src/csmc07/parsing/router.py",
+        "src/csmc07/parsing/tei.py",
+        "tests/unit/test_headings.py",
+        "tests/unit/test_pymupdf_parser.py",
+        "tests/unit/test_router.py",
+        "tests/unit/test_tei.py",
+        "docker/docker-compose.grobid.yml",
+        "docs/GROBID_SETUP.md",
+        "results/M2-022/image_version_evidence.json",
+        "results/M2-022/version_evidence.md",
+        "scripts/collect_grobid_version_evidence.py"
+      ]
+    },
+    {
+      "order": 5,
+      "message": "feat(retrieval): Semantic Scholar client, dedup, PDF fetch, links and evidence",
+      "include": [
+        "src/csmc07/retrieval/",
+        "tests/unit/test_retrieval_dedup.py",
+        "tests/unit/test_retrieval_dedup_pairs.py",
+        "tests/unit/test_retrieval_graph.py",
+        "tests/unit/test_retrieval_http.py",
+        "tests/unit/test_retrieval_normalize.py",
+        "tests/unit/test_retrieval_pdf_fetch.py",
+        "tests/unit/test_retrieval_semantic_scholar.py",
+        "tests/fixtures/s2/references_attention.json",
+        "scripts/run_dedup_eval.py",
+        "scripts/run_links_report.py",
+        "scripts/run_pdf_fetch_stats.py",
+        "scripts/run_retrieval_eval.py",
+        "results/M2-040/",
+        "results/M2-042/",
+        "results/M2-043/",
+        "results/M2-044/",
+        "results/M2-045/",
+        "results/M2-046/",
+        "docs/M2_RETRIEVAL_REPORT.md"
+      ]
+    },
+    {
+      "order": 6,
+      "message": "feat(pipeline): chunking, embeddings, storage, batch pipeline, API and e2e",
+      "include": [
+        "src/csmc07/parsing/chunking.py",
+        "src/csmc07/parsing/papermage_parser.py",
+        "src/csmc07/analysis/",
+        "src/csmc07/storage/",
+        "src/csmc07/pipeline.py",
+        "src/csmc07/api/",
+        "tests/unit/test_chunking.py",
+        "tests/unit/test_embeddings.py",
+        "tests/unit/test_papermage_parser.py",
+        "tests/unit/test_pipeline.py",
+        "tests/unit/test_storage.py",
+        "tests/api/test_api.py",
+        "tests/integration/test_m2_end_to_end.py",
+        "scripts/demo_m2.py",
+        "scripts/export_openapi.py",
+        "scripts/init_db.py",
+        "docs/openapi.json",
+        "docs/M2_COMPLETION_REPORT.md",
+        "results/M2-047/",
+        "results/M2-050/",
+        "results/M2-062/",
+        "results/M2-063/",
+        "results/M2-070/"
+      ]
+    },
+    {
+      "order": 7,
+      "message": "docs(status): record M2 remediation, decisions and S2 no-key verification",
+      "include": [
+        "STATUS.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "order": 8,
+      "message": "chore(validation): add validation reports, scripts and audit evidence (no backups/diagnostics)",
+      "include": [
+        "results/VALIDATION/README.md",
+        "results/VALIDATION/reports/",
+        "results/VALIDATION/scripts/",
+        "results/VALIDATION/phase1/",
+        "results/VALIDATION/phase3/",
+        "results/VALIDATION/phase4/",
+        "results/VALIDATION/phase2/"
+      ],
+      "exclude": [
+        "results/VALIDATION/scripts/diag_metrics.py",
+        "results/VALIDATION/phase2/baseline_backup_2026-12-21/"
+      ],
+      "exclude_patterns": [
+        "results/VALIDATION/phase2/diag_*.txt"
+      ]
+    }
+  ],
+  "excluded_paths": [
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_live_console.txt",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2601.04377.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2601.07939.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2602.08709.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2603.23849.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2604.01452.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2604.03583.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2604.22861.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2605.05546.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2606.05436.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2606.05494.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2606.10921.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2606.18381.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2607.15829.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2608.07250.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2608.10047.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2608.11973.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2608.14055.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2608.14626.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2608.26145.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2608.26150.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2609.05505.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2609.17291.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2609.19601.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2609.22248.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2610.09529.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/2610.38267.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/Attention_Is_All_You_Need_Transformers_.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/BART_Denoising_Sequence-to-Sequence_Pre-training.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/PEGASUS_Pre-training_with_Extracted_Gap-sentences_for_Abstractive_Summarization.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_outputs/parsed/SciBERT_A_Pretrained_Language_Model_for_Scientific_Text.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/grobid_pytest_live.txt",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/provisional_heading_gold.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/realpdf_grobid.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/realpdf_pymupdf.json",
+    "results/VALIDATION/phase2/baseline_backup_2026-12-21/realpdf_pymupdf_console.txt",
+    "results/VALIDATION/phase2/diag_after_figref.txt",
+    "results/VALIDATION/phase2/diag_current.txt",
+    "results/VALIDATION/phase2/diag_fix1.txt",
+    "results/VALIDATION/phase2/diag_fix3.txt",
+    "results/VALIDATION/phase2/diag_fix4.txt",
+    "results/VALIDATION/phase2/diag_fix5.txt",
+    "results/VALIDATION/phase2/diag_fix6.txt",
+    "results/VALIDATION/phase2/diag_fix7.txt",
+    "results/VALIDATION/phase2/diag_fix8.txt",
+    "results/VALIDATION/phase2/diag_fix9.txt",
+    "results/VALIDATION/phase2/diag_latest.txt",
+    "results/VALIDATION/scripts/diag_metrics.py"
+  ],
+  "exclusion_reason": "backup/diagnostic files retained locally; not committed",
+  "rule": "No git add . ; stage explicit paths only after owner approval."
+}

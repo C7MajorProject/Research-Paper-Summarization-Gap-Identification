@@ -1,0 +1,170 @@
+{
+  "captured_at_utc": "2026-12-21T16:21:31.191617+00:00",
+  "purpose": "Semantic Scholar no-key verification (unauthenticated, paced, honest)",
+  "base_url": "https://api.semanticscholar.org/graph/v1",
+  "authentication": "none (no x-api-key header sent; SEMANTIC_SCHOLAR_API_KEY unset)",
+  "api_key_present": false,
+  "config": {
+    "min_interval_s": 3.5,
+    "max_retries": 3,
+    "initial_backoff_s": 2.0,
+    "max_backoff_s": 30.0,
+    "timeout_s": 20.0
+  },
+  "endpoints": [
+    {
+      "endpoint_name": "paper_search",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/search",
+      "params": {
+        "query": "research gap identification in scientific papers",
+        "limit": 3,
+        "fields": "paperId,title,year,venue,externalIds,openAccessPdf"
+      },
+      "authentication": "none",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp_utc": "2026-12-21T16:21:32.133999+00:00",
+          "status_code": 429,
+          "elapsed_s": 0.823,
+          "retry_after_header": null,
+          "ratelimit_headers": {},
+          "outcome": "http_error",
+          "body_preview": "{\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}",
+          "backoff_s": 2.0
+        },
+        {
+          "attempt": 2,
+          "timestamp_utc": "2026-12-21T16:21:36.474846+00:00",
+          "status_code": 429,
+          "elapsed_s": 0.666,
+          "retry_after_header": null,
+          "ratelimit_headers": {},
+          "outcome": "http_error",
+          "body_preview": "{\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}",
+          "backoff_s": 4.0
+        },
+        {
+          "attempt": 3,
+          "timestamp_utc": "2026-12-21T16:21:41.158338+00:00",
+          "status_code": 429,
+          "elapsed_s": 0.764,
+          "retry_after_header": null,
+          "ratelimit_headers": {},
+          "outcome": "http_error",
+          "body_preview": "{\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}",
+          "backoff_s": 8.0
+        },
+        {
+          "attempt": 4,
+          "timestamp_utc": "2026-12-21T16:21:49.935230+00:00",
+          "status_code": 429,
+          "elapsed_s": 0.428,
+          "retry_after_header": null,
+          "ratelimit_headers": {},
+          "outcome": "http_error",
+          "body_preview": "{\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}"
+        }
+      ],
+      "successful": false,
+      "final_status_code": 429,
+      "records_retrieved": 0,
+      "total_field": null
+    },
+    {
+      "endpoint_name": "paper_details",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:1706.03762",
+      "params": {
+        "fields": "paperId,title,year,venue,externalIds,openAccessPdf"
+      },
+      "authentication": "none",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp_utc": "2026-12-21T16:21:53.871559+00:00",
+          "status_code": 429,
+          "elapsed_s": 0.81,
+          "retry_after_header": null,
+          "ratelimit_headers": {},
+          "outcome": "http_error",
+          "body_preview": "{\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}",
+          "backoff_s": 2.0
+        },
+        {
+          "attempt": 2,
+          "timestamp_utc": "2026-12-21T16:21:58.190766+00:00",
+          "status_code": 200,
+          "elapsed_s": 0.842,
+          "retry_after_header": null,
+          "ratelimit_headers": {},
+          "content_type": "application/json",
+          "outcome": "success"
+        }
+      ],
+      "successful": true,
+      "final_status_code": 200,
+      "records_retrieved": 1,
+      "total_field": null,
+      "title_preview": "Attention is All you Need"
+    },
+    {
+      "endpoint_name": "references",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:1706.03762/references",
+      "params": {
+        "limit": 3,
+        "fields": "paperId,title,year,venue,externalIds,openAccessPdf"
+      },
+      "authentication": "none",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp_utc": "2026-12-21T16:22:02.548320+00:00",
+          "status_code": 200,
+          "elapsed_s": 0.821,
+          "retry_after_header": null,
+          "ratelimit_headers": {},
+          "content_type": "application/json",
+          "outcome": "success"
+        }
+      ],
+      "successful": true,
+      "final_status_code": 200,
+      "records_retrieved": 3,
+      "total_field": null,
+      "title_preview": null
+    },
+    {
+      "endpoint_name": "citations",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:1706.03762/citations",
+      "params": {
+        "limit": 3,
+        "fields": "paperId,title,year,venue,externalIds,openAccessPdf"
+      },
+      "authentication": "none",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp_utc": "2026-12-21T16:22:06.878376+00:00",
+          "status_code": 200,
+          "elapsed_s": 0.477,
+          "retry_after_header": null,
+          "ratelimit_headers": {},
+          "content_type": "application/json",
+          "outcome": "success"
+        }
+      ],
+      "successful": true,
+      "final_status_code": 200,
+      "records_retrieved": 3,
+      "total_field": null,
+      "title_preview": null
+    }
+  ],
+  "summary": {
+    "total_http_requests": 8,
+    "successful_endpoints": 3,
+    "endpoints_total": 4,
+    "total_429_responses": 5,
+    "completed_at_utc": "2026-12-21T16:22:07.357007+00:00"
+  }
+}
