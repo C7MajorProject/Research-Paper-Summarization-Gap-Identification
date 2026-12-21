@@ -231,6 +231,7 @@ class PaperLinks(_Model):
     n_matched_refs: int = 0
     retrieved_at: datetime
     truncated: bool = False
+    errors: list[str] = Field(default_factory=list)
     schema_version: str = SCHEMA_VERSION
 
 
