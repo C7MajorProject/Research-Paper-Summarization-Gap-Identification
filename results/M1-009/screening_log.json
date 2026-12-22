@@ -3,9 +3,9 @@
   "generated_utc": "2026-12-19T06:40:30.846717+00:00",
   "inputs": {
     "cutoffs_path": "results/M1-009/model_cutoffs.json",
-    "cutoffs_sha256": "2fceb9ce9198cf22a5261167e4ba1a28c44b6cf5f8bb77a0b4ca32edae5934b9",
+    "cutoffs_sha256": "6e1cefc413f96cecd4d99fb89f4a11b54f008e4a718eee87738a25a514ac506c",
     "candidates_path": "results/M1-009/arxiv_candidates.json",
-    "candidates_sha256": "ca70ecb0cbb03737f856b534650b7e4cf5e84501e8c81488af1cfd097f307e48",
+    "candidates_sha256": "873cc6279ddf5b3acc4569458a52058f02b6a0214e6b31e479a9c67f9cfb9ba2",
     "candidate_snapshot_generated_utc": "2026-12-19T05:51:01.240965+00:00",
     "candidate_snapshot_caveat": "Point-in-time arXiv API snapshot; used as the pinned candidate metadata source for screening. Re-running later may return new/revised papers. No PDFs downloaded."
   },

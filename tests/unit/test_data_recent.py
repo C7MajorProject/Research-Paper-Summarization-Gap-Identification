@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import csv
-import hashlib
 import json
 import re
 from datetime import datetime, timezone
@@ -19,6 +18,8 @@ from csmc07.data.recent import (
     ContaminationGateError,
     RecentTestSetError,
     build_identity_index,
+    canonical_text_sha256,
+    canonical_text_size,
     classify_licence_url,
     compute_cutoff,
     contamination_validity_status,
@@ -68,11 +69,11 @@ CUTOFF_DATE = "2026-10-30"
 
 
 def _sha256(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as fh:
-        for chunk in iter(lambda: fh.read(1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
+    return canonical_text_sha256(path)
+
+
+def _size(path: Path) -> int:
+    return canonical_text_size(path)
 
 
 def _load_json(path: Path):
@@ -712,12 +713,12 @@ def test_tracked_csv_traceability_and_evidence_counts(
     rows, summary, screening, licences, pdfs, contamination
 ):
     assert summary["outputs"]["csv_sha256"] == _sha256(CSV_PATH)
-    assert summary["outputs"]["csv_bytes"] == CSV_PATH.stat().st_size
+    assert summary["outputs"]["csv_bytes"] == _size(CSV_PATH)
     assert summary["outputs"]["csv_path"] == "m1/data/recent_test_set.csv"
     for name, meta in summary["evidence_files"].items():
         path = REPO_ROOT / "results" / "M1-009" / name
         assert meta["sha256"] == _sha256(path), name
-        assert meta["bytes"] == path.stat().st_size
+        assert meta["bytes"] == _size(path)
 
     prefilter = screening["prefilter"]
     checked = screening["checked_candidates"]

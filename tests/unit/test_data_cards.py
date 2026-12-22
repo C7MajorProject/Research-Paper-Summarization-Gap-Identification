@@ -37,7 +37,7 @@ CARD_HASHES = {
     "multixscience.md": "b265f10e5ff6b3a0de549e729fa96590331f185234b13f8b25ac6e86d27d31ea",
     "bagels.md": "a0dea691b5524e59eed3de65979a9f219c7c0b0d000820d0955aecc77b9f87fb",
     "limitgen.md": "135f9ba7603fb5d53b347032838d08233e4882727667f5f858d7342c446566ca",
-    "recent_test.md": "4d44b379ad24c55707a89e826e82dde9aa9fb5f242020d47c4c2f97df8ff12aa",
+    "recent_test.md": "86ff0f246d3738fbe45f6dd38f06227f2cfad518cb6fde2c1fc7fe1d2d40ac02",
 }
 REQUIRED_SECTIONS = [
     "## Summary",

@@ -1,9 +1,9 @@
 {
   "task": "M1-009",
   "audit_type": "final_audit",
-  "generated_utc": "2026-12-19T07:14:34.767999+00:00",
-  "git_head": "d51f6886d54fce0a2ddbe401e85dad1139f32fa5",
-  "live_sources_checked": true,
+  "generated_utc": "2026-12-21T18:51:31.456223+00:00",
+  "git_head": "8ed333565ad97f7a0517579d065e71bed888e5c0",
+  "live_sources_checked": false,
   "overall_passed": true,
   "checks": {
     "1_reference_pool_completeness": {
@@ -21,7 +21,7 @@
             "path": "m1/data/shortlist_final.csv",
             "rows": 30,
             "unique_ids": 30,
-            "sha256": "0083e76f3bbe28165c620d6170cca6b5ff6d7e243e4cf2c149ca870940d7b9ad"
+            "sha256": "18c4988946ee9d0ebfc80d1f519a6779523e4310c8a597224842a180f7b23b8b"
           }
         ],
         "reference_rows_total": 56,
@@ -118,140 +118,7 @@
         "recorded_cutoff_timestamp_utc": "2026-10-30T04:34:32Z",
         "recorded_cutoff_date": "2026-10-30",
         "inclusion_rule": "published_date_utc > cutoff_timestamp_utc AND submitted_date > cutoff_date",
-        "live_source_check": {
-          "live_checked": true,
-          "ok": true,
-          "arxiv_request_url": "https://export.arxiv.org/api/query?id_list=1910.10683%2C1910.13461%2C1912.08777%2C2004.05150%2C2112.07916&max_results=20",
-          "arxiv_http_status": 200,
-          "arxiv_error": null,
-          "arxiv_response_sha256": "270c794373d01726f8389dae79afc5f206b892077958532b75d726395bf9db56",
-          "arxiv_models": {
-            "t5": {
-              "arxiv_id": "1910.10683",
-              "live": {
-                "versioned_id": "1910.10683v4",
-                "published_utc": "2019-10-23T17:37:36Z"
-              },
-              "recorded_published_utc": "2019-10-23T17:37:36Z",
-              "recorded_versioned_id": "1910.10683v4",
-              "match": true
-            },
-            "bart": {
-              "arxiv_id": "1910.13461",
-              "live": {
-                "versioned_id": "1910.13461v1",
-                "published_utc": "2019-10-29T18:01:00Z"
-              },
-              "recorded_published_utc": "2019-10-29T18:01:00Z",
-              "recorded_versioned_id": "1910.13461v1",
-              "match": true
-            },
-            "pegasus": {
-              "arxiv_id": "1912.08777",
-              "live": {
-                "versioned_id": "1912.08777v3",
-                "published_utc": "2019-12-18T18:16:20Z"
-              },
-              "recorded_published_utc": "2019-12-18T18:16:20Z",
-              "recorded_versioned_id": "1912.08777v3",
-              "match": true
-            },
-            "led": {
-              "arxiv_id": "2004.05150",
-              "live": {
-                "versioned_id": "2004.05150v2",
-                "published_utc": "2020-04-10T17:54:09Z"
-              },
-              "recorded_published_utc": "2020-04-10T17:54:09Z",
-              "recorded_versioned_id": "2004.05150v2",
-              "match": true
-            },
-            "longt5": {
-              "arxiv_id": "2112.07916",
-              "live": {
-                "versioned_id": "2112.07916v2",
-                "published_utc": "2021-12-15T06:35:29Z"
-              },
-              "recorded_published_utc": "2021-12-15T06:35:29Z",
-              "recorded_versioned_id": "2112.07916v2",
-              "match": true
-            }
-          },
-          "hf_cards": [
-            {
-              "model_id": "t5",
-              "repo_id": "google-t5/t5-base",
-              "http_status": 200,
-              "error": null,
-              "sha256_match": true,
-              "recorded_sha256": "c43c23f205b6839a6adb10f0757265f76c1c6f96b7793a4e53582d3a61cbfb23",
-              "live_sha256": "c43c23f205b6839a6adb10f0757265f76c1c6f96b7793a4e53582d3a61cbfb23",
-              "live_cutoff_mentions": [],
-              "recorded_cutoff_mentions": [],
-              "ok": true
-            },
-            {
-              "model_id": "bart",
-              "repo_id": "facebook/bart-base",
-              "http_status": 200,
-              "error": null,
-              "sha256_match": true,
-              "recorded_sha256": "98072cdef48c6076f108099a2531166cd4112d0f60f31fb84a216830484e3097",
-              "live_sha256": "98072cdef48c6076f108099a2531166cd4112d0f60f31fb84a216830484e3097",
-              "live_cutoff_mentions": [],
-              "recorded_cutoff_mentions": [],
-              "ok": true
-            },
-            {
-              "model_id": "pegasus",
-              "repo_id": "google/pegasus-large",
-              "http_status": 200,
-              "error": null,
-              "sha256_match": true,
-              "recorded_sha256": "70e20af529fe79708ca8f1a4a5db1c5fe40261b26af71b02a89cca6de88c9f38",
-              "live_sha256": "70e20af529fe79708ca8f1a4a5db1c5fe40261b26af71b02a89cca6de88c9f38",
-              "live_cutoff_mentions": [],
-              "recorded_cutoff_mentions": [],
-              "ok": true
-            },
-            {
-              "model_id": "pegasus",
-              "repo_id": "google/pegasus-arxiv",
-              "http_status": 200,
-              "error": null,
-              "sha256_match": true,
-              "recorded_sha256": "70e20af529fe79708ca8f1a4a5db1c5fe40261b26af71b02a89cca6de88c9f38",
-              "live_sha256": "70e20af529fe79708ca8f1a4a5db1c5fe40261b26af71b02a89cca6de88c9f38",
-              "live_cutoff_mentions": [],
-              "recorded_cutoff_mentions": [],
-              "ok": true
-            },
-            {
-              "model_id": "led",
-              "repo_id": "allenai/led-base-16384",
-              "http_status": 200,
-              "error": null,
-              "sha256_match": true,
-              "recorded_sha256": "d338ea3060da511dd090aca9e86197ae4c905128851e4a56cdc7e0af17d52a8f",
-              "live_sha256": "d338ea3060da511dd090aca9e86197ae4c905128851e4a56cdc7e0af17d52a8f",
-              "live_cutoff_mentions": [],
-              "recorded_cutoff_mentions": [],
-              "ok": true
-            },
-            {
-              "model_id": "longt5",
-              "repo_id": "google/long-t5-tglobal-base",
-              "http_status": 200,
-              "error": null,
-              "sha256_match": true,
-              "recorded_sha256": "1098a00fd29562e6a57a2a54f9ed5af85cc85f6911ff6304dae25eaae7b0dbf1",
-              "live_sha256": "1098a00fd29562e6a57a2a54f9ed5af85cc85f6911ff6304dae25eaae7b0dbf1",
-              "live_cutoff_mentions": [],
-              "recorded_cutoff_mentions": [],
-              "ok": true
-            }
-          ]
-        }
+        "live_source_check": null
       }
     },
     "3_accepted_papers_and_provenance": {

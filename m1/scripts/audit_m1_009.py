@@ -38,6 +38,8 @@ import yaml
 
 from csmc07.data.recent import (
     ContaminationGateError,
+    canonical_text_sha256,
+    canonical_text_size,
     compute_cutoff,
     contamination_validity_status,
     eight_grams,
@@ -146,7 +148,7 @@ def audit_reference_pool() -> dict[str, Any]:
                 "path": str(path.relative_to(REPO_ROOT)).replace("\\", "/"),
                 "rows": len(rows),
                 "unique_ids": len(ids),
-                "sha256": sha256_file(path),
+                "sha256": canonical_text_sha256(path),
             }
         )
     expected = set().union(*manifest_ids.values())
@@ -322,7 +324,7 @@ def audit_cutoff(*, live: bool = False) -> dict[str, Any]:
             recorded.get("latest_published_utc") == format_utc_z(latest_dt)
             and recorded.get("latest_record_arxiv_id") == latest_row.get("arxiv_id")
             and recorded.get("row_count") == len(rows)
-            and recorded.get("sha256") == sha256_file(REPO_ROOT / rel)
+            and recorded.get("sha256") == canonical_text_sha256(REPO_ROOT / rel)
         )
         dataset_checks.append(
             {
@@ -343,7 +345,7 @@ def audit_cutoff(*, live: bool = False) -> dict[str, Any]:
     base = max([max_model, max_dataset], key=parse_utc_timestamp)
     recomputed = compute_cutoff(base, safety_margin_hours=int(source_config["safety_margin_hours"]))
     cutoff_ok = (
-        cutoffs["source_config_sha256"] == sha256_file(SOURCES_PATH)
+        cutoffs["source_config_sha256"] == canonical_text_sha256(SOURCES_PATH)
         and cutoffs["max_documented_model_cutoff_utc"] == max_model == "2021-12-15T06:35:29Z"
         and cutoffs["max_training_dataset_published_utc"] == max_dataset == "2026-10-28T04:34:32Z"
         and cutoffs["cutoff_base_utc"] == base == "2026-10-28T04:34:32Z"
@@ -452,7 +454,7 @@ def audit_cutoff(*, live: bool = False) -> dict[str, Any]:
     )
     details.update(
         {
-            "source_config_sha256_matches": cutoffs["source_config_sha256"] == sha256_file(SOURCES_PATH),
+            "source_config_sha256_matches": cutoffs["source_config_sha256"] == canonical_text_sha256(SOURCES_PATH),
             "models": proxy_records,
             "ollama_pending_external_ok": ollama_ok,
             "datasets": dataset_checks,
@@ -485,9 +487,9 @@ def audit_accepted_papers() -> dict[str, Any]:
     errors: list[str] = []
     if len(rows) != 50:
         errors.append(f"expected 50 rows, got {len(rows)}")
-    if sha256_file(CSV_PATH) != summary["outputs"]["csv_sha256"]:
+    if canonical_text_sha256(CSV_PATH) != summary["outputs"]["csv_sha256"]:
         errors.append("CSV sha256 differs from summary")
-    if CSV_PATH.stat().st_size != summary["outputs"]["csv_bytes"]:
+    if canonical_text_size(CSV_PATH) != summary["outputs"]["csv_bytes"]:
         errors.append("CSV bytes differs from summary")
     try:
         validate_recent_rows(
@@ -601,8 +603,8 @@ def audit_accepted_papers() -> dict[str, Any]:
         "passed": bool(passed),
         "details": {
             "csv_path": "m1/data/recent_test_set.csv",
-            "csv_sha256": sha256_file(CSV_PATH),
-            "csv_bytes": CSV_PATH.stat().st_size,
+            "csv_sha256": canonical_text_sha256(CSV_PATH),
+            "csv_bytes": canonical_text_size(CSV_PATH),
             "accepted_count": len(rows),
             "provenance_verified_rows": checked_rows,
             "candidate_snapshot_records": len(candidate_by_id),
@@ -839,7 +841,11 @@ def main() -> int:
     }
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    out_path.write_text(
+        json.dumps(payload, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+        newline="\n",
+    )
     for check_id, check in checks.items():
         marker = "PASS" if check["passed"] else "FAIL"
         print(f"{marker} {check_id}: {check['title']}")

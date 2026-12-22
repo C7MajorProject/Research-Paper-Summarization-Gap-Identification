@@ -3,6 +3,6 @@ wrote m1/data_cards/scitldr.md sha256=a93d0abfbbebbb65e1740e93dcf4d2ef6dc7e113a8
 wrote m1/data_cards/multixscience.md sha256=b265f10e5ff6b3a0de549e729fa96590331f185234b13f8b25ac6e86d27d31ea bytes=11400
 wrote m1/data_cards/bagels.md sha256=a0dea691b5524e59eed3de65979a9f219c7c0b0d000820d0955aecc77b9f87fb bytes=12709
 wrote m1/data_cards/limitgen.md sha256=135f9ba7603fb5d53b347032838d08233e4882727667f5f858d7342c446566ca bytes=15729
-wrote m1/data_cards/recent_test.md sha256=4d44b379ad24c55707a89e826e82dde9aa9fb5f242020d47c4c2f97df8ff12aa bytes=20768
-wrote results/M1-011/cards_summary.json sha256=f6d59ebf8de85795699ee92ca063cff804587b80d282462d121c02216c9a16ad bytes=20348
+wrote m1/data_cards/recent_test.md sha256=86ff0f246d3738fbe45f6dd38f06227f2cfad518cb6fde2c1fc7fe1d2d40ac02 bytes=20768
+wrote results/M1-011/cards_summary.json sha256=0e159af0b2b20dad4aebd36ecf390e2cbfa5d566f61bf62c77f26fd37676524b bytes=20348
 generated 6 cards; 27 source invariants passed

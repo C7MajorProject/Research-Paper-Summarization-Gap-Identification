@@ -37,6 +37,7 @@ import yaml
 from csmc07.data.recent import (
     DEFAULT_SAFETY_MARGIN_HOURS,
     REPO_ROOT,
+    canonical_text_sha256,
     compute_cutoff,
     format_utc_z,
     normalize_arxiv_id,
@@ -50,14 +51,6 @@ USER_AGENT = "csmc07-m1-009-cutoffs/1.0 (mailto:csm-c07@example.edu)"
 ATOM = "{http://www.w3.org/2005/Atom}"
 ARXIV_NS = "{http://arxiv.org/schemas/atom}"
 CUTOFF_RE = re.compile(r"(?i)(knowledge\s+cut.?off|training\s+data\s+cut.?off|pretrain\w*\s+cut.?off|data\s+cut.?off)")
-
-
-def _sha256_file(path: Path) -> str:
-    h = hashlib.sha256()
-    with path.open("rb") as fh:
-        for chunk in iter(lambda: fh.read(1024 * 1024), b""):
-            h.update(chunk)
-    return h.hexdigest()
 
 
 def fetch_bytes(
@@ -202,7 +195,7 @@ def inspect_dataset(path: Path, config_entry: dict[str, Any]) -> dict[str, Any]:
         "path": str(path.relative_to(REPO_ROOT)).replace("\\", "/")
         if path.is_relative_to(REPO_ROOT)
         else str(path),
-        "sha256": _sha256_file(path),
+        "sha256": canonical_text_sha256(path),
         "row_count": len(rows),
         "primary_training_reference": bool(config_entry.get("primary_training_reference", False)),
         "note": config_entry.get("note", ""),
@@ -319,7 +312,7 @@ def main() -> int:
         "source_config_path": str(config_path.relative_to(REPO_ROOT)).replace("\\", "/")
         if config_path.is_relative_to(REPO_ROOT)
         else str(config_path),
-        "source_config_sha256": _sha256_file(config_path),
+        "source_config_sha256": canonical_text_sha256(config_path),
         "arxiv_metadata_request": arxiv_info,
         "models": models_out,
         "training_datasets": dataset_out,
@@ -342,7 +335,11 @@ def main() -> int:
     }
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    out_path.write_text(
+        json.dumps(payload, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+        newline="\n",
+    )
 
     print(f"wrote {out_path}")
     print(

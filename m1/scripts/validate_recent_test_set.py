@@ -24,7 +24,6 @@ from __future__ import annotations
 
 import argparse
 import csv
-import hashlib
 import json
 import re
 import sys
@@ -45,6 +44,8 @@ from csmc07.data.recent import (  # noqa: E402
     RECENT_TEST_FIELDS,
     RecentTestSetError,
     TARGET_RECENT_TEST_PAPERS,
+    canonical_text_sha256,
+    canonical_text_size,
     compute_cutoff,
     duplicate_report,
     eight_gram_overlap_sets,
@@ -75,14 +76,6 @@ DEFAULT_REFERENCE_PDF_DIRS = [
 ]
 DEFAULT_PDF_DIR = REPO_ROOT / "data" / "recent_pdfs"
 SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
-
-
-def sha256_file(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as fh:
-        for chunk in iter(lambda: fh.read(1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
 
 
 def load_json(path: Path) -> Any:
@@ -209,7 +202,7 @@ def main() -> int:
     source_cfg_path = REPO_ROOT / "m1" / "data" / "model_cutoff_sources.yaml"
     report.check(
         "cutoff_source_config_hash_matches",
-        cutoffs.get("source_config_sha256") == sha256_file(source_cfg_path),
+        cutoffs.get("source_config_sha256") == canonical_text_sha256(source_cfg_path),
         {"sha256": cutoffs.get("source_config_sha256")},
     )
     models = {m["id"]: m for m in cutoffs.get("models", [])}
@@ -815,8 +808,8 @@ def main() -> int:
     output_info = summary.get("outputs", {})
     report.check(
         "summary_csv_hash_and_bytes_match",
-        output_info.get("csv_sha256") == sha256_file(csv_path)
-        and output_info.get("csv_bytes") == csv_path.stat().st_size
+        output_info.get("csv_sha256") == canonical_text_sha256(csv_path)
+        and output_info.get("csv_bytes") == canonical_text_size(csv_path)
         and output_info.get("csv_path") == "m1/data/recent_test_set.csv",
         output_info,
     )
@@ -826,8 +819,8 @@ def main() -> int:
         path = evidence_dir / name
         ok = (
             path.exists()
-            and meta.get("sha256") == sha256_file(path)
-            and meta.get("bytes") == path.stat().st_size
+            and meta.get("sha256") == canonical_text_sha256(path)
+            and meta.get("bytes") == canonical_text_size(path)
         )
         evidence_hashes_ok = evidence_hashes_ok and ok
         evidence_hash_details[name] = {"ok": ok, "sha256": meta.get("sha256")}
@@ -861,8 +854,8 @@ def main() -> int:
     input_meta = screening_log.get("inputs", {})
     report.check(
         "screening_input_hashes_and_candidate_pool_match",
-        input_meta.get("cutoffs_sha256") == sha256_file(evidence_dir / "model_cutoffs.json")
-        and input_meta.get("candidates_sha256") == sha256_file(evidence_dir / "arxiv_candidates.json")
+        input_meta.get("cutoffs_sha256") == canonical_text_sha256(evidence_dir / "model_cutoffs.json")
+        and input_meta.get("candidates_sha256") == canonical_text_sha256(evidence_dir / "arxiv_candidates.json")
         and summary.get("candidate_pool", {}).get("unique_candidates")
         == candidates_payload.get("unique_candidates")
         and summary.get("candidate_pool", {}).get("combined_rows_before_dedupe")
@@ -878,7 +871,7 @@ def main() -> int:
     report.check(
         "reference_evidence_identity_sources_match_tracked_csvs",
         all(
-            src.get("sha256") == sha256_file(REPO_ROOT / src["path"])
+            src.get("sha256") == canonical_text_sha256(REPO_ROOT / src["path"])
             for src in contamination.get("reference_identity", {}).get("sources", [])
         )
         and len(contamination.get("reference_identity", {}).get("sources", [])) == 2,
@@ -926,7 +919,7 @@ def main() -> int:
         "checks": report.checks,
         "summary": {
             "csv": str(csv_path.relative_to(REPO_ROOT)) if csv_path.is_relative_to(REPO_ROOT) else str(csv_path),
-            "csv_sha256": sha256_file(csv_path),
+            "csv_sha256": canonical_text_sha256(csv_path),
             "accepted_papers": len(rows),
             "minimum_required": MIN_RECENT_TEST_PAPERS,
             "target": TARGET_RECENT_TEST_PAPERS,
@@ -949,7 +942,11 @@ def main() -> int:
     }
     out_path = evidence_dir / "validation_report.json"
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    out_path.write_text(
+        json.dumps(result, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+        newline="\n",
+    )
     print(json.dumps(result["summary"], indent=2, ensure_ascii=False))
     print(f"checks={len(report.checks)} passed={passed}")
     if report.errors:

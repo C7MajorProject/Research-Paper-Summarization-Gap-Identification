@@ -1,6 +1,6 @@
 {
   "task": "M1-009",
-  "generated_utc": "2026-12-19T07:11:03.657264+00:00",
+  "generated_utc": "2026-12-21T18:50:31.899633+00:00",
   "passed": true,
   "errors": [],
   "checks": [
@@ -493,19 +493,19 @@
       "detail": {
         "screening_log.json": {
           "ok": true,
-          "sha256": "dc0cb8fcc7b5bdce7873bb22afbc87b4ee3f1db0fd773811345d339fc225e828"
+          "sha256": "c5803d449b7fbd58f8795cdc2d925986ff0cdd853f7f16850da29ef578c75bfb"
         },
         "licence_checks.json": {
           "ok": true,
-          "sha256": "ef7b2eb59cf301b836ac49860ca35e47c54e72d0ce3dac6553eb25778ed2c7ee"
+          "sha256": "f51b6284847f023dcb0cee7496ba07a7a7eb2510688a96efa30978f343396004"
         },
         "pdf_checks.json": {
           "ok": true,
-          "sha256": "a8511cab241b89c8c817f2db433b3dfce5212f8189efc7025b0f853dc2994428"
+          "sha256": "65c222a7306914c644b41d8fd497507649bf5019ac6af565e79bc650eba21570"
         },
         "contamination_check.json": {
           "ok": true,
-          "sha256": "6598b5f9cf484b1185965a07107d899e71ee426038e506adee6e2ce35ec0ccb3"
+          "sha256": "757edf8de3da611011fab778580c9773fdea6df4dd443a7ca011a9fd900a526f"
         }
       }
     },
@@ -565,9 +565,9 @@
       "detail": {
         "inputs": {
           "cutoffs_path": "results/M1-009/model_cutoffs.json",
-          "cutoffs_sha256": "2fceb9ce9198cf22a5261167e4ba1a28c44b6cf5f8bb77a0b4ca32edae5934b9",
+          "cutoffs_sha256": "6e1cefc413f96cecd4d99fb89f4a11b54f008e4a718eee87738a25a514ac506c",
           "candidates_path": "results/M1-009/arxiv_candidates.json",
-          "candidates_sha256": "ca70ecb0cbb03737f856b534650b7e4cf5e84501e8c81488af1cfd097f307e48",
+          "candidates_sha256": "873cc6279ddf5b3acc4569458a52058f02b6a0214e6b31e479a9c67f9cfb9ba2",
           "candidate_snapshot_generated_utc": "2026-12-19T05:51:01.240965+00:00",
           "candidate_snapshot_caveat": "Point-in-time arXiv API snapshot; used as the pinned candidate metadata source for screening. Re-running later may return new/revised papers. No PDFs downloaded."
         },
@@ -595,7 +595,7 @@
           },
           {
             "path": "m1/data/shortlist_final.csv",
-            "sha256": "0083e76f3bbe28165c620d6170cca6b5ff6d7e243e4cf2c149ca870940d7b9ad",
+            "sha256": "18c4988946ee9d0ebfc80d1f519a6779523e4310c8a597224842a180f7b23b8b",
             "rows": 30,
             "unique_arxiv_ids": 30
           }

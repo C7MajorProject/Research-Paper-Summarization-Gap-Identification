@@ -32,6 +32,27 @@ from typing import Any, Iterable
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 
+
+def canonical_text_bytes(path: Path) -> bytes:
+    """Return tracked text bytes with CRLF normalised to LF.
+
+    Committed text evidence is stored with LF line endings; hashing and byte
+    counts must not depend on whether a Windows checkout materialises CRLF.
+    Only use this for text files; binary PDFs and HTTP payloads stay raw.
+    """
+    return path.read_bytes().replace(b"\r\n", b"\n")
+
+
+def canonical_text_sha256(path: Path) -> str:
+    """SHA-256 of a tracked text file with LF-canonical line endings."""
+    return hashlib.sha256(canonical_text_bytes(path)).hexdigest()
+
+
+def canonical_text_size(path: Path) -> int:
+    """Byte length of a tracked text file with LF-canonical line endings."""
+    return len(canonical_text_bytes(path))
+
+
 DEFAULT_SAFETY_MARGIN_HOURS = 48
 MIN_RECENT_TEST_PAPERS = 30
 TARGET_RECENT_TEST_PAPERS = 50

@@ -59,6 +59,8 @@ from csmc07.data.recent import (
     TARGET_RECENT_TEST_PAPERS,
     RecentTestSetError,
     build_identity_index,
+    canonical_text_sha256,
+    canonical_text_size,
     classify_licence_url,
     dedupe_candidate_records,
     duplicate_report,
@@ -392,7 +394,7 @@ def build_reference_data(
         identity_sources.append(
             {
                 "path": _relpath(path),
-                "sha256": sha256_file(path),
+                "sha256": canonical_text_sha256(path),
                 "rows": len(rows),
                 "unique_arxiv_ids": len(
                     {normalize_arxiv_id(row.get("arxiv_id", "")) for row in rows if row.get("arxiv_id")}
@@ -534,7 +536,9 @@ def rank_candidate(record: dict[str, Any], relevance: dict[str, Any]) -> tuple[A
 def _write_json(path: Path, payload: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(
-        json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+        json.dumps(payload, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+        newline="\n",
     )
 
 
@@ -1032,9 +1036,9 @@ def main() -> int:
         "generated_utc": generated_utc,
         "inputs": {
             "cutoffs_path": _relpath(cutoffs_path),
-            "cutoffs_sha256": sha256_file(cutoffs_path),
+            "cutoffs_sha256": canonical_text_sha256(cutoffs_path),
             "candidates_path": _relpath(candidates_path),
-            "candidates_sha256": sha256_file(candidates_path),
+            "candidates_sha256": canonical_text_sha256(candidates_path),
             "candidate_snapshot_generated_utc": candidates_payload.get("generated_utc"),
             "candidate_snapshot_caveat": candidates_payload.get("snapshot_caveat"),
         },
@@ -1085,7 +1089,7 @@ def main() -> int:
         "not_checked_due_to_target_reached": max(0, len(prefilter) - checked_count),
         "validation_error": validation_error,
         "accepted_csv_path": _relpath(out_csv),
-        "accepted_csv_sha256": sha256_file(out_csv),
+        "accepted_csv_sha256": canonical_text_sha256(out_csv),
     }
     licence_payload = {
         "task": "M1-009",
@@ -1226,8 +1230,8 @@ def main() -> int:
         "local_validation_error": validation_error,
         "outputs": {
             "csv_path": _relpath(out_csv),
-            "csv_sha256": sha256_file(out_csv),
-            "csv_bytes": out_csv.stat().st_size,
+            "csv_sha256": canonical_text_sha256(out_csv),
+            "csv_bytes": canonical_text_size(out_csv),
         },
         "evidence_files": {
             "screening_log.json": "",
@@ -1256,8 +1260,8 @@ def main() -> int:
     summary["evidence_files"] = {
         name: {
             "path": _relpath(results_dir / name),
-            "sha256": sha256_file(results_dir / name),
-            "bytes": (results_dir / name).stat().st_size,
+            "sha256": canonical_text_sha256(results_dir / name),
+            "bytes": canonical_text_size(results_dir / name),
         }
         for name in filename_payloads
     }

@@ -183,7 +183,7 @@ This dataset is tracked per paper rather than as a dataset-level registry entry:
 | Reference source | SHA-256 | Rows | Unique arXiv IDs |
 |---|---|---|---|
 | `m1/data/corpus_manifest.csv` | 6271a8ed9b0d017ebb1ccf8a64a4126c666d5d137aa8e5b2a1e2038909db9b23 | 26 | 26 |
-| `m1/data/shortlist_final.csv` | 0083e76f3bbe28165c620d6170cca6b5ff6d7e243e4cf2c149ca870940d7b9ad | 30 | 30 |
+| `m1/data/shortlist_final.csv` | 18c4988946ee9d0ebfc80d1f519a6779523e4310c8a597224842a180f7b23b8b | 30 | 30 |
 
 | Check | Value |
 |---|---|
@@ -257,13 +257,13 @@ Tracked evidence files and hashes computed by the generator:
 | `m1/data/licence_registry.yaml` | 96017e6fcc2e8d02532755271daa67ecd083681ee4bd7d183225100555653b76 | 8796 |
 | `m1/data/recent_test_set.csv` | f7df5529506efb13417f5b2b4e5a3b1a8379c8ed6146851ec093a5fa9b759cc5 | 28460 |
 | `m1/data/model_cutoff_sources.yaml` | dc25ee0a424ff5955810d27f68b907c77668321c76b3079fd4feff9cfd8204eb | 3276 |
-| `results/M1-009/summary.json` | c3b67a25ac33797c86e066aceae641e75684e43af8a2685f1ade54e2e97b2ee7 | 3852 |
-| `results/M1-009/model_cutoffs.json` | 4ef745fff9aae7a2203eda9fcac117951695384ee9ab165a8a8d624cb21d3af8 | 15115 |
-| `results/M1-009/validation_report.json` | b72a88632dd71dc518f40d94b8448cbad65164bce1d2c6a70b0696e27137ed80 | 18942 |
-| `results/M1-009/final_audit.json` | c711c22b0d361f91dc77fecfdf5dd3e735604aeb2bb9371aff586248d1d8cedf | 15751 |
-| `results/M1-009/contamination_check.json` | e4e6f863d15160196f423127fbfb27978c8a928ce1eab53a519908adfdc598b2 | 151211 |
+| `results/M1-009/summary.json` | 023763cdaa8353a7ea9a9b8654415bd060aaca34128a37fe9298bea385b14e64 | 3852 |
+| `results/M1-009/model_cutoffs.json` | 6e1cefc413f96cecd4d99fb89f4a11b54f008e4a718eee87738a25a514ac506c | 15115 |
+| `results/M1-009/validation_report.json` | a643ed9670748f8934dece17939341789cdecf9a1d91a2c1d7317c88119a0db0 | 18942 |
+| `results/M1-009/final_audit.json` | 616b972b030dd9de19191d2442592de12ec371ca29c047799ea329b992c896e9 | 10303 |
+| `results/M1-009/contamination_check.json` | 757edf8de3da611011fab778580c9773fdea6df4dd443a7ca011a9fd900a526f | 151211 |
 | `results/M1-009/arxiv_candidates.json` | 873cc6279ddf5b3acc4569458a52058f02b6a0214e6b31e479a9c67f9cfb9ba2 | 2438931 |
-| `results/M1-009/screening_log.json` | 75af68f4791ff4c1123cd66639b2faaaccdbbcf5ccc456bc0a7ff7a1d84b8093 | 220950 |
+| `results/M1-009/screening_log.json` | c5803d449b7fbd58f8795cdc2d925986ff0cdd853f7f16850da29ef578c75bfb | 220950 |
 | `m1/data/corpus_manifest.csv` | 6271a8ed9b0d017ebb1ccf8a64a4126c666d5d137aa8e5b2a1e2038909db9b23 | 12608 |
 | `m1/data/shortlist_final.csv` | 18c4988946ee9d0ebfc80d1f519a6779523e4310c8a597224842a180f7b23b8b | 23186 |
 | `m1/reports/CONTAMINATION_CONTROL.md` | 60aa8ab8f750ec5eb1d24c029d79cd0a6a0e0a1c6c25bc244fd81ebb6cacc772 | 17138 |
