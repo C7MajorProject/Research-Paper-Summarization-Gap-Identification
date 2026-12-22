@@ -2,7 +2,7 @@
 
 CSM-C07 is a Python project for summarizing scientific research papers and identifying evidence-supported research gaps. It is being developed as a modular pipeline: PDF ingestion, structured parsing, summarization, limitation/future-work extraction, cross-paper comparison, and gap synthesis.
 
-This repository is not a complete end-to-end application yet. The current branch contains implemented and tested M0-M2 foundations, M1 dataset and protocol work, and a preserved legacy gap prototype. M3 model experiments have not been run or claimed.
+This repository is not a complete end-to-end summarization application yet. The current branch contains implemented and tested M0-M2 foundations, M1 dataset and protocol work, and a preserved legacy gap prototype. M3 model training and experiments have not been run or claimed.
 
 ## Current implementation
 
@@ -12,11 +12,24 @@ This repository is not a complete end-to-end application yet. The current branch
   - Validates PDF magic bytes, file size, page count, encryption, and corruption.
   - Assigns a SHA-256-based content ID and stores files atomically.
   - Uses stable error codes such as `NOT_PDF`, `TOO_LARGE`, `ENCRYPTED`, `CORRUPT`, and `NOT_FOUND`.
+  - Concurrent identical ingests are serialized per destination and use `os.replace` retry protection.
 - **PDF parsing**
   - PyMuPDF extracts title, authors, abstract, sections, paragraphs, references, boxes, and citation contexts.
   - GROBID/TEI parsing converts structured TEI XML to the repository's `ParsedPaper` contract.
   - `ParserRouter` tries GROBID first, applies a quality gate, and falls back to PyMuPDF.
   - Parsed output is cached by paper SHA-256 and parser version.
+- **Chunking and embeddings**
+  - Section-bounded paragraph packing creates provenance-preserving chunks.
+  - Oversize paragraphs fall back to sentence, word, and character/token splits.
+  - Real `sentence-transformers/all-MiniLM-L6-v2` 384-dimensional embeddings are cached by text SHA-1 and model name.
+- **Retrieval and links**
+  - Semantic Scholar HTTP access implements retry/backoff, pagination, caching, and optional API-key authentication.
+  - Normalization and union-find deduplication use DOI, arXiv, Semantic Scholar IDs, and constrained weak title matching.
+  - Open-access PDF fetching applies the M1 licence registry/manifest guard and cross-checks references/citations.
+- **Storage and pipeline**
+  - SQLAlchemy persistence supports SQLite by default and URL overrides through `CSMC07_DATABASE_URL`.
+  - `run_batch` performs ordered, per-paper isolated stages and records stage timings and run/config state.
+  - FastAPI exposes paper, search, batch, links, export, and explicit unavailable-analysis endpoints.
 - **Structured contracts**
   - Pydantic models and exported JSON Schemas cover paper records, ingestion, parsing, summaries, evidence, gap analysis, comparisons, and batch results.
 - **Dataset and licence controls**
@@ -36,10 +49,12 @@ This repository is not a complete end-to-end application yet. The current branch
 ### Not implemented or not yet validated
 
 - Transformer fine-tuning and M3 summarization experiments.
-- Production retrieval, citation graph, and Semantic Scholar integration.
-- Cross-paper comparison and gap synthesis modules.
-- FastAPI service and frontend/UI.
-- Live GROBID validation; Docker setup is present, but live execution remains environment-dependent.
+- Production-grade cross-paper gap synthesis and evidence-grounded summarizer output.
+- The optional legacy gap-engine/legacy analyzer bridge; unavailable endpoints return explicit 501 responses.
+- Frontend/UI.
+- Stock Papermage `CoreRecipe`, full Papermage comparison, and human-approved parser/gap gold.
+- PostgreSQL smoke testing and production deployment.
+- Owner acceptance and several external dataset/licence approvals.
 - Human approval for numeric targets, dataset licences, shortlist decisions, and several protocol items.
 - Full contamination validity until all model cutoffs, including the Ollama cutoff, are resolved.
 
@@ -64,13 +79,25 @@ Structured ParsedPaper
    references, boxes, citation contexts)
           |
           v
-Summarization + element extraction (planned M3/M5)
+SHA-256/parser-version cache
           |
           v
-Cross-paper comparison (planned M6-M7)
+Section-bounded chunks
           |
           v
-Evidence-linked research-gap report
+Optional MiniLM embeddings + SQLite cache
+          |
+          v
+Optional Semantic Scholar search / graph / PDF fetch
+          |
+          v
+Dedup + related-paper cross-check
+          |
+          v
+Batch pipeline, stage timings, JSON/Markdown exports
+          |
+          v
+Summarization + gap synthesis (not implemented; explicit 501/unavailable responses)
 ```
 
 For a live or uploaded PDF, the parser router:
@@ -90,9 +117,11 @@ For a live or uploaded PDF, the parser router:
 | PDF parsing | PyMuPDF |
 | XML/TEI parsing | GROBID 0.8.1, lxml |
 | HTTP | httpx, respx for mocked tests |
-| Storage | SQLite-compatible SQLAlchemy (configured for local development) |
-| API (planned) | FastAPI, Uvicorn |
 | Text utilities | NFKD normalization, regex heading normalization, RapidFuzz |
+| Retrieval | httpx/respx, Semantic Scholar REST API |
+| Embeddings | Sentence Transformers / `all-MiniLM-L6-v2` |
+| Storage | SQLAlchemy 2, SQLite by default |
+| API | FastAPI, Uvicorn |
 | Transformer models (planned/researched) | T5, BART, PEGASUS, LED, LongT5, local LLM/Ollama |
 | Metrics | ROUGE, BERTScore |
 | Testing | pytest |
@@ -117,6 +146,20 @@ Dependency details are in `pyproject.toml` and `requirements.lock`.
 - The router uses configurable thresholds for title presence, section count, and body-character count.
 - PyMuPDF is the fallback parser.
 - Cache keys combine paper SHA-256, parser name, and parser version.
+
+### Chunking and embeddings
+
+- The chunker packs whole paragraphs within a section, never across section boundaries.
+- Oversize paragraphs use sentence splitting, word splitting, and then tokenizer-sized character pieces.
+- Chunk IDs are deterministic (`{paper_id}:{parser}:{sequence}`) and preserve paragraph/page/box provenance.
+- Embeddings use lazy `all-MiniLM-L6-v2` loading and a cache keyed by text SHA-1 plus model name.
+
+### Retrieval and deduplication
+
+- Semantic Scholar responses are normalized to DOI, arXiv, S2 ID, title, authors, year, and canonical paper keys.
+- Deduplication uses union-find: strong merges use DOI/arXiv/S2 equality; weak merges require year distance at most 1, title token-set similarity at least 95, matching first-author surname or missing authors, and never merge explicit Part I/II variants.
+- OA PDF fetching is deny-by-default and permits only explicit registry/manifest-cleared licences.
+- Reference and citation links use DOI exact matching, title fuzzy matching with year constraints, and raw-text fallback.
 
 ### Legacy gap prototype
 
@@ -151,6 +194,12 @@ These are proposal documents and hypotheses, not completed experiments.
 src/csmc07/       Core Python package
   ingestion/      PDF validation and atomic storage
   parsing/        GROBID, PyMuPDF, TEI, routing, and text utilities
+  chunking.py     Section-bounded, provenance-preserving chunks
+  analysis/       MiniLM embedding service and cache
+  retrieval/      Semantic Scholar client, dedup, PDF fetch, graph, and links
+  storage/        SQLAlchemy models and repository
+  pipeline.py     Isolated batch pipeline and stage timings
+  api/            FastAPI papers, search, batch, and legacy routes
   data/           Dataset loaders, label mapping, licence gates, and splits
   licences.py     Licence registry controls
   manifest.py     Corpus manifest helpers
@@ -171,6 +220,30 @@ results/          Task evidence, test logs, and generated reports
 docker/           GROBID Docker Compose configuration
 .github/workflows/CI workflow
 ```
+
+## Tests and verification evidence
+
+The branch distinguishes automated execution, provisional quality scores, human validation, and owner acceptance.
+
+| Check | Recorded result | Evidence |
+|---|---|---|
+| Full M2 suite | **498 passed**; offline e2e 5 passed; live-GROBID e2e 2 passed | `results/M2-070/full_test_log.txt`, `integration_offline_test_log.txt`, `integration_grobid_test_log.txt` |
+| PDF ingestion | 15/15 robustness cases passed; 26/26 corpus PDFs ingested | `results/VALIDATION/phase2/ingestion_robustness.json` |
+| PyMuPDF | 30/30 real-PDF parses and 30/30 schema-valid; parser quality is provisional until human heading review | `results/VALIDATION/phase2/realpdf_pymupdf.json` |
+| GROBID | 30/30 live parses and 30/30 schema-valid; 1 residual reference leak and missing paragraph boxes | `results/VALIDATION/phase2/realpdf_grobid.json`, `results/M2-022/` |
+| Papermage/VILA | 4/4 reference-PDF subset passed; stock CoreRecipe and the full 30-PDF run remain blocked | `results/VALIDATION/phase2/papermage_vila_results.json`, `papermage` docs in the remediation report |
+| Retrieval | 80 unit tests passed; 50-pair dedup P=R=1.0; 10/10 OA PDF fetches; 333/435 parsed references matched across 9 OK papers | `docs/M2_RETRIEVAL_REPORT.md`, `results/M2-040/` through `results/M2-046/` |
+| Storage, chunks, pipeline, API | 12 storage, 18 chunk/embedding, 11 pipeline, and 20 API tests passed | `results/M2-047/test_log.txt`, `results/M2-050/test_log.txt`, `results/M2-062/test_log.txt`, `results/M2-063/test_log.txt` |
+
+Primary verification reports:
+
+- `docs/M2_COMPLETION_REPORT.md` — M2 implementation and end-to-end evidence.
+- `results/VALIDATION/reports/M2_REMEDIATION_REPORT.md` — parser, GROBID, Papermage, and retrieval remediation.
+- `results/VALIDATION/reports/M2_TEST_REPORT.md` and `M2_VALIDATION_AUDIT.md` — independent test and validation findings.
+- `results/VALIDATION/reports/TRACEABILITY_MATRIX.md` — requirement-to-evidence traceability.
+- `results/VALIDATION/reports/LATENCY_RESOURCE_REPORT.md` — parser latency and resource measurements.
+- `results/VALIDATION/reports/FAILED_TEST_REPORT.md` and `BLOCKER_REGISTER.md` — failures and open blockers.
+- `results/VALIDATION/reports/M3_READINESS_REPORT.md` — M3 is not implemented or runnable in the current branch.
 
 ## Getting started
 
@@ -241,10 +314,11 @@ Live GROBID tests are marked with the `grobid` pytest marker and are not enabled
 
 The branch currently has:
 
-- M2 PDF/ingestion/parsing foundations that are implemented and tested.
+- M2 ingestion, parsing, chunking/embeddings, retrieval/links, SQLite storage, batch pipeline, API, and e2e foundations implemented and tested.
+- 498 full-suite tests recorded in the M2 completion evidence; parser human-gold and owner acceptance remain pending.
 - M1 dataset licences, protocols, cards, splits, and contamination controls that are implemented and tested.
 - Several external and human approvals still pending.
-- No validated M3 summarization or gap-synthesis results.
+- No implemented M3 summarization/long-context/local-LLM training or evaluation; no validated M3 comparison results.
 
 ## License
 
