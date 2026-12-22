@@ -1,0 +1,44 @@
+{
+  "arxiv": {
+    "repo": "armancohan/long-summarization",
+    "url": "https://api.github.com/repos/armancohan/long-summarization/license",
+    "status": 200,
+    "spdx_id": "Apache-2.0",
+    "name": "Apache License 2.0",
+    "html_url": "https://github.com/armancohan/long-summarization/blob/master/LICENSE"
+  },
+  "scitldr": {
+    "repo": "allenai/scitldr",
+    "url": "https://api.github.com/repos/allenai/scitldr/license",
+    "status": 200,
+    "spdx_id": "Apache-2.0",
+    "name": "Apache License 2.0",
+    "html_url": "https://github.com/allenai/scitldr/blob/master/LICENSE"
+  },
+  "multixscience": {
+    "repo": "yaolu/Multi-XScience",
+    "url": "https://api.github.com/repos/yaolu/Multi-XScience/license",
+    "status": 200,
+    "spdx_id": "MIT",
+    "name": "MIT License",
+    "html_url": "https://github.com/yaolu/Multi-XScience/blob/master/LICENSE"
+  },
+  "bagels": {
+    "repo": "IbrahimAlAzhar/BAGELS_Limitation_Gen",
+    "url": "https://api.github.com/repos/IbrahimAlAzhar/BAGELS_Limitation_Gen/license",
+    "status": 404,
+    "error": "Not Found"
+  },
+  "limitgen": {
+    "repo": "yale-nlp/LimitGen",
+    "url": "https://api.github.com/repos/yale-nlp/LimitGen/license",
+    "status": 404,
+    "error": "Not Found"
+  },
+  "futuregen": {
+    "repo": "IbrahimAlAzhar/FutureWorkGeneration",
+    "url": "https://api.github.com/repos/IbrahimAlAzhar/FutureWorkGeneration/license",
+    "status": 404,
+    "error": "Not Found"
+  }
+}

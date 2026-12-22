@@ -1,0 +1,89 @@
+script: src/inspect_arxivraw_xml.py
+ran_at_utc: 2026-12-18T18:22:38.640500+00:00
+argv: python src/inspect_arxivraw_xml.py
+exit_code: 0
+timed_out: False
+duration_s: 0.263
+--- stdout ---
+
+=================================================================
+FILE: reference/arxivraw_nlin_0608019.xml
+=================================================================
+
+ROOT ELEMENT: OAI-PMH
+
+ALL XML TAGS AND VALUES:
+OAI-PMH ATTRIBUTES: {'{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd'}
+responseDate: 2026-11-07T11:11:09Z
+request: http://oaipmh.arxiv.org/oai
+request ATTRIBUTES: {'verb': 'GetRecord', 'identifier': 'oai:arXiv.org:nlin/0608019', 'metadataPrefix': 'arXivRaw'}
+identifier: oai:arXiv.org:nlin/0608019
+datestamp: 2009-11-11
+setSpec: physics:nlin:CD
+arXivRaw ATTRIBUTES: {'{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://arxiv.org/OAI/arXivRaw/ https://oaipmh.arxiv.org/OAI/arXivRaw.xsd'}
+id: nlin/0608019
+submitter: Kenfack Anatole
+version ATTRIBUTES: {'version': 'v1'}
+date: Thu, 10 Aug 2006 12:25:24 GMT
+size: 226kb
+title: Bifurcations and sudden current change in ensembles of classically chaotic ratchets
+authors: Anatole Kenfack, Sean Sweetnam, and Arjendu K. Pattanayak
+categories: nlin.CD
+comments: 8 pages, 9 figures
+doi: 10.1103/PhysRevE.75.056215
+abstract: In \prl 84, 258 (2000), Mateos conjectured that current reversal in a classical deterministic ratchet is associated with bifurcations from chaotic to periodic regimes. This is based on the comparison of the current and the bifurcation diagram as a function of a given parameter for a periodic asymmet
+
+LICENCE-RELATED INFORMATION:
+responseDate : 2026-11-07T11:11:09Z
+datestamp : 2009-11-11
+version : 
+date : Thu, 10 Aug 2006 12:25:24 GMT
+
+XML INSPECTION COMPLETED.
+
+=================================================================
+FILE: reference/arxivraw_hep-ph_0605279.xml
+=================================================================
+
+ROOT ELEMENT: OAI-PMH
+
+ALL XML TAGS AND VALUES:
+OAI-PMH ATTRIBUTES: {'{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd'}
+responseDate: 2026-11-07T11:11:10Z
+request: http://oaipmh.arxiv.org/oai
+request ATTRIBUTES: {'verb': 'GetRecord', 'identifier': 'oai:arXiv.org:hep-ph/0605279', 'metadataPrefix': 'arXivRaw'}
+identifier: oai:arXiv.org:hep-ph/0605279
+datestamp: 2008-11-26
+setSpec: physics:hep-ph
+arXivRaw ATTRIBUTES: {'{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://arxiv.org/OAI/arXivRaw/ https://oaipmh.arxiv.org/OAI/arXivRaw.xsd'}
+id: hep-ph/0605279
+submitter: Masashi Wakamatsu
+version ATTRIBUTES: {'version': 'v1'}
+date: Fri, 26 May 2006 03:48:14 GMT
+size: 108kb
+version ATTRIBUTES: {'version': 'v2'}
+date: Mon, 07 Aug 2006 01:24:56 GMT
+size: 109kb
+title: Generalized form factors, generalized parton distributions and the spin contents of the nucleon
+authors: M.Wakamatsu and Y.Nakakoji
+categories: hep-ph
+comments: Final version accepted for publication in Phys. Rev. D
+report-no: OU-HET-561
+journal-ref: Phys.Rev.D74:054006,2006
+doi: 10.1103/PhysRevD.74.054006
+abstract: With a special intention of clarifying the underlying spin contents of the nucleon, we investigate the generalized form factors of the nucleon, which are defined as the $n$-th $x$-moments of the generalized parton distribution functions, within the framework of the chiral quark soliton model. A part
+
+LICENCE-RELATED INFORMATION:
+responseDate : 2026-11-07T11:11:10Z
+datestamp : 2008-11-26
+version : 
+date : Fri, 26 May 2006 03:48:14 GMT
+version : 
+date : Mon, 07 Aug 2006 01:24:56 GMT
+
+XML INSPECTION COMPLETED.
+
+--- stderr ---
+
+--- file changes vs original (isolated copy) ---
+(no files changed)

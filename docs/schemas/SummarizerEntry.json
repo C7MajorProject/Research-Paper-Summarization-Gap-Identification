@@ -1,0 +1,69 @@
+{
+  "properties": {
+    "name": {
+      "title": "Name",
+      "type": "string"
+    },
+    "family": {
+      "enum": [
+        "bart",
+        "t5",
+        "pegasus",
+        "led",
+        "longt5",
+        "ollama"
+      ],
+      "title": "Family",
+      "type": "string"
+    },
+    "base_checkpoint": {
+      "title": "Base Checkpoint",
+      "type": "string"
+    },
+    "adapter_path": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Adapter Path"
+    },
+    "dataset": {
+      "title": "Dataset",
+      "type": "string"
+    },
+    "run_summary_path": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Run Summary Path"
+    },
+    "generation": {
+      "title": "Generation",
+      "type": "object"
+    },
+    "max_source_tokens": {
+      "default": 1024,
+      "title": "Max Source Tokens",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "name",
+    "family",
+    "base_checkpoint",
+    "dataset"
+  ],
+  "title": "SummarizerEntry",
+  "type": "object"
+}

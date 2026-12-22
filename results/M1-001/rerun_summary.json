@@ -1,0 +1,627 @@
+{
+  "task": "M1-001",
+  "created_utc": "2026-12-18T18:22:43.473290+00:00",
+  "source_dir": "Gnana Prasuna",
+  "inventory_file_count": 80,
+  "script_count": 49,
+  "rerun_count": 22,
+  "not_rerun_count": 27,
+  "scripts": [
+    {
+      "script": "reference/scientific_papers.py",
+      "category": "NOT-RERUN",
+      "reason": "library copy of HF datasets scientific_papers loader (Apache-2.0 header); not an executable audit script",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/analyze_limitgen_annotation_counts.py",
+      "category": "NOT-RERUN",
+      "reason": "requires huggingface_hub download of yale-nlp/LimitGen files (network/HF); data not stored locally",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/audit_dataset_identifiers.py",
+      "category": "NOT-RERUN",
+      "reason": "requires datasets streaming of armanc/scientific_papers (network/HF; large remote dataset)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/audit_m1_3_dataset_licenses.py",
+      "category": "NOT-RERUN",
+      "reason": "requires Hugging Face Hub API access for BAGELS/LimitGen metadata (network/HF)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/batch_license_checker.py",
+      "category": "NOT-RERUN",
+      "reason": "fetches arXiv/PMC OAI-PMH records over network (network)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/check_arxiv_license.py",
+      "category": "NOT-RERUN",
+      "reason": "fetches arXiv OAI-PMH record over network and rewrites local XML (network)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/classify_pubmed_licenses.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.295,
+      "stdout_first_lines": [
+        "PUBMED LICENCE CLASSIFICATION",
+        "=======================================================",
+        "Records classified: 5",
+        "All five records remain pending_review.",
+        "Original rights statements preserved.",
+        "File: reference\\batch_license_results.csv"
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [
+        "CHANGED: reference/batch_license_results.csv (orig 11 lines, rerun 11 lines; first differences:\n  line 7: - 'PMC3872579,PubMed,To assess the effects of nutritional intervention based on advocacy approach on malnutrition status among school-aged children in Shiraz,\"Copy' / + 'PMC3872579,PubMed,To assess the effects of nutritional intervention based on advocacy approach on malnutrition status among school-aged children in Shiraz,\"Copy'\n  line 8: - 'PMC3770628,PubMed,Intravenous iron monotherapy for the treatment of non-iron-deficiency anemia in cancer patients undergoing chemotherapy: a pilot study,\"© 2013' / + 'PMC3770628,PubMed,Intravenous iron monotherapy for the treatment of non-iron-deficiency anemia in cancer patients undergoing chemotherapy: a pilot study,\"© 2013'\n  line 9: - 'PMC5330001,PubMed,Severe Tardive Dystonia on Low Dose Short Duration Exposure to Atypical Antipsychotics: Factors Explored,\"Copyright: © 2017 Indian Journal of ' / + 'PMC5330001,PubMed,Severe Tardive Dystonia on Low Dose Short Duration Exposure to Atypical Antipsychotics: Factors Explored,\"Copyright: © 2017 Indian Journal of '\n  line 10: - 'PMC4386667,PubMed,Immune Signaling and Antimicrobial Peptide Expression in Lepidoptera,\"© 2013 by the authors; licensee MDPI, Basel, Switzerland. This article i' / + 'PMC4386667,PubMed,Immune Signaling and Antimicrobial Peptide Expression in Lepidoptera,\"© 2013 by the authors; licensee MDPI, Basel, Switzerland. This article i'\n  line 11: - 'PMC4307954,PubMed,Cough syncope in a 43-year-old woman with glomus jugulare tumor(),© 2014 The Authors This is an open access article under the CC BY-NC-ND lice' / + 'PMC4307954,PubMed,Cough syncope in a 43-year-old woman with glomus jugulare tumor(),© 2014 The Authors This is an open access article under the CC BY-NC-ND lice')"
+      ],
+      "log": "results/M1-001/rerun/src__classify_pubmed_licenses.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "sets PubMed licence classification in batch_license_results.csv"
+    },
+    {
+      "script": "src/collect_m1_4_recent_papers.py",
+      "category": "NOT-RERUN",
+      "reason": "queries arXiv API over network and overwrites candidate JSON/CSV/XML (network)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/collect_m1_4_targeted_papers.py",
+      "category": "NOT-RERUN",
+      "reason": "queries arXiv API over network and overwrites candidate JSON/CSV/XML (network)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/compare_m1_4_collections.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.352,
+      "stdout_first_lines": [
+        "======================================================================",
+        "M1.4 BROAD AND TARGETED COLLECTION COMPARISON",
+        "======================================================================",
+        "",
+        "1. COLLECTION SIZES",
+        "Broad collection: 200"
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [],
+      "log": "results/M1-001/rerun/src__compare_m1_4_collections.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "reads M1.4 candidate JSONs; writes overlap CSV"
+    },
+    {
+      "script": "src/create_bagels_report.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.29,
+      "stdout_first_lines": [
+        "=================================================================",
+        "BAGELS INSPECTION REPORT GENERATED",
+        "=================================================================",
+        "Output file: reference\\BAGELS_INSPECTION_REPORT.md",
+        "Report size: 3797 bytes",
+        "Report generation completed successfully."
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [
+        "IDENTICAL after normalising dates: reference/BAGELS_INSPECTION_REPORT.md"
+      ],
+      "log": "results/M1-001/rerun/src__create_bagels_report.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "renders BAGELS report from hard-coded text (no data inputs)"
+    },
+    {
+      "script": "src/create_license_registry.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.308,
+      "stdout_first_lines": [
+        "LICENCE REGISTRY CREATED",
+        "File: reference\\licence_registry.csv",
+        "Records: 2",
+        "PubMed sample: recorded with licence conditions",
+        "arXiv sample: excluded pending reuse permission"
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [],
+      "log": "results/M1-001/rerun/src__create_license_registry.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "writes 2-row licence_registry.csv (hard-coded examples)"
+    },
+    {
+      "script": "src/create_limitgen_report.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.297,
+      "stdout_first_lines": [
+        "===========================================================================",
+        "LIMITGEN INSPECTION REPORT GENERATED",
+        "===========================================================================",
+        "Output file: reference\\LIMITGEN_INSPECTION_REPORT.md",
+        "Report size: 7098 bytes",
+        "Report generation completed successfully."
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [],
+      "log": "results/M1-001/rerun/src__create_limitgen_report.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "renders LIMITGEN report from hard-coded text (no data inputs)"
+    },
+    {
+      "script": "src/create_m1_3_selection_matrix.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.291,
+      "stdout_first_lines": [
+        "=================================================================",
+        "M1.3 DATASET SELECTION MATRIX GENERATED",
+        "=================================================================",
+        "Output: reference\\M1_3_DATASET_SELECTION_MATRIX.md",
+        "Size: 3651 bytes",
+        "Status: Candidate selection documented."
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [
+        "IDENTICAL after normalising dates: reference/M1_3_DATASET_SELECTION_MATRIX.md"
+      ],
+      "log": "results/M1-001/rerun/src__create_m1_3_selection_matrix.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "renders M1.3 selection matrix from hard-coded text"
+    },
+    {
+      "script": "src/create_m1_4_manual_review_shortlist.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.31,
+      "stdout_first_lines": [
+        "======================================================================",
+        "M1.4 MANUAL REVIEW SHORTLIST",
+        "======================================================================",
+        "",
+        "SCREENING COUNTS",
+        "----------------------------------------------------------------------"
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [
+        "CHANGED: reference/m1_4_manual_review_shortlist.csv (orig 31 lines, rerun 31 lines; first differences:\n  line 2: - '2609.05505,2609.05505v1,SciLitBench: Benchmark and Design Principles for LLM-Powered Systematic Literature Reviews,2026-08-29T00:04:34Z,cs.AI,5,scientific_liter' / + '2609.05505,2609.05505v1,SciLitBench: Benchmark and Design Principles for LLM-Powered Systematic Literature Reviews,2026-08-29T00:04:34Z,cs.AI,5,scientific_liter'\n  line 3: - '2608.11973,2608.11973v2,Sci-Surf: Navigating Scientific Literature Discovery through Human Feedback and Intelligent Summarization,2026-08-12T12:02:17Z,cs.IR,5,s' / + '2608.11973,2608.11973v2,Sci-Surf: Navigating Scientific Literature Discovery through Human Feedback and Intelligent Summarization,2026-08-12T12:02:17Z,cs.IR,5,s'\n  line 4: - '2608.26150,2608.26150v1,Leveraging Large Language Models for Systematic Literature Review of Disease Spread Models,2026-07-01T15:15:16Z,cs.AI,5,scientific_liter' / + '2608.26150,2608.26150v1,Leveraging Large Language Models for Systematic Literature Review of Disease Spread Models,2026-07-01T15:15:16Z,cs.AI,5,scientific_liter'\n  line 5: - '2606.05494,2606.05494v4,A Multi-Model Metric-based Selection Framework for Abstractive Text summarization,2026-06-03T22:34:40Z,cs.CL,5,summarization; limitation' / + '2606.05494,2606.05494v4,A Multi-Model Metric-based Selection Framework for Abstractive Text summarization,2026-06-03T22:34:40Z,cs.CL,5,summarization; limitation'\n  line 6: - '2606.05436,2606.05436v1,Ten Headache Specialists versus Artificial Intelligence for Clinical Literature Summarization: A Critical Evaluation and Comparison,2026' / + '2606.05436,2606.05436v1,Ten Headache Specialists versus Artificial Intelligence for Clinical Literature Summarization: A Critical Evaluation and Comparison,2026'\n  line 7: - '2606.03867,2606.03867v2,A Training-Free Mixture-of-Agents Framework for Multi-Document Summarization using LLMs and Knowledge Graphs,2026-06-02T16:39:07Z,cs.CL,' / + '2606.03867,2606.03867v2,A Training-Free Mixture-of-Agents Framework for Multi-Document Summarization using LLMs and Knowledge Graphs,2026-06-02T16:39:07Z,cs.CL,'\n  line 8: - '2604.15385,2604.15385v1,Prompt-Driven Code Summarization: A Systematic Literature Review,2026-04-16T03:25:28Z,cs.SE,5,summarization; scientific_literature; retr' / + '2604.15385,2604.15385v1,Prompt-Driven Code Summarization: A Systematic Literature Review,2026-04-16T03:25:28Z,cs.SE,5,summarization; scientific_literature; retr'\n  line 9: - '2604.11307,2604.11307v1,PaperScope: A Multi-Modal Multi-Document Benchmark for Agentic Deep Research Across Massive Scientific Papers,2026-04-13T11:07:08Z,cs.AI' / + '2604.11307,2604.11307v1,PaperScope: A Multi-Modal Multi-Document Benchmark for Agentic Deep Research Across Massive Scientific Papers,2026-04-13T11:07:08Z,cs.AI')"
+      ],
+      "log": "results/M1-001/rerun/src__create_m1_4_manual_review_shortlist.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "builds 30-row PENDING shortlist from targeted screening CSV"
+    },
+    {
+      "script": "src/create_m1_4_screening_report.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.285,
+      "stdout_first_lines": [
+        "===========================================================================",
+        "M1.4 MANUAL SCREENING REPORT CREATED",
+        "===========================================================================",
+        "Total reviewed: 30",
+        "INCLUDE: 8",
+        "MAYBE: 15"
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [
+        "IDENTICAL after normalising dates: reference/M1_4_MANUAL_SCREENING_REPORT.md"
+      ],
+      "log": "results/M1-001/rerun/src__create_m1_4_screening_report.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "renders screening report from shortlist CSV"
+    },
+    {
+      "script": "src/create_pubmed_compatibility_review.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.272,
+      "stdout_first_lines": [
+        "PUBMED PROJECT-USE COMPATIBILITY REVIEW",
+        "============================================================",
+        "Records updated: 5",
+        "Use-case reviews marked requires_review.",
+        "Final permission decisions remain not_determined.",
+        "File: reference\\batch_license_results.csv"
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [
+        "CHANGED: reference/batch_license_results.csv (orig 11 lines, rerun 11 lines; first differences:\n  line 8: - 'PMC3770628,PubMed,Intravenous iron monotherapy for the treatment of non-iron-deficiency anemia in cancer patients undergoing chemotherapy: a pilot study,\"© 2013' / + 'PMC3770628,PubMed,Intravenous iron monotherapy for the treatment of non-iron-deficiency anemia in cancer patients undergoing chemotherapy: a pilot study,\"© 2013')"
+      ],
+      "log": "results/M1-001/rerun/src__create_pubmed_compatibility_review.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "adds compatibility-review columns to batch CSV"
+    },
+    {
+      "script": "src/extract_license_sample_ids.py",
+      "category": "NOT-RERUN",
+      "reason": "requires reference/arxiv-dataset.zip and reference/pubmed-dataset.zip (archives not present in repo)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/generate_m1_1_report.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.232,
+      "stdout_first_lines": [
+        "M1.1 CONSOLIDATED REPORT GENERATED",
+        "=======================================================",
+        "Total pilot records: 10",
+        "arXiv: 5",
+        "PubMed: 5",
+        "Report: reference\\M1_1_DATASET_AND_LICENSING_REPORT.md"
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [
+        "IDENTICAL after normalising dates: reference/M1_1_DATASET_AND_LICENSING_REPORT.md"
+      ],
+      "log": "results/M1-001/rerun/src__generate_m1_1_report.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "renders M1.1 report from batch CSV + hard-coded text"
+    },
+    {
+      "script": "src/generate_pubmed_license_report.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.253,
+      "stdout_first_lines": [
+        "PUBMED LICENCE AUDIT REPORT GENERATED",
+        "=======================================================",
+        "Articles included: 5",
+        "Report: reference\\PUBMED_LICENSE_AUDIT_REPORT.md",
+        "Permission decisions: pending",
+        "Report generation completed."
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [
+        "IDENTICAL after normalising dates: reference/PUBMED_LICENSE_AUDIT_REPORT.md"
+      ],
+      "log": "results/M1-001/rerun/src__generate_pubmed_license_report.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "renders PubMed licence report from batch CSV"
+    },
+    {
+      "script": "src/inspect_arxiv.py",
+      "category": "NOT-RERUN",
+      "reason": "requires datasets streaming of armanc/scientific_papers (network/HF)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/inspect_arxivraw_license.py",
+      "category": "NOT-RERUN",
+      "reason": "fetches arXiv OAI-PMH records over network (network)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/inspect_arxivraw_xml.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.263,
+      "stdout_first_lines": [
+        "=================================================================",
+        "FILE: reference/arxivraw_nlin_0608019.xml",
+        "=================================================================",
+        "",
+        "ROOT ELEMENT: OAI-PMH",
+        ""
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [],
+      "log": "results/M1-001/rerun/src__inspect_arxivraw_xml.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "prints local arXiv OAI raw XML files"
+    },
+    {
+      "script": "src/inspect_bagels.py",
+      "category": "NOT-RERUN",
+      "reason": "requires Hugging Face Hub API access for BAGELS dataset (network/HF)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/inspect_bagels_records.py",
+      "category": "NOT-RERUN",
+      "reason": "requires huggingface_hub download of BAGELS files (network/HF)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/inspect_limitgen.py",
+      "category": "NOT-RERUN",
+      "reason": "requires Hugging Face Hub API access for yale-nlp/LimitGen (network/HF)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/inspect_limitgen_ground_truth.py",
+      "category": "NOT-RERUN",
+      "reason": "requires huggingface_hub download of LimitGen files (network/HF)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/inspect_limitgen_records.py",
+      "category": "NOT-RERUN",
+      "reason": "requires huggingface_hub download of LimitGen files (network/HF)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/inspect_limitgen_single_human_paper.py",
+      "category": "NOT-RERUN",
+      "reason": "requires huggingface_hub download of LimitGen files (network/HF)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/inspect_multi_xscience.py",
+      "category": "NOT-RERUN",
+      "reason": "requires datasets streaming of allenai/multixscience_dense_max (network/HF)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/inspect_original_arxiv.py",
+      "category": "NOT-RERUN",
+      "reason": "requires reference/arxiv-dataset.zip (absent) or downloads ~ hundreds of MB from S3 (network/large)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/inspect_original_pubmed.py",
+      "category": "NOT-RERUN",
+      "reason": "requires reference/pubmed-dataset.zip (absent; ~880 MB) or S3 download (network/large)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/inspect_pubmed.py",
+      "category": "NOT-RERUN",
+      "reason": "requires datasets streaming of armanc/scientific_papers (network/HF)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/inspect_pubmed_license_results.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.247,
+      "stdout_first_lines": [
+        "PUBMED ARTICLE LICENCE REVIEW",
+        "======================================================================",
+        "",
+        "RECORD 1",
+        "----------------------------------------------------------------------",
+        "article_id: PMC3872579"
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [],
+      "log": "results/M1-001/rerun/src__inspect_pubmed_license_results.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "prints PubMed rows of batch_license_results.csv"
+    },
+    {
+      "script": "src/inspect_scitldr.py",
+      "category": "NOT-RERUN",
+      "reason": "requires datasets streaming of SciTLDR (network/HF)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/retry_arxiv_test.py",
+      "category": "NOT-RERUN",
+      "reason": "requires datasets streaming of armanc/scientific_papers (network/HF)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/screen_m1_4_relevance.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.522,
+      "stdout_first_lines": [
+        "======================================================================",
+        "M1.4 RESEARCH PAPER RELEVANCE SCREENING",
+        "======================================================================",
+        "",
+        "TOTAL PAPERS SCREENED: 200",
+        ""
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [],
+      "log": "results/M1-001/rerun/src__screen_m1_4_relevance.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "keyword screening of broad candidates JSON"
+    },
+    {
+      "script": "src/screen_m1_4_targeted_relevance.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.458,
+      "stdout_first_lines": [
+        "======================================================================",
+        "M1.4 TARGETED PAPER RELEVANCE SCREENING",
+        "======================================================================",
+        "",
+        "SCREENING SUMMARY",
+        "----------------------------------------------------------------------"
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [],
+      "log": "results/M1-001/rerun/src__screen_m1_4_targeted_relevance.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "keyword screening of targeted candidates JSON"
+    },
+    {
+      "script": "src/update_legacy_arxiv_review.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.397,
+      "stdout_first_lines": [
+        "LEGACY ARXIV REVIEW UPDATED",
+        "Records updated: 2",
+        "Both articles remain pending_review.",
+        "File: reference\\batch_license_results.csv"
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [],
+      "log": "results/M1-001/rerun/src__update_legacy_arxiv_review.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "updates legacy arXiv rows in batch CSV"
+    },
+    {
+      "script": "src/update_pubmed_3770628_review.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.359,
+      "stdout_first_lines": [
+        "PMC3770628 LICENCE REVIEW UPDATED",
+        "Article ID: PMC3770628",
+        "Article-specific evidence recorded.",
+        "Exact CC version: not confirmed.",
+        "Status: pending_review",
+        "File: reference\\batch_license_results.csv"
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [],
+      "log": "results/M1-001/rerun/src__update_pubmed_3770628_review.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "updates PMC3770628 row in batch CSV"
+    },
+    {
+      "script": "src/update_remaining_pubmed_evidence.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.39,
+      "stdout_first_lines": [
+        "PUBMED ARTICLE EVIDENCE UPDATED",
+        "=======================================================",
+        "Records updated: 4",
+        "Official article URLs recorded.",
+        "Licence evidence recorded.",
+        "All records remain pending_review."
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [],
+      "log": "results/M1-001/rerun/src__update_remaining_pubmed_evidence.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "updates remaining PubMed rows in batch CSV"
+    },
+    {
+      "script": "src/validate_bagels_limitations.py",
+      "category": "NOT-RERUN",
+      "reason": "requires huggingface_hub download of BAGELS files (network/HF)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/validate_m1_4_candidates.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.443,
+      "stdout_first_lines": [
+        "=================================================================",
+        "M1.4 CANDIDATE VALIDATION REPORT",
+        "=================================================================",
+        "",
+        "TOTAL RECORDS: 200",
+        ""
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [],
+      "log": "results/M1-001/rerun/src__validate_m1_4_candidates.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "validates broad candidates JSON metadata"
+    },
+    {
+      "script": "src/verify_all_datasets.py",
+      "category": "NOT-RERUN",
+      "reason": "requires datasets streaming of armanc/scientific_papers (network/HF)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/verify_complete_license_audit.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.397,
+      "stdout_first_lines": [
+        "COMPLETE DATASET LICENCE AUDIT",
+        "=================================================================",
+        "",
+        "TOTAL RECORDS: 10",
+        "",
+        "DATASET-WISE RECORDS"
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [],
+      "log": "results/M1-001/rerun/src__verify_complete_license_audit.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "summarises batch_license_results.csv"
+    },
+    {
+      "script": "src/verify_license_registry.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.406,
+      "stdout_first_lines": [
+        "LICENCE REGISTRY VERIFICATION",
+        "=============================================",
+        "Total records: 2",
+        "",
+        "Article ID: PMC3872579",
+        "Dataset: PubMed"
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [],
+      "log": "results/M1-001/rerun/src__verify_license_registry.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "prints licence_registry.csv rows"
+    },
+    {
+      "script": "src/verify_limitgen_human_paper_mapping.py",
+      "category": "NOT-RERUN",
+      "reason": "requires huggingface_hub download of LimitGen files (network/HF)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "src/verify_long_dataset.py",
+      "category": "NOT-RERUN",
+      "reason": "requires datasets streaming of armanc/scientific_papers (network/HF)",
+      "exit_code": null,
+      "duration_s": null
+    },
+    {
+      "script": "test.py",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_s": 0.364,
+      "stdout_first_lines": [
+        "Hello! My research project is ready.",
+        "Project: Research Paper Summarization and Gap Identification"
+      ],
+      "stderr_first_lines": [],
+      "file_diffs": [],
+      "log": "results/M1-001/rerun/test.py.log",
+      "category": "RERUN-LOCAL",
+      "purpose": "prints greeting; no inputs"
+    }
+  ]
+}

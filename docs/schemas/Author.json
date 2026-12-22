@@ -1,0 +1,25 @@
+{
+  "properties": {
+    "name": {
+      "title": "Name",
+      "type": "string"
+    },
+    "affiliation": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Affiliation"
+    }
+  },
+  "required": [
+    "name"
+  ],
+  "title": "Author",
+  "type": "object"
+}

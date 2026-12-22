@@ -1,0 +1,115 @@
+{
+  "scenario": "grobid_live_probe",
+  "generated_at": "2026-12-21T05:49:05.291465+00:00",
+  "status": "completed",
+  "grobid_url": "http://localhost:8070",
+  "alive": true,
+  "version": "0.8.2-SNAPSHOT",
+  "paper_id": "p_579f7f3af5a5",
+  "forced_parse": {
+    "http_status": 200,
+    "parser": {
+      "name": "grobid",
+      "version": "0.8.2-SNAPSHOT",
+      "status": "ok",
+      "duration_ms": 1644,
+      "errors": [],
+      "fallback_from": null
+    },
+    "metadata_title": "A Synthetic Study of Gaps in Research Summarization",
+    "metadata_provider": "parsed",
+    "sections": [
+      {
+        "section_id": "s1",
+        "heading": "Introduction",
+        "paragraphs": 2
+      },
+      {
+        "section_id": "s2",
+        "heading": "Results",
+        "paragraphs": 1
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "b0",
+        "title": "A Study of Transformers",
+        "year": 2017,
+        "authors": [
+          "A Author"
+        ]
+      },
+      {
+        "ref_id": "b1",
+        "title": "Denoising Sequence Models",
+        "year": 2019,
+        "authors": [
+          "B Writer"
+        ]
+      }
+    ],
+    "citation_markers": [
+      "b0",
+      "b1"
+    ],
+    "full_text_chars": 774
+  },
+  "batch": {
+    "run_id": "e3728c7427aa4f1b9b255e368026bf34",
+    "status": "completed",
+    "failures": {},
+    "paper": {
+      "paper_id": "p_579f7f3af5a5",
+      "title": "A Synthetic Study of Gaps in Research Summarization",
+      "provider": "parsed",
+      "arxiv_id": null,
+      "doi": null,
+      "year": null,
+      "pdf_url": null,
+      "parsed_status": {
+        "name": "grobid",
+        "version": "0.8.2-SNAPSHOT",
+        "status": "ok",
+        "duration_ms": 1491,
+        "errors": [],
+        "fallback_from": null
+      },
+      "gap_analysis_present": false,
+      "summaries_count": 0,
+      "errors": []
+    },
+    "chunks": {
+      "count": 2,
+      "tokens_min": 45,
+      "tokens_max": 118,
+      "tokens_total": 163
+    },
+    "timings": [
+      {
+        "paper_id": "p_579f7f3af5a5",
+        "stage": "ingest",
+        "duration_ms": 10,
+        "parser": null,
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_579f7f3af5a5",
+        "stage": "parse",
+        "duration_ms": 1497,
+        "parser": "grobid",
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_579f7f3af5a5",
+        "stage": "chunk",
+        "duration_ms": 35,
+        "parser": "grobid",
+        "model": null,
+        "hardware": "Windows AMD64"
+      }
+    ]
+  },
+  "note": "Forced GROBID parse of the synthetic test PDF; live GROBID parses real manifest PDFs in scenario1_grobid_realpdfs.json."
+}

@@ -1,0 +1,122 @@
+{
+  "schema_export_matches_docs": {
+    "exported_count": 25,
+    "names_equal": true,
+    "mismatched_files": [],
+    "passed": true
+  },
+  "validation_negative_cases": {
+    "rows": {
+      "ParserInfo_status_enum_rejects": true,
+      "paper_id_pattern_rejects": true,
+      "Summary_model_enum_rejects": true
+    },
+    "passed": true
+  },
+  "parsed_paper_samples": {
+    "samples": {
+      "synthetic_paper": {
+        "schema_roundtrip_equal": true,
+        "error": null,
+        "metadata_provider": "upload",
+        "documented_contract_provider": "parsed",
+        "provider_matches_contract_comment": false,
+        "n_sections": 4,
+        "n_paragraphs": 4,
+        "n_references": 2,
+        "ref_ids_unique": true,
+        "paragraph_ids_unique": true,
+        "section_ids_unique": true,
+        "coords_non_negative": true,
+        "char_offsets_ordered": true,
+        "n_citation_markers": 2,
+        "citation_marker_examples": [
+          "[1]",
+          "[2]"
+        ],
+        "citation_markers_match_b_id_contract": false
+      },
+      "real_2601.04377": {
+        "schema_roundtrip_equal": true,
+        "error": null,
+        "metadata_provider": "upload",
+        "documented_contract_provider": "parsed",
+        "provider_matches_contract_comment": false,
+        "n_sections": 253,
+        "n_paragraphs": 708,
+        "n_references": 3,
+        "ref_ids_unique": true,
+        "paragraph_ids_unique": true,
+        "section_ids_unique": true,
+        "coords_non_negative": true,
+        "char_offsets_ordered": true,
+        "n_citation_markers": 78,
+        "citation_marker_examples": [
+          "(Wu et al., 2025a; Lee et al., 2025a; Zhang et al., 2025b)",
+          "(Mondshine et al., 2025; Liu et al., 2025a; Wang et al., 2025a; Luo et al., 2025)",
+          "(Chang et al., 2025; Lee et al., 2025b; Yue et al., 2025; Wang et al., 2024b; Xia et al., 2025; Ding et al., 2026; Chen et al., 2026)",
+          "(Lewis et al., 2020; Asai et al., 2024; Chan et al., 2024)",
+          "(Lewis et al., 2020)"
+        ],
+        "citation_markers_match_b_id_contract": false
+      },
+      "real_reference_attention": {
+        "schema_roundtrip_equal": true,
+        "error": null,
+        "metadata_provider": "upload",
+        "documented_contract_provider": "parsed",
+        "provider_matches_contract_comment": false,
+        "n_sections": 84,
+        "n_paragraphs": 438,
+        "n_references": 40,
+        "ref_ids_unique": true,
+        "paragraph_ids_unique": true,
+        "section_ids_unique": true,
+        "coords_non_negative": true,
+        "char_offsets_ordered": true,
+        "n_citation_markers": 72,
+        "citation_marker_examples": [
+          "[13]",
+          "[7]",
+          "[35]",
+          "[2]",
+          "[5]"
+        ],
+        "citation_markers_match_b_id_contract": false
+      }
+    },
+    "all_roundtrip_equal": true,
+    "all_provider_is_upload_not_parsed": true
+  },
+  "tei_fixture_contract": {
+    "schema_roundtrip_equal": true,
+    "metadata_provider": "upload",
+    "n_sections": 5,
+    "n_references": 3,
+    "n_contexts": 3,
+    "resolved_contexts": 3,
+    "linkage_resolution_rate": 1.0,
+    "markers_all_b_ids": true,
+    "n_citation_markers": 3
+  },
+  "schema_summary_m3_values": {
+    "model_enum": [
+      "t5",
+      "bart",
+      "pegasus",
+      "led",
+      "longt5",
+      "ollama"
+    ],
+    "strategy_enum": [
+      "truncate",
+      "chunk_hier",
+      "sectionwise"
+    ],
+    "includes_led_longt5_ollama_sectionwise": true
+  },
+  "summary": {
+    "n_checks": 5,
+    "all_passed_except_documented_contract_deviations": true
+  }
+}

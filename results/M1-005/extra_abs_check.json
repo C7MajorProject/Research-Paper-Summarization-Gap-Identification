@@ -1,0 +1,128 @@
+{
+  "task": "M1-003",
+  "source_shortlist": "C:/Users/devir/AppData/Local/Temp/opencode/extra_candidates.csv",
+  "generated_utc": "2026-12-18T18:49:27.125009+00:00",
+  "row_count": 12,
+  "records": [
+    {
+      "arxiv_id": "2606.18381",
+      "title": "SproutRAG: Attention-Guided Tree Search with Progressive Embeddings for Long-Document RAG",
+      "evidence_url": "https://arxiv.org/abs/2606.18381",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:48:41.983454+00:00"
+    },
+    {
+      "arxiv_id": "2606.13316",
+      "title": "ReSum: Synergizing LLM Reasoning and Summarization with Reinforcement Learning",
+      "evidence_url": "https://arxiv.org/abs/2606.13316",
+      "licence_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "licence_found": "arXiv non-exclusive distribution 1.0",
+      "status": "RESTRICTED",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:48:46.912730+00:00"
+    },
+    {
+      "arxiv_id": "2605.30966",
+      "title": "Reading Between the Citations: A Typed Claim Network for Scientific Literature",
+      "evidence_url": "https://arxiv.org/abs/2605.30966",
+      "licence_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "licence_found": "arXiv non-exclusive distribution 1.0",
+      "status": "RESTRICTED",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:48:51.363649+00:00"
+    },
+    {
+      "arxiv_id": "2605.05546",
+      "title": "SPARK: Self-Play with Asymmetric Reward from Knowledge Graphs",
+      "evidence_url": "https://arxiv.org/abs/2605.05546",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:48:55.134317+00:00"
+    },
+    {
+      "arxiv_id": "2604.22861",
+      "title": "IntrAgent: An LLM Agent for Content-Grounded Information Retrieval through Literature Review",
+      "evidence_url": "https://arxiv.org/abs/2604.22861",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:48:59.137392+00:00"
+    },
+    {
+      "arxiv_id": "2604.01452",
+      "title": "A Multi-Agent Human-LLM Collaborative Framework for Closed-Loop Scientific Literature Summarization",
+      "evidence_url": "https://arxiv.org/abs/2604.01452",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:49:03.246581+00:00"
+    },
+    {
+      "arxiv_id": "2603.23136",
+      "title": "HGNet: Scalable Foundation Model for Automated Knowledge Graph Generation from Scientific Literature",
+      "evidence_url": "https://arxiv.org/abs/2603.23136",
+      "licence_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "licence_found": "CC BY-NC-ND 4.0",
+      "status": "RESTRICTED",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:49:07.452563+00:00"
+    },
+    {
+      "arxiv_id": "2602.17856",
+      "title": "Enhancing Scientific Literature Chatbots with Retrieval-Augmented Generation: A Performance Evaluation of Vector and Graph-Based Systems",
+      "evidence_url": "https://arxiv.org/abs/2602.17856",
+      "licence_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "licence_found": "arXiv non-exclusive distribution 1.0",
+      "status": "RESTRICTED",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:49:11.454056+00:00"
+    },
+    {
+      "arxiv_id": "2601.07939",
+      "title": "SECite: Analyzing and Summarizing Citations in Software Engineering Literature",
+      "evidence_url": "https://arxiv.org/abs/2601.07939",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:49:15.405828+00:00"
+    },
+    {
+      "arxiv_id": "2601.16993",
+      "title": "BibAgent: An Agentic Framework for Traceable Miscitation Detection in Scientific Literature",
+      "evidence_url": "https://arxiv.org/abs/2601.16993",
+      "licence_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "licence_found": "CC BY-NC-SA 4.0",
+      "status": "RESTRICTED",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:49:19.390185+00:00"
+    },
+    {
+      "arxiv_id": "2606.10921",
+      "title": "Trace Only What You Need: Structure-Aware On-Demand Hypergraph Memory for Long-Document Question Answering",
+      "evidence_url": "https://arxiv.org/abs/2606.10921",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:49:23.199700+00:00"
+    },
+    {
+      "arxiv_id": "2604.03583",
+      "title": "Text Summarization With Graph Attention Networks",
+      "evidence_url": "https://arxiv.org/abs/2604.03583",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "licence_found": "CC BY 4.0",
+      "status": "OK",
+      "error": null,
+      "fetched_utc": "2026-12-18T18:49:27.122960+00:00"
+    }
+  ]
+}

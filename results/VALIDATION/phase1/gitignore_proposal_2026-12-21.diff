@@ -1,0 +1,18 @@
+--- a/.gitignore
++++ b/.gitignore
+@@ -247,4 +247,15 @@
+ !tests/fixtures/tei/
+ !tests/fixtures/tei/*.tei.xml
+ # evidence logs under results/ are part of the reproducible record
+ !results/**/*.log
++
++# Phase 1 revised proposal (separate commit #36; not yet applied)
++results/**/baseline_backup_*/
++results/VALIDATION/phase2/diag_*.txt
++results/VALIDATION/phase2/diag_*.json
++results/VALIDATION/scripts/diag_metrics.py
++# full extracted paper text: hold from public repo pending licensing decision
++results/VALIDATION/phase2/grobid_outputs/
++*.db
++*.sqlite
++*.sqlite3

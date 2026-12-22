@@ -1,0 +1,13 @@
+arxiv_id,doi,title,licence_found,evidence_url,checked_by,checked_on,status
+2606.18381,,SproutRAG: Attention-Guided Tree Search with Progressive Embeddings for Long-Document RAG,CC BY 4.0,https://arxiv.org/abs/2606.18381,automated-prefill: m1/scripts/fetch_arxiv_licences.py,2026-12-18,OK
+2606.13316,,ReSum: Synergizing LLM Reasoning and Summarization with Reinforcement Learning,arXiv non-exclusive distribution 1.0,https://arxiv.org/abs/2606.13316,automated-prefill: m1/scripts/fetch_arxiv_licences.py,2026-12-18,RESTRICTED
+2605.30966,,Reading Between the Citations: A Typed Claim Network for Scientific Literature,arXiv non-exclusive distribution 1.0,https://arxiv.org/abs/2605.30966,automated-prefill: m1/scripts/fetch_arxiv_licences.py,2026-12-18,RESTRICTED
+2605.05546,,SPARK: Self-Play with Asymmetric Reward from Knowledge Graphs,CC BY 4.0,https://arxiv.org/abs/2605.05546,automated-prefill: m1/scripts/fetch_arxiv_licences.py,2026-12-18,OK
+2604.22861,,IntrAgent: An LLM Agent for Content-Grounded Information Retrieval through Literature Review,CC BY 4.0,https://arxiv.org/abs/2604.22861,automated-prefill: m1/scripts/fetch_arxiv_licences.py,2026-12-18,OK
+2604.01452,,A Multi-Agent Human-LLM Collaborative Framework for Closed-Loop Scientific Literature Summarization,CC BY 4.0,https://arxiv.org/abs/2604.01452,automated-prefill: m1/scripts/fetch_arxiv_licences.py,2026-12-18,OK
+2603.23136,,HGNet: Scalable Foundation Model for Automated Knowledge Graph Generation from Scientific Literature,CC BY-NC-ND 4.0,https://arxiv.org/abs/2603.23136,automated-prefill: m1/scripts/fetch_arxiv_licences.py,2026-12-18,RESTRICTED
+2602.17856,,Enhancing Scientific Literature Chatbots with Retrieval-Augmented Generation: A Performance Evaluation of Vector and Graph-Based Systems,arXiv non-exclusive distribution 1.0,https://arxiv.org/abs/2602.17856,automated-prefill: m1/scripts/fetch_arxiv_licences.py,2026-12-18,RESTRICTED
+2601.07939,,SECite: Analyzing and Summarizing Citations in Software Engineering Literature,CC BY 4.0,https://arxiv.org/abs/2601.07939,automated-prefill: m1/scripts/fetch_arxiv_licences.py,2026-12-18,OK
+2601.16993,,BibAgent: An Agentic Framework for Traceable Miscitation Detection in Scientific Literature,CC BY-NC-SA 4.0,https://arxiv.org/abs/2601.16993,automated-prefill: m1/scripts/fetch_arxiv_licences.py,2026-12-18,RESTRICTED
+2606.10921,,Trace Only What You Need: Structure-Aware On-Demand Hypergraph Memory for Long-Document Question Answering,CC BY 4.0,https://arxiv.org/abs/2606.10921,automated-prefill: m1/scripts/fetch_arxiv_licences.py,2026-12-18,OK
+2604.03583,,Text Summarization With Graph Attention Networks,CC BY 4.0,https://arxiv.org/abs/2604.03583,automated-prefill: m1/scripts/fetch_arxiv_licences.py,2026-12-18,OK

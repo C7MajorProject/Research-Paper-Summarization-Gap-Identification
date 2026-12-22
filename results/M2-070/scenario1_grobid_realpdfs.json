@@ -1,0 +1,280 @@
+{
+  "scenario": "1_live_grobid_real_manifest_pdfs",
+  "generated_at": "2026-12-21T05:48:24.434053+00:00",
+  "status": "completed",
+  "mode": "live GROBID parse + chunk over real manifest PDFs; Semantic Scholar search and PDF URL responses mocked with respx",
+  "grobid_url": "http://localhost:8070",
+  "grobid_version": "0.8.2-SNAPSHOT",
+  "source_pdfs": {
+    "2601.04377": {
+      "path": "data/corpus_pdfs/2601.04377.pdf",
+      "size_bytes": 16744157
+    },
+    "2601.07939": {
+      "path": "data/corpus_pdfs/2601.07939.pdf",
+      "size_bytes": 1604445
+    },
+    "2602.08709": {
+      "path": "data/corpus_pdfs/2602.08709.pdf",
+      "size_bytes": 514092
+    }
+  },
+  "query": "research gaps in scientific summarization",
+  "search": {
+    "http_status": 200,
+    "deduped_results": 3,
+    "errors": [],
+    "paper_ids": [
+      "p_1c42b9a82c13",
+      "p_26fb50751855",
+      "p_9226f72814c4"
+    ]
+  },
+  "fetched": [
+    {
+      "paper_id": "p_1c42b9a82c13",
+      "ok": true,
+      "sha256": "e4eb23660190a5e0b14279c4ffabf43e9e73ffbb6a72e4f18726ef0b92655d49",
+      "size_bytes": 16744157,
+      "page_count": 31
+    },
+    {
+      "paper_id": "p_26fb50751855",
+      "ok": true,
+      "sha256": "ee3c7400fd79d73755f3b15a4fcbdf265cd195cdd814ba6485a61ef4689317d2",
+      "size_bytes": 1604445,
+      "page_count": 7
+    },
+    {
+      "paper_id": "p_9226f72814c4",
+      "ok": true,
+      "sha256": "4774a792c4c639a90092010342f796cabb0cd4a68c28bc1d86f5637fc527d6a9",
+      "size_bytes": 514092,
+      "page_count": 10
+    }
+  ],
+  "batch": {
+    "run_id": "3b0d59b1f1634132be56c251cf8c6445",
+    "status": "completed",
+    "error": null,
+    "failures": {},
+    "papers": [
+      {
+        "paper_id": "p_1c42b9a82c13",
+        "title": "Disco-RAG: Discourse-Aware Retrieval-Augmented Generation",
+        "provider": "parsed",
+        "arxiv_id": "2601.04377",
+        "doi": null,
+        "year": 2026,
+        "pdf_url": "https://pdfs.example.test/2601.04377.pdf",
+        "parsed_status": {
+          "name": "grobid",
+          "version": "0.8.2-SNAPSHOT",
+          "status": "ok",
+          "duration_ms": 24133,
+          "errors": [],
+          "fallback_from": null
+        },
+        "gap_analysis_present": false,
+        "summaries_count": 0,
+        "errors": [],
+        "sections": 32,
+        "paragraphs": 88,
+        "references": 86,
+        "full_text_chars": 47593,
+        "section_headings": [
+          "Introduction",
+          "Structure-Aware Retrieval-Augmented Generation",
+          "Rhetorical Structure Theory for Text Generation",
+          "Proposed Method",
+          "Results and Analysis",
+          "Impact of Retrieval Granularity and Noise Robustness. To assess the robustness of Disco-RAG",
+          "Conclusion",
+          "Ethical Considerations",
+          "Limitations",
+          "A Details of Evaluation Metrics",
+          "B Details of Baselines",
+          "C Parsing Evaluation"
+        ],
+        "chunks": 67,
+        "chunk_tokens_min": 25,
+        "chunk_tokens_max": 250,
+        "chunk_tokens_total": 10487
+      },
+      {
+        "paper_id": "p_26fb50751855",
+        "title": "SECite: Analyzing and Summarizing Citations in Software Engineering Literature",
+        "provider": "parsed",
+        "arxiv_id": "2601.07939",
+        "doi": null,
+        "year": 2026,
+        "pdf_url": "https://pdfs.example.test/2601.07939.pdf",
+        "parsed_status": {
+          "name": "grobid",
+          "version": "0.8.2-SNAPSHOT",
+          "status": "ok",
+          "duration_ms": 7417,
+          "errors": [],
+          "fallback_from": null
+        },
+        "gap_analysis_present": false,
+        "summaries_count": 0,
+        "errors": [],
+        "sections": 15,
+        "paragraphs": 46,
+        "references": 42,
+        "full_text_chars": 26209,
+        "section_headings": [
+          "I. INTRODUCTION",
+          "II. BACKGROUND",
+          "A. Data Collection",
+          "B. Data Cleaning",
+          "C. Data Transformation and Modeling",
+          "D. Text Summarization",
+          "IV. EXPERIMENTAL EVALUATION",
+          "B. Summary Comparison:",
+          "A. RQ1: Effectiveness of automated Data-Collection",
+          "B. RQ2: Performance Evaluation of K-means:",
+          "C. RQ3: Evaluation of the Summaries",
+          "VI. RELATED WORK"
+        ],
+        "chunks": 28,
+        "chunk_tokens_min": 26,
+        "chunk_tokens_max": 256,
+        "chunk_tokens_total": 4954
+      },
+      {
+        "paper_id": "p_9226f72814c4",
+        "title": "FactSim: Fact-Checking for Opinion Summarization",
+        "provider": "parsed",
+        "arxiv_id": "2602.08709",
+        "doi": null,
+        "year": 2026,
+        "pdf_url": "https://pdfs.example.test/2602.08709.pdf",
+        "parsed_status": {
+          "name": "grobid",
+          "version": "0.8.2-SNAPSHOT",
+          "status": "ok",
+          "duration_ms": 5363,
+          "errors": [],
+          "fallback_from": null
+        },
+        "gap_analysis_present": false,
+        "summaries_count": 0,
+        "errors": [],
+        "sections": 15,
+        "paragraphs": 48,
+        "references": 25,
+        "full_text_chars": 25897,
+        "section_headings": [
+          "Introduction",
+          "Opinion Summarization Evaluation",
+          "Formulation",
+          "Extraction of fact tuples",
+          "Listing 1: Prompt for fact-tuples extraction",
+          "Experiments",
+          "Datasets",
+          "Experimental setup",
+          "Results",
+          "FactSim as a factuality score",
+          "FactSim as a summarization score",
+          "Fact-tuple analysis for explainable summaries"
+        ],
+        "chunks": 32,
+        "chunk_tokens_min": 31,
+        "chunk_tokens_max": 254,
+        "chunk_tokens_total": 5669
+      }
+    ],
+    "timings": [
+      {
+        "paper_id": "p_1c42b9a82c13",
+        "stage": "ingest",
+        "duration_ms": 258,
+        "parser": null,
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_1c42b9a82c13",
+        "stage": "parse",
+        "duration_ms": 24207,
+        "parser": "grobid",
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_1c42b9a82c13",
+        "stage": "chunk",
+        "duration_ms": 555,
+        "parser": "grobid",
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_26fb50751855",
+        "stage": "ingest",
+        "duration_ms": 53,
+        "parser": null,
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_26fb50751855",
+        "stage": "parse",
+        "duration_ms": 7433,
+        "parser": "grobid",
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_26fb50751855",
+        "stage": "chunk",
+        "duration_ms": 912,
+        "parser": "grobid",
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_9226f72814c4",
+        "stage": "ingest",
+        "duration_ms": 102,
+        "parser": null,
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_9226f72814c4",
+        "stage": "parse",
+        "duration_ms": 5381,
+        "parser": "grobid",
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_9226f72814c4",
+        "stage": "chunk",
+        "duration_ms": 282,
+        "parser": "grobid",
+        "model": null,
+        "hardware": "Windows AMD64"
+      }
+    ],
+    "table_counts": {
+      "papers": 3,
+      "pdf_files": 3,
+      "parsed_papers": 3,
+      "analyses": 3,
+      "runs": 1,
+      "merge_events": 1,
+      "paper_links": 0,
+      "chunks": 127,
+      "embeddings": 0,
+      "chunk_embeddings": 0,
+      "stage_timings": 9
+    }
+  },
+  "limitations": [
+    "Semantic Scholar search and PDF HTTP downloads are mocked with respx; the PDF bytes are the real local manifest files under data/corpus_pdfs/ and parsing/chunking run against live GROBID."
+  ]
+}

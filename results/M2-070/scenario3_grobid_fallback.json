@@ -1,0 +1,92 @@
+{
+  "scenario": "3_grobid_unreachable_fallback",
+  "generated_at": "2026-12-21T05:48:57.364648+00:00",
+  "status": "completed",
+  "grobid_url": "http://127.0.0.1:9",
+  "note": "GROBID was not stopped mid-run; an unreachable URL (127.0.0.1:9) is used so fallback/failure behavior is reproducible.",
+  "health": {
+    "status": "ok",
+    "grobid": false,
+    "models_loaded": []
+  },
+  "paper_id": "p_579f7f3af5a5",
+  "auto_parse": {
+    "http_status": 200,
+    "parser": {
+      "name": "pymupdf",
+      "version": "1.28.2",
+      "status": "fallback",
+      "duration_ms": 25,
+      "errors": [
+        "GROBID timeout after 1.0s: timed out"
+      ],
+      "fallback_from": "grobid"
+    },
+    "metadata_title": "A Synthetic Study of Gaps in Research Summarization",
+    "metadata_provider": "parsed",
+    "sections": 4,
+    "full_text_chars": 1095
+  },
+  "forced_grobid": {
+    "http_status": 422,
+    "error": {
+      "code": "PARSE_FAILED",
+      "message": "parsing failed: GROBID timeout after 1.0s: timed out",
+      "paper_id": "p_579f7f3af5a5"
+    }
+  },
+  "batch": {
+    "run_id": "1d3d6865bdb04a3c8136446443698ea7",
+    "status": "completed",
+    "failures": {},
+    "paper": {
+      "paper_id": "p_579f7f3af5a5",
+      "title": "A Synthetic Study of Gaps in Research Summarization",
+      "provider": "parsed",
+      "arxiv_id": null,
+      "doi": null,
+      "year": null,
+      "pdf_url": null,
+      "parsed_status": {
+        "name": "pymupdf",
+        "version": "1.28.2",
+        "status": "fallback",
+        "duration_ms": 25,
+        "errors": [
+          "GROBID timeout after 1.0s: timed out"
+        ],
+        "fallback_from": "grobid"
+      },
+      "gap_analysis_present": false,
+      "summaries_count": 0,
+      "errors": []
+    },
+    "parsed_status_stored": {
+      "name": "pymupdf",
+      "status": "fallback",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 1.0s: timed out"
+      ]
+    },
+    "chunks": {
+      "count": 4,
+      "tokens_min": 45,
+      "tokens_max": 65,
+      "tokens_total": 228
+    },
+    "table_counts": {
+      "papers": 1,
+      "pdf_files": 1,
+      "parsed_papers": 2,
+      "analyses": 1,
+      "runs": 1,
+      "merge_events": 0,
+      "paper_links": 0,
+      "chunks": 4,
+      "embeddings": 0,
+      "chunk_embeddings": 0,
+      "stage_timings": 3
+    }
+  }
+}

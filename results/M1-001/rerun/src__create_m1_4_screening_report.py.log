@@ -1,0 +1,22 @@
+script: src/create_m1_4_screening_report.py
+ran_at_utc: 2026-12-18T18:22:37.434168+00:00
+argv: python src/create_m1_4_screening_report.py
+exit_code: 0
+timed_out: False
+duration_s: 0.285
+--- stdout ---
+===========================================================================
+M1.4 MANUAL SCREENING REPORT CREATED
+===========================================================================
+Total reviewed: 30
+INCLUDE: 8
+MAYBE: 15
+EXCLUDE: 7
+Licence status: {'PENDING': 30}
+Final selection status: {'NOT_APPROVED': 30}
+Report: C:\Users\devir\AppData\Local\Temp\m1_audit_xz1cjp_j\Gnana Prasuna\reference\M1_4_MANUAL_SCREENING_REPORT.md
+
+--- stderr ---
+
+--- file changes vs original (isolated copy) ---
+IDENTICAL after normalising dates: reference/M1_4_MANUAL_SCREENING_REPORT.md

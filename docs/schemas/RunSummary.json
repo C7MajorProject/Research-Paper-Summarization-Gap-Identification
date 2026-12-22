@@ -1,0 +1,149 @@
+{
+  "properties": {
+    "run_id": {
+      "title": "Run Id",
+      "type": "string"
+    },
+    "task_id": {
+      "title": "Task Id",
+      "type": "string"
+    },
+    "model": {
+      "title": "Model",
+      "type": "string"
+    },
+    "dataset": {
+      "title": "Dataset",
+      "type": "string"
+    },
+    "params_total": {
+      "title": "Params Total",
+      "type": "integer"
+    },
+    "params_trainable": {
+      "title": "Params Trainable",
+      "type": "integer"
+    },
+    "train_time_s": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Train Time S"
+    },
+    "steps": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Steps"
+    },
+    "effective_batch": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Effective Batch"
+    },
+    "gpu": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Gpu"
+    },
+    "peak_mem_gb": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Peak Mem Gb"
+    },
+    "seed": {
+      "default": 42,
+      "title": "Seed",
+      "type": "integer"
+    },
+    "protocol_hash": {
+      "title": "Protocol Hash",
+      "type": "string"
+    },
+    "config_hash": {
+      "default": "",
+      "title": "Config Hash",
+      "type": "string"
+    },
+    "git_commit": {
+      "default": "",
+      "title": "Git Commit",
+      "type": "string"
+    },
+    "artefacts": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Artefacts",
+      "type": "object"
+    },
+    "metrics": {
+      "additionalProperties": {
+        "type": "number"
+      },
+      "title": "Metrics",
+      "type": "object"
+    },
+    "status": {
+      "default": "IMPLEMENTED",
+      "enum": [
+        "IMPLEMENTED",
+        "TESTED",
+        "VALIDATED",
+        "PENDING-EXTERNAL",
+        "PROTOCOL-DEVIATION"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "schema_version": {
+      "default": "1",
+      "title": "Schema Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "run_id",
+    "task_id",
+    "model",
+    "dataset",
+    "params_total",
+    "params_trainable",
+    "protocol_hash"
+  ],
+  "title": "RunSummary",
+  "type": "object"
+}

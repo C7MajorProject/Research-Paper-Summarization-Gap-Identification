@@ -1,0 +1,569 @@
+{
+  "$defs": {
+    "Author": {
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "affiliation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Affiliation"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "Author",
+      "type": "object"
+    },
+    "Evidence": {
+      "properties": {
+        "paper_id": {
+          "pattern": "^p_[0-9a-f]{12}$",
+          "title": "Paper Id",
+          "type": "string"
+        },
+        "section_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Section Id"
+        },
+        "heading_norm": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Heading Norm"
+        },
+        "page": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Page"
+        },
+        "para_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Para Id"
+        },
+        "sentence": {
+          "title": "Sentence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "paper_id",
+        "sentence"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "ExtractedStatement": {
+      "properties": {
+        "kind": {
+          "enum": [
+            "contribution",
+            "methodology",
+            "limitation",
+            "future_work"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "evidence": {
+          "$ref": "#/$defs/Evidence"
+        },
+        "similarity_score": {
+          "title": "Similarity Score",
+          "type": "number"
+        }
+      },
+      "required": [
+        "kind",
+        "evidence",
+        "similarity_score"
+      ],
+      "title": "ExtractedStatement",
+      "type": "object"
+    },
+    "GapAnalysis": {
+      "properties": {
+        "paper_id": {
+          "pattern": "^p_[0-9a-f]{12}$",
+          "title": "Paper Id",
+          "type": "string"
+        },
+        "contributions": {
+          "items": {
+            "$ref": "#/$defs/ExtractedStatement"
+          },
+          "title": "Contributions",
+          "type": "array"
+        },
+        "methodology": {
+          "items": {
+            "$ref": "#/$defs/ExtractedStatement"
+          },
+          "title": "Methodology",
+          "type": "array"
+        },
+        "limitations": {
+          "items": {
+            "$ref": "#/$defs/ExtractedStatement"
+          },
+          "title": "Limitations",
+          "type": "array"
+        },
+        "future_work": {
+          "items": {
+            "$ref": "#/$defs/ExtractedStatement"
+          },
+          "title": "Future Work",
+          "type": "array"
+        },
+        "identified_gaps": {
+          "items": {
+            "$ref": "#/$defs/GapItem"
+          },
+          "title": "Identified Gaps",
+          "type": "array"
+        },
+        "engine_version": {
+          "default": "0.1",
+          "title": "Engine Version",
+          "type": "string"
+        },
+        "embedding_model": {
+          "default": "all-MiniLM-L6-v2",
+          "title": "Embedding Model",
+          "type": "string"
+        },
+        "schema_version": {
+          "default": "1",
+          "title": "Schema Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "paper_id"
+      ],
+      "title": "GapAnalysis",
+      "type": "object"
+    },
+    "GapItem": {
+      "properties": {
+        "category": {
+          "enum": [
+            "Methodological Gap",
+            "Dataset Gap",
+            "Evaluation Gap",
+            "Application Gap",
+            "Future Scope Gap"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "statement": {
+          "title": "Statement",
+          "type": "string"
+        },
+        "evidence": {
+          "$ref": "#/$defs/Evidence"
+        },
+        "similarity_score": {
+          "title": "Similarity Score",
+          "type": "number"
+        },
+        "recommendation": {
+          "title": "Recommendation",
+          "type": "string"
+        },
+        "below_threshold": {
+          "default": false,
+          "title": "Below Threshold",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "category",
+        "statement",
+        "evidence",
+        "similarity_score",
+        "recommendation"
+      ],
+      "title": "GapItem",
+      "type": "object"
+    },
+    "PaperRecord": {
+      "properties": {
+        "paper_id": {
+          "pattern": "^p_[0-9a-f]{12}$",
+          "title": "Paper Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "authors": {
+          "items": {
+            "$ref": "#/$defs/Author"
+          },
+          "title": "Authors",
+          "type": "array"
+        },
+        "abstract": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Abstract"
+        },
+        "year": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Year"
+        },
+        "venue": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Venue"
+        },
+        "doi": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Doi"
+        },
+        "arxiv_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Arxiv Id"
+        },
+        "s2_paper_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "S2 Paper Id"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url"
+        },
+        "pdf_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pdf Url"
+        },
+        "citation_count": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Citation Count"
+        },
+        "provider": {
+          "title": "Provider",
+          "type": "string"
+        },
+        "retrieved_at": {
+          "format": "date-time",
+          "title": "Retrieved At",
+          "type": "string"
+        },
+        "merged_from": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Merged From",
+          "type": "array"
+        },
+        "publication_date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Publication Date"
+        },
+        "schema_version": {
+          "default": "1",
+          "title": "Schema Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "paper_id",
+        "title",
+        "provider",
+        "retrieved_at"
+      ],
+      "title": "PaperRecord",
+      "type": "object"
+    },
+    "ParserInfo": {
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Version"
+        },
+        "status": {
+          "default": "ok",
+          "enum": [
+            "ok",
+            "fallback",
+            "failed"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "duration_ms": {
+          "default": 0,
+          "title": "Duration Ms",
+          "type": "integer"
+        },
+        "errors": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Errors",
+          "type": "array"
+        },
+        "fallback_from": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fallback From"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "ParserInfo",
+      "type": "object"
+    },
+    "Summary": {
+      "properties": {
+        "paper_id": {
+          "pattern": "^p_[0-9a-f]{12}$",
+          "title": "Paper Id",
+          "type": "string"
+        },
+        "model": {
+          "enum": [
+            "t5",
+            "bart",
+            "pegasus",
+            "led",
+            "longt5",
+            "ollama"
+          ],
+          "title": "Model",
+          "type": "string"
+        },
+        "checkpoint": {
+          "title": "Checkpoint",
+          "type": "string"
+        },
+        "strategy": {
+          "enum": [
+            "truncate",
+            "chunk_hier",
+            "sectionwise"
+          ],
+          "title": "Strategy",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "per_section": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Per Section",
+          "type": "object"
+        },
+        "duration_ms": {
+          "default": 0,
+          "title": "Duration Ms",
+          "type": "integer"
+        },
+        "schema_version": {
+          "default": "1",
+          "title": "Schema Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "paper_id",
+        "model",
+        "checkpoint",
+        "strategy",
+        "text"
+      ],
+      "title": "Summary",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "paper": {
+      "$ref": "#/$defs/PaperRecord"
+    },
+    "parsed_status": {
+      "$ref": "#/$defs/ParserInfo"
+    },
+    "gap_analysis": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/GapAnalysis"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "summaries": {
+      "items": {
+        "$ref": "#/$defs/Summary"
+      },
+      "title": "Summaries",
+      "type": "array"
+    },
+    "errors": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Errors",
+      "type": "array"
+    },
+    "schema_version": {
+      "default": "1",
+      "title": "Schema Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "paper",
+    "parsed_status"
+  ],
+  "title": "PaperAnalysis",
+  "type": "object"
+}

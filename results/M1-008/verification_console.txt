@@ -1,0 +1,18 @@
+wrote C:/Users/devir/OneDrive/Documents/pulakesi/college project/Project By Team/Research-Paper-Summarization-Gap-Identification/results/M1-008/closure_validation.json
+checks: 15 total, 15 passed, 0 failed
+PASS required_artefacts_exist
+PASS closure_report_has_requirements_and_artefact_index
+PASS registry_matches_fail_closed_decisions
+PASS decisions_check_m1_006_passes
+PASS seed_corpus_manifest_consistent
+PASS shortlist_licence_and_approval_pending_human
+PASS limitgen_gap_eval_evidence_consistent
+PASS bagels_id_only_blocked_consistent
+PASS recent_test_validation_and_final_audit_pass
+PASS recent_test_contamination_gate_blocks_full_claim
+PASS protocol_targets_frozen_and_validation_passes
+PASS protocol_no_approval_and_hypotheses_proposed
+PASS data_cards_script_generated_and_hashes_match
+PASS no_fabricated_approval_claim
+PASS m1_001_claim_audit_recorded
+M1-008 closure verification passed

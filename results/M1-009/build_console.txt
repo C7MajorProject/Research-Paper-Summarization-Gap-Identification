@@ -1,0 +1,137 @@
+[cutoff] timestamp=2026-10-30T04:34:32Z date=2026-10-30 margin_hours=48 valid_for_all_evaluated_models=False
+[reference] rows=56 unique_ids=37 pdfs=37 ngram_union=273462
+[prefilter] total=765 passed=231 reasons={'category_not_allowed': 210, 'passed_prefilter': 231, 'relevance_screening_failed': 324}
+[1] 2611.37284 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[2] 2612.11426 ACCEPT #1 licence=CC0 1.0 pages=66 chars=313335 relevance=5 ref8=0
+[3] 2612.21019 ACCEPT #2 licence=CC BY 4.0 pages=15 chars=70999 relevance=4 ref8=0
+[4] 2611.00871 REJECT reference_8gram_overlap (licence=CC BY 4.0, pages=36, chars=132894, recall=1.0, ref8_substantive=1, ref8_raw=416)
+[5] 2611.27139 ACCEPT #3 licence=CC BY 4.0 pages=23 chars=88638 relevance=4 ref8=0
+[6] 2611.28295 ACCEPT #4 licence=CC BY 4.0 pages=9 chars=43207 relevance=4 ref8=0
+[7] 2611.29988 REJECT licence_restricted (licence=CC BY-NC-ND 4.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[8] 2611.30685 ACCEPT #5 licence=CC BY 4.0 pages=38 chars=97234 relevance=4 ref8=0
+[9] 2611.40039 REJECT reference_8gram_overlap (licence=CC BY 4.0, pages=27, chars=96517, recall=1.0, ref8_substantive=1, ref8_raw=103)
+[10] 2612.09950 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[11] 2612.10478 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[12] 2612.12791 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[13] 2612.13188 ACCEPT #6 licence=CC BY 4.0 pages=42 chars=126324 relevance=4 ref8=0
+[14] 2612.14537 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[15] 2612.16984 REJECT licence_restricted (licence=CC BY-NC-SA 4.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[16] 2612.18117 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[17] 2612.21062 ACCEPT #7 licence=CC BY 4.0 pages=20 chars=85600 relevance=4 ref8=0
+[18] 2612.22023 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[19] 2612.24877 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[20] 2612.27012 ACCEPT #8 licence=CC BY 4.0 pages=15 chars=61078 relevance=4 ref8=0
+[21] 2612.28510 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[22] 2612.04593 ACCEPT #9 licence=CC BY 4.0 pages=18 chars=57309 relevance=3 ref8=0
+[23] 2611.00752 REJECT reference_8gram_overlap (licence=CC BY 4.0, pages=15, chars=59625, recall=1.0, ref8_substantive=1, ref8_raw=289)
+[24] 2611.17811 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[25] 2611.18847 ACCEPT #10 licence=CC BY 4.0 pages=13 chars=53962 relevance=3 ref8=0
+[26] 2611.33715 REJECT licence_restricted (licence=CC BY-NC-ND 4.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[27] 2611.38499 ACCEPT #11 licence=CC BY 4.0 pages=19 chars=77192 relevance=3 ref8=0
+[28] 2612.00750 ACCEPT #12 licence=CC BY 4.0 pages=21 chars=90819 relevance=3 ref8=0
+[29] 2612.05742 ACCEPT #13 licence=CC BY 4.0 pages=32 chars=126970 relevance=3 ref8=0
+[30] 2612.06141 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[31] 2612.10778 ACCEPT #14 licence=CC BY 4.0 pages=19 chars=57599 relevance=3 ref8=0
+[32] 2612.13230 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[33] 2612.13449 REJECT licence_restricted (licence=CC BY-NC-ND 4.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[34] 2612.14382 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[35] 2612.14550 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[36] 2612.14996 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[37] 2612.16120 REJECT reference_8gram_overlap (licence=CC BY 4.0, pages=31, chars=86716, recall=1.0, ref8_substantive=1, ref8_raw=104)
+[38] 2612.16320 ACCEPT #15 licence=CC BY 4.0 pages=8 chars=22924 relevance=3 ref8=0
+[39] 2612.22469 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[40] 2612.23986 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[41] 2612.24231 ACCEPT #16 licence=CC BY 4.0 pages=11 chars=49594 relevance=3 ref8=0
+[42] 2612.25063 ACCEPT #17 licence=CC BY 4.0 pages=108 chars=329861 relevance=3 ref8=0
+[43] 2612.27722 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[44] 2611.00783 REJECT licence_restricted (licence=CC BY-NC-ND 4.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[45] 2611.00911 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[46] 2611.01129 ACCEPT #18 licence=CC BY 4.0 pages=10 chars=59810 relevance=3 ref8=0
+[47] 2611.01152 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[48] 2611.01351 ACCEPT #19 licence=CC BY 4.0 pages=27 chars=86423 relevance=3 ref8=0
+[49] 2611.17052 ACCEPT #20 licence=CC BY 4.0 pages=31 chars=129703 relevance=3 ref8=0
+[50] 2611.17929 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[51] 2611.22490 ACCEPT #21 licence=CC BY 4.0 pages=25 chars=61740 relevance=3 ref8=0
+[52] 2611.27713 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[53] 2611.27722 REJECT reference_8gram_overlap (licence=CC BY 4.0, pages=26, chars=78807, recall=1.0, ref8_substantive=2, ref8_raw=228)
+[54] 2611.27778 REJECT licence_restricted (licence=CC BY-NC-ND 4.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[55] 2611.28441 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[56] 2611.30181 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[57] 2611.32539 ACCEPT #22 licence=CC BY 4.0 pages=82 chars=249229 relevance=3 ref8=0
+[58] 2611.34841 REJECT licence_restricted (licence=CC BY-NC-ND 4.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[59] 2611.37125 ACCEPT #23 licence=CC BY 4.0 pages=32 chars=108613 relevance=3 ref8=0
+[60] 2612.01089 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[61] 2612.03366 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[62] 2612.03679 ACCEPT #24 licence=CC BY 4.0 pages=17 chars=79563 relevance=3 ref8=0
+[63] 2612.04455 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[64] 2612.04688 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[65] 2612.05348 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[66] 2612.05414 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[67] 2612.05509 REJECT reference_8gram_overlap (licence=CC BY 4.0, pages=56, chars=100334, recall=1.0, ref8_substantive=3, ref8_raw=124)
+[68] 2612.06661 REJECT licence_restricted (licence=CC BY-NC-SA 4.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[69] 2612.06892 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[70] 2612.07150 ACCEPT #25 licence=CC BY 4.0 pages=16 chars=66746 relevance=3 ref8=0
+[71] 2612.07445 ACCEPT #26 licence=CC BY 4.0 pages=17 chars=65856 relevance=3 ref8=0
+[72] 2612.17483 ACCEPT #27 licence=CC BY 4.0 pages=51 chars=147033 relevance=3 ref8=0
+[73] 2612.07863 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[74] 2612.08827 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[75] 2612.09200 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=0.9938)
+[76] 2612.09736 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[77] 2612.09879 REJECT licence_restricted (licence=CC BY-NC-SA 4.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[78] 2612.09903 ACCEPT #28 licence=CC BY 4.0 pages=20 chars=84536 relevance=3 ref8=0
+[79] 2612.10210 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[80] 2612.10481 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[81] 2612.11636 REJECT reference_8gram_overlap (licence=CC BY 4.0, pages=21, chars=65150, recall=1.0, ref8_substantive=1, ref8_raw=161)
+[82] 2612.13127 ACCEPT #29 licence=CC BY 4.0 pages=46 chars=164870 relevance=3 ref8=0
+[83] 2612.14279 ACCEPT #30 licence=CC BY 4.0 pages=24 chars=110662 relevance=3 ref8=0
+[84] 2612.14742 REJECT licence_restricted (licence=CC BY-NC-ND 4.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[85] 2612.14864 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[86] 2612.14920 REJECT reference_8gram_overlap (licence=CC BY 4.0, pages=46, chars=124482, recall=1.0, ref8_substantive=22, ref8_raw=51)
+[87] 2612.15217 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[88] 2612.15445 ACCEPT #31 licence=CC BY 4.0 pages=44 chars=132151 relevance=3 ref8=0
+[89] 2612.15773 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[90] 2612.16054 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[91] 2612.16149 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[92] 2612.16540 REJECT licence_restricted (licence=CC BY-NC-ND 4.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[93] 2612.16751 ACCEPT #32 licence=CC BY 4.0 pages=12 chars=28038 relevance=3 ref8=0
+[94] 2612.16875 REJECT reference_8gram_overlap (licence=CC BY 4.0, pages=50, chars=146742, recall=1.0, ref8_substantive=2, ref8_raw=302)
+[95] 2612.17109 ACCEPT #33 licence=CC BY 4.0 pages=7 chars=24046 relevance=3 ref8=0
+[96] 2612.19753 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[97] 2612.19880 ACCEPT #34 licence=CC BY 4.0 pages=48 chars=149535 relevance=3 ref8=0
+[98] 2612.20834 REJECT reference_8gram_overlap (licence=CC BY 4.0, pages=9, chars=46022, recall=1.0, ref8_substantive=3, ref8_raw=131)
+[99] 2612.21859 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[100] 2612.22542 ACCEPT #35 licence=CC BY 4.0 pages=19 chars=55593 relevance=3 ref8=0
+[101] 2612.23488 ACCEPT #36 licence=CC BY 4.0 pages=56 chars=173538 relevance=3 ref8=0
+[102] 2612.23512 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[103] 2612.23682 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[104] 2612.23864 ACCEPT #37 licence=CC BY 4.0 pages=33 chars=96779 relevance=3 ref8=0
+[105] 2612.24519 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[106] 2612.24578 REJECT licence_restricted (licence=CC BY-NC-ND 4.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[107] 2612.24641 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[108] 2612.24831 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[109] 2612.25837 ACCEPT #38 licence=CC BY 4.0 pages=6 chars=32216 relevance=3 ref8=0
+[110] 2612.26285 ACCEPT #39 licence=CC BY 4.0 pages=13 chars=42729 relevance=3 ref8=0
+[111] 2612.26491 ACCEPT #40 licence=CC BY 4.0 pages=13 chars=54171 relevance=3 ref8=0
+[112] 2612.26959 ACCEPT #41 licence=CC BY 4.0 pages=13 chars=50687 relevance=3 ref8=0
+[113] 2612.27420 REJECT reference_8gram_overlap (licence=CC BY 4.0, pages=12, chars=71847, recall=1.0, ref8_substantive=1, ref8_raw=75)
+[114] 2612.28115 ACCEPT #42 licence=CC BY 4.0 pages=15 chars=61639 relevance=3 ref8=0
+[115] 2612.28533 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[116] 2612.28536 ACCEPT #43 licence=CC BY 4.0 pages=60 chars=205719 relevance=3 ref8=0
+[117] 2612.28703 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[118] 2612.28760 REJECT reference_8gram_overlap (licence=CC BY 4.0, pages=50, chars=137874, recall=1.0, ref8_substantive=2, ref8_raw=75)
+[119] 2612.28797 ACCEPT #44 licence=CC BY 4.0 pages=8 chars=29583 relevance=3 ref8=0
+[120] 2612.28814 REJECT reference_8gram_overlap (licence=CC BY 4.0, pages=12, chars=66517, recall=1.0, ref8_substantive=1, ref8_raw=92)
+[121] 2612.28878 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[122] 2612.29131 ACCEPT #45 licence=CC BY 4.0 pages=30 chars=74431 relevance=3 ref8=0
+[123] 2612.29210 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[124] 2611.01076 ACCEPT #46 licence=CC BY 4.0 pages=34 chars=131832 relevance=2 ref8=0
+[125] 2611.31614 ACCEPT #47 licence=CC BY 4.0 pages=8 chars=20141 relevance=2 ref8=0
+[126] 2612.12325 ACCEPT #48 licence=CC BY-SA 4.0 pages=20 chars=74403 relevance=2 ref8=0
+[127] 2612.20728 REJECT licence_restricted (licence=CC BY-NC-SA 4.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[128] 2612.27329 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[129] 2611.00737 ACCEPT #49 licence=CC BY 4.0 pages=13 chars=50274 relevance=2 ref8=0
+[130] 2611.00755 REJECT licence_restricted (licence=arXiv non-exclusive distribution 1.0/RESTRICTED, title_match=True, abs_match=True jaccard=1.0000)
+[131] 2611.01065 ACCEPT #50 licence=CC BY 4.0 pages=18 chars=68651 relevance=2 ref8=0
+[result] accepted=50 minimum=30 target=50 minimum_met=True target_met=True checked=131 not_checked=100
+[wrote] C:\Users\devir\OneDrive\Documents\pulakesi\college project\Project By Team\Research-Paper-Summarization-Gap-Identification\m1\data\recent_test_set.csv sha256=f7df5529506efb13417f5b2b4e5a3b1a8379c8ed6146851ec093a5fa9b759cc5
+[wrote] C:\Users\devir\OneDrive\Documents\pulakesi\college project\Project By Team\Research-Paper-Summarization-Gap-Identification\results\M1-009/summary.json rejection_counts={'licence_restricted': 68, 'reference_8gram_overlap': 13}

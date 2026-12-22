@@ -1,0 +1,1124 @@
+{
+  "captured_at_utc": "2026-12-21T04:33:03.083454+00:00",
+  "parser": "papermage_vila",
+  "adapter": "src/csmc07/parsing/papermage_parser.py",
+  "model_name": "allenai/ivila-row-layoutlm-finetuned-s2vl-v2",
+  "versions": {
+    "python": "3.10.7 (tags/v3.10.7:6cc6b13, Sep  5 2022, 14:08:36) [MSC v.1933 64 bit (AMD64)]",
+    "python_executable": "C:\\Users\\devir\\AppData\\Local\\Temp\\opencode\\papermage_pinned_env\\Scripts\\python.exe",
+    "papermage": "0.20.0",
+    "vila": "0.5.0",
+    "smashed": "0.1.10",
+    "transformers": "4.31.0",
+    "tokenizers": "0.13.3",
+    "torch": "2.5.1",
+    "layoutparser": "0.3.4",
+    "effdet": "0.3.0",
+    "pdfplumber": "0.7.4",
+    "pysbd": "0.3.4"
+  },
+  "predictor_load_ms": 28102.6,
+  "subset": {
+    "name": "reference_4_pdfs",
+    "description": "All 4 reference PDFs under Pavan/ (identical files to PyMuPDF/GROBID validation)",
+    "files": [
+      "Attention Is All You Need (Transformers).pdf",
+      "BART Denoising Sequence-to-Sequence Pre-training.pdf",
+      "PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf",
+      "SciBERT A Pretrained Language Model for Scientific Text.pdf"
+    ],
+    "total_pages": 86
+  },
+  "deviations": [
+    "Stock papermage.recipes.CoreRecipe is NOT used: its PubLayNet block predictor URL is dead upstream and iopath cache path fails on Windows.",
+    "VILA predictor allenai/ivila-row-layoutlm-finetuned-s2vl-v2 is run in an isolated pinned env (transformers 4.31.0, tokenizers 0.13.3, smashed 0.1.10, vila 0.5.0).",
+    "A deterministic heuristic row-grouping blocks layer is attached because PubLayNet block weights cannot be loaded; this is not stock CoreRecipe and not the PubLayNet model.",
+    "Only the 4-PDF/86-page reference subset was run in VILA (CPU prediction ~10s/page; full 30-PDF run estimated ~110 minutes)."
+  ],
+  "summary": {
+    "n_pdfs": 4,
+    "n_ok": 4,
+    "extraction_success_rate": 1.0,
+    "schema_valid_all": true,
+    "median_ms": 136058.87,
+    "p95_ms": 173774.69,
+    "max_ms": 734868.21,
+    "total_time_s": 1029.86,
+    "median_sections": 25.0,
+    "median_references": 36.5,
+    "total_citation_markers": 169,
+    "non_b_id_citation_markers": 0,
+    "papers_with_reference_leak": 0,
+    "metadata_providers_seen": [
+      "parsed"
+    ],
+    "provisional_section_split_accuracy_mean": 0.9074,
+    "provisional_heading_precision_mean": 0.6827,
+    "provisional_heading_recall_mean": 0.9074
+  },
+  "per_paper": [
+    {
+      "group": "reference",
+      "file": "Attention Is All You Need (Transformers).pdf",
+      "paper_id": "p_bdfaa68d8984",
+      "status": "ok",
+      "errors": [],
+      "parser_version": "papermage=0.20.0; vila=0.5.0; smashed=0.1.10; transformers=4.31.0; tokenizers=0.13.3; model=allenai/ivila-row-layoutlm-finetuned-s2vl-v2",
+      "duration_ms": 173774.69,
+      "parse_ms": 68332.28,
+      "predict_ms": 95063.78,
+      "n_blocks": 547.0,
+      "n_vila_entities": 148,
+      "vila_label_counts": {
+        "Paragraph": 70,
+        "Title": 1,
+        "Author": 20,
+        "Abstract": 1,
+        "Footnote": 4,
+        "Table": 9,
+        "Section": 24,
+        "Caption": 9,
+        "Figure": 1,
+        "Equation": 4,
+        "List": 1,
+        "Bibliography": 4
+      },
+      "tracemalloc_peak_kb": 86355.4,
+      "rss_delta_kb": 95236.0,
+      "page_count": 15,
+      "title": "Attention Is All You Need",
+      "has_title": true,
+      "n_authors": 7,
+      "abstract_chars": 1147,
+      "n_sections": 25,
+      "headings": [
+        "Abstract",
+        "1 Introduction",
+        "2 Background",
+        "3 Model Architecture",
+        "3.1 Encoder and Decoder Stacks",
+        "3.2 Attention",
+        "3.2.1 Scaled Dot-Product Attention",
+        "3.2.2 Multi-Head Attention",
+        "3.2.3 Applications of Attention in our Model",
+        "3.3 Position-wise Feed-Forward Networks",
+        "3.4 Embeddings and Softmax",
+        "3.5 Positional Encoding",
+        "4 Why Self-Attention",
+        "5 Training",
+        "5.1 Training Data and Batching",
+        "5.2 Hardware and Schedule",
+        "5.3 Optimizer",
+        "5.4 Regularization",
+        "6 Results 6.1 Machine Translation",
+        "6.2 Model Variations",
+        "6.3 English Constituency Parsing",
+        "7 Conclusion",
+        "References",
+        "Input-Input",
+        "Input-Input Layer5"
+      ],
+      "heading_norms": [
+        "abstract",
+        "introduction",
+        "introduction",
+        "method",
+        "other",
+        "other",
+        "other",
+        "other",
+        "method",
+        "other",
+        "other",
+        "other",
+        "other",
+        "other",
+        "other",
+        "other",
+        "other",
+        "other",
+        "results",
+        "method",
+        "other",
+        "conclusion",
+        "references",
+        "other",
+        "other"
+      ],
+      "n_paragraphs": 98,
+      "n_references": 40,
+      "full_text_chars": 32903,
+      "n_citation_markers": 65,
+      "n_citation_markers_non_b_id": 0,
+      "n_citation_contexts": 76,
+      "paragraphs_with_coords": 98,
+      "coords_coverage": 1.0,
+      "page_numbers_in_range": true,
+      "unique_section_ids": true,
+      "unique_para_ids": true,
+      "references_leaked_into_full_text": 0,
+      "schema_valid": true,
+      "schema_error": null,
+      "metadata_provider": "parsed",
+      "section_metrics_provisional": {
+        "gold_source": "pdf_outline_levels_1_2",
+        "levels_1_2": {
+          "gold_n": 19,
+          "pred_n": 24,
+          "matched": 17,
+          "heading_recall": 0.8947,
+          "heading_precision": 0.7083,
+          "heading_f1": 0.7907,
+          "section_split_accuracy": 0.8947,
+          "pairs": [
+            {
+              "gold": "Introduction",
+              "pred": "1 Introduction",
+              "score": 100.0
+            },
+            {
+              "gold": "Background",
+              "pred": "2 Background",
+              "score": 100.0
+            },
+            {
+              "gold": "Model Architecture",
+              "pred": "3 Model Architecture",
+              "score": 100.0
+            },
+            {
+              "gold": "Encoder and Decoder Stacks",
+              "pred": "3.1 Encoder and Decoder Stacks",
+              "score": 100.0
+            },
+            {
+              "gold": "Attention",
+              "pred": "3.2 Attention",
+              "score": 100.0
+            },
+            {
+              "gold": "Position-wise Feed-Forward Networks",
+              "pred": "3.3 Position-wise Feed-Forward Networks",
+              "score": 100.0
+            },
+            {
+              "gold": "Embeddings and Softmax",
+              "pred": "3.4 Embeddings and Softmax",
+              "score": 100.0
+            },
+            {
+              "gold": "Positional Encoding",
+              "pred": "3.5 Positional Encoding",
+              "score": 100.0
+            },
+            {
+              "gold": "Why Self-Attention",
+              "pred": "4 Why Self-Attention",
+              "score": 100.0
+            },
+            {
+              "gold": "Training",
+              "pred": "5 Training",
+              "score": 100.0
+            },
+            {
+              "gold": "Training Data and Batching",
+              "pred": "5.1 Training Data and Batching",
+              "score": 100.0
+            },
+            {
+              "gold": "Hardware and Schedule",
+              "pred": "5.2 Hardware and Schedule",
+              "score": 100.0
+            },
+            {
+              "gold": "Optimizer",
+              "pred": "5.3 Optimizer",
+              "score": 100.0
+            },
+            {
+              "gold": "Regularization",
+              "pred": "5.4 Regularization",
+              "score": 100.0
+            },
+            {
+              "gold": "Results",
+              "pred": null,
+              "score": 0.0
+            },
+            {
+              "gold": "Machine Translation",
+              "pred": null,
+              "score": 0.0
+            },
+            {
+              "gold": "Model Variations",
+              "pred": "6.2 Model Variations",
+              "score": 100.0
+            },
+            {
+              "gold": "English Constituency Parsing",
+              "pred": "6.3 English Constituency Parsing",
+              "score": 100.0
+            },
+            {
+              "gold": "Conclusion",
+              "pred": "7 Conclusion",
+              "score": 100.0
+            }
+          ]
+        },
+        "levels_1_only": {
+          "gold_n": 7,
+          "pred_n": 24,
+          "matched": 6,
+          "heading_recall": 0.8571,
+          "heading_precision": 0.25,
+          "heading_f1": 0.3871,
+          "section_split_accuracy": 0.8571,
+          "pairs": [
+            {
+              "gold": "Introduction",
+              "pred": "1 Introduction",
+              "score": 100.0
+            },
+            {
+              "gold": "Background",
+              "pred": "2 Background",
+              "score": 100.0
+            },
+            {
+              "gold": "Model Architecture",
+              "pred": "3 Model Architecture",
+              "score": 100.0
+            },
+            {
+              "gold": "Why Self-Attention",
+              "pred": "4 Why Self-Attention",
+              "score": 100.0
+            },
+            {
+              "gold": "Training",
+              "pred": "5 Training",
+              "score": 100.0
+            },
+            {
+              "gold": "Results",
+              "pred": null,
+              "score": 0.0
+            },
+            {
+              "gold": "Conclusion",
+              "pred": "7 Conclusion",
+              "score": 100.0
+            }
+          ]
+        },
+        "levels_1_2_excl_abstract_pred": {
+          "gold_n": 19,
+          "pred_n": 23,
+          "matched": 17,
+          "heading_recall": 0.8947,
+          "heading_precision": 0.7391,
+          "heading_f1": 0.8095,
+          "section_split_accuracy": 0.8947,
+          "pairs": [
+            {
+              "gold": "Introduction",
+              "pred": "1 Introduction",
+              "score": 100.0
+            },
+            {
+              "gold": "Background",
+              "pred": "2 Background",
+              "score": 100.0
+            },
+            {
+              "gold": "Model Architecture",
+              "pred": "3 Model Architecture",
+              "score": 100.0
+            },
+            {
+              "gold": "Encoder and Decoder Stacks",
+              "pred": "3.1 Encoder and Decoder Stacks",
+              "score": 100.0
+            },
+            {
+              "gold": "Attention",
+              "pred": "3.2 Attention",
+              "score": 100.0
+            },
+            {
+              "gold": "Position-wise Feed-Forward Networks",
+              "pred": "3.3 Position-wise Feed-Forward Networks",
+              "score": 100.0
+            },
+            {
+              "gold": "Embeddings and Softmax",
+              "pred": "3.4 Embeddings and Softmax",
+              "score": 100.0
+            },
+            {
+              "gold": "Positional Encoding",
+              "pred": "3.5 Positional Encoding",
+              "score": 100.0
+            },
+            {
+              "gold": "Why Self-Attention",
+              "pred": "4 Why Self-Attention",
+              "score": 100.0
+            },
+            {
+              "gold": "Training",
+              "pred": "5 Training",
+              "score": 100.0
+            },
+            {
+              "gold": "Training Data and Batching",
+              "pred": "5.1 Training Data and Batching",
+              "score": 100.0
+            },
+            {
+              "gold": "Hardware and Schedule",
+              "pred": "5.2 Hardware and Schedule",
+              "score": 100.0
+            },
+            {
+              "gold": "Optimizer",
+              "pred": "5.3 Optimizer",
+              "score": 100.0
+            },
+            {
+              "gold": "Regularization",
+              "pred": "5.4 Regularization",
+              "score": 100.0
+            },
+            {
+              "gold": "Results",
+              "pred": null,
+              "score": 0.0
+            },
+            {
+              "gold": "Machine Translation",
+              "pred": null,
+              "score": 0.0
+            },
+            {
+              "gold": "Model Variations",
+              "pred": "6.2 Model Variations",
+              "score": 100.0
+            },
+            {
+              "gold": "English Constituency Parsing",
+              "pred": "6.3 English Constituency Parsing",
+              "score": 100.0
+            },
+            {
+              "gold": "Conclusion",
+              "pred": "7 Conclusion",
+              "score": 100.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "reference",
+      "file": "BART Denoising Sequence-to-Sequence Pre-training.pdf",
+      "paper_id": "p_c884c393e817",
+      "status": "ok",
+      "errors": [],
+      "parser_version": "papermage=0.20.0; vila=0.5.0; smashed=0.1.10; transformers=4.31.0; tokenizers=0.13.3; model=allenai/ivila-row-layoutlm-finetuned-s2vl-v2",
+      "duration_ms": 98343.05,
+      "parse_ms": 30415.43,
+      "predict_ms": 66093.43,
+      "n_blocks": 998.0,
+      "n_vila_entities": 167,
+      "vila_label_counts": {
+        "Title": 1,
+        "Author": 1,
+        "Abstract": 1,
+        "Section": 24,
+        "Paragraph": 77,
+        "Equation": 3,
+        "Caption": 12,
+        "Figure": 2,
+        "List": 6,
+        "Table": 13,
+        "Bibliography": 26,
+        "Header": 1
+      },
+      "tracemalloc_peak_kb": 73965.7,
+      "rss_delta_kb": 400928.0,
+      "page_count": 10,
+      "title": "BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",
+      "has_title": true,
+      "n_authors": 2,
+      "abstract_chars": 1380,
+      "n_sections": 25,
+      "headings": [
+        "Abstract",
+        "1 Introduction",
+        "2 Model",
+        "2.1 Architecture",
+        "2.2 Pre-training BART",
+        "3 Fine-tuning BART",
+        "3.1 Sequence Classification Tasks",
+        "3.2 Token Classification Tasks",
+        "3.3 Sequence Generation Tasks",
+        "3.4 Machine Translation",
+        "4 Comparing Pre-training Objectives",
+        "4.1 Comparison Objectives",
+        "4.2 Tasks",
+        "4.3 Results",
+        "Left-to-right pre-training improves generation",
+        "on ELI5",
+        "5 Large-scale Pre-training Experiments",
+        "5.1 Experimental Setup",
+        "5.2 Discriminative Tasks",
+        "5.3 Generation Tasks",
+        "5.4 Translation",
+        "6 Qualitative Analysis",
+        "7 Related Work",
+        "8 Conclusions",
+        "References"
+      ],
+      "heading_norms": [
+        "abstract",
+        "introduction",
+        "method",
+        "method",
+        "other",
+        "other",
+        "other",
+        "other",
+        "other",
+        "other",
+        "other",
+        "other",
+        "other",
+        "results",
+        "other",
+        "other",
+        "experiments",
+        "experiments",
+        "other",
+        "other",
+        "other",
+        "discussion",
+        "related_work",
+        "conclusion",
+        "references"
+      ],
+      "n_paragraphs": 112,
+      "n_references": 29,
+      "full_text_chars": 33847,
+      "n_citation_markers": 30,
+      "n_citation_markers_non_b_id": 0,
+      "n_citation_contexts": 53,
+      "paragraphs_with_coords": 112,
+      "coords_coverage": 1.0,
+      "page_numbers_in_range": true,
+      "unique_section_ids": true,
+      "unique_para_ids": true,
+      "references_leaked_into_full_text": 0,
+      "schema_valid": true,
+      "schema_error": null,
+      "metadata_provider": "parsed"
+    },
+    {
+      "group": "reference",
+      "file": "PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf",
+      "paper_id": "p_6def8a879088",
+      "status": "ok",
+      "errors": [],
+      "parser_version": "papermage=0.20.0; vila=0.5.0; smashed=0.1.10; transformers=4.31.0; tokenizers=0.13.3; model=allenai/ivila-row-layoutlm-finetuned-s2vl-v2",
+      "duration_ms": 734868.21,
+      "parse_ms": 207697.98,
+      "predict_ms": 503042.26,
+      "n_blocks": 3186.0,
+      "n_vila_entities": 1985,
+      "vila_label_counts": {
+        "Title": 2,
+        "Author": 2,
+        "Abstract": 89,
+        "Footnote": 8,
+        "Footer": 24,
+        "Caption": 236,
+        "Section": 35,
+        "Paragraph": 740,
+        "Header": 54,
+        "List": 3,
+        "Algorithm": 1,
+        "Figure": 25,
+        "Table": 689,
+        "Bibliography": 73,
+        "Equation": 4
+      },
+      "tracemalloc_peak_kb": 588164.1,
+      "rss_delta_kb": 830000.0,
+      "page_count": 55,
+      "title": "PEGASUS: Pre-training with Extracted Gap-sentences for Abstractive Summarization",
+      "has_title": true,
+      "n_authors": 2,
+      "abstract_chars": 15760,
+      "n_sections": 36,
+      "headings": [
+        "Abstract",
+        "1 Introduction",
+        "2 Related Work",
+        "3 Pre-training Objectives",
+        "3.1 Gap Sentences Generation (GSG)",
+        "3.2 Masked Language Model (MLM)",
+        "4 Pre-training Corpus",
+        "5 Downstream Tasks/Datasets",
+        "6 Experiments",
+        "6.1 Ablations on PEGASUS BASE",
+        "6",
+        "1",
+        "1",
+        "6.1.2 E FFECT OF P RE - TRAINING O BJECTIVES",
+        "6.1.3 E FFECT OF V OCABULARY",
+        "6.2 Larger Model Results",
+        "6.3 Zero and Low-Resource Summarization",
+        "6.4 Qualitative Observations and Human Evaluation",
+        "6.5 Test-set Overlap with Pre-training Corpus",
+        "6.6 Additional PEGASUS LARGE Improvements",
+        "7 Conclusion",
+        "8 Code and Model Checkpoints Release",
+        "Acknowledgments",
+        "References",
+        "A Datasets Statistics",
+        "B Pre-training Steps",
+        "C PEGASUS Hyper Parameters",
+        "E Low Resource Numbers",
+        "F Human Evaluation Details",
+        "G Example",
+        ".",
+        "H Abstractiveness of Summaries",
+        "I Example Model Outputs",
+        "Gold",
+        "Gold",
+        "Model"
+      ],
+      "heading_norms": [
+        "abstract",
+        "introduction",
+        "related_work",
+        "other",
+        "other",
+        "method",
+        "other",
+        "other",
+        "experiments",
+        "other",
+        "other",
+        "other",
+        "other",
+        "other",
+        "other",
+        "results",
+        "other",
+        "experiments",
+        "other",
+        "other",
+        "conclusion",
+        "method",
+        "other",
+        "references",
+        "other",
+        "other",
+        "other",
+        "other",
+        "experiments",
+        "other",
+        null,
+        "other",
+        "method",
+        "other",
+        "other",
+        "method"
+      ],
+      "n_paragraphs": 1769,
+      "n_references": 45,
+      "full_text_chars": 315347,
+      "n_citation_markers": 44,
+      "n_citation_markers_non_b_id": 0,
+      "n_citation_contexts": 57,
+      "paragraphs_with_coords": 1769,
+      "coords_coverage": 1.0,
+      "page_numbers_in_range": true,
+      "unique_section_ids": true,
+      "unique_para_ids": true,
+      "references_leaked_into_full_text": 0,
+      "schema_valid": true,
+      "schema_error": null,
+      "metadata_provider": "parsed",
+      "section_metrics_provisional": {
+        "gold_source": "pdf_outline_levels_1_2",
+        "levels_1_2": {
+          "gold_n": 25,
+          "pred_n": 35,
+          "matched": 23,
+          "heading_recall": 0.92,
+          "heading_precision": 0.6571,
+          "heading_f1": 0.7667,
+          "section_split_accuracy": 0.92,
+          "pairs": [
+            {
+              "gold": "1 Introduction",
+              "pred": "1 Introduction",
+              "score": 100.0
+            },
+            {
+              "gold": "2 Related Work",
+              "pred": "2 Related Work",
+              "score": 100.0
+            },
+            {
+              "gold": "3 Pre-training Objectives",
+              "pred": "3 Pre-training Objectives",
+              "score": 100.0
+            },
+            {
+              "gold": "3.1 Gap Sentences Generation (GSG)",
+              "pred": "3.1 Gap Sentences Generation (GSG)",
+              "score": 100.0
+            },
+            {
+              "gold": "3.2 Masked Language Model (MLM)",
+              "pred": "3.2 Masked Language Model (MLM)",
+              "score": 100.0
+            },
+            {
+              "gold": "4 Pre-training Corpus",
+              "pred": "4 Pre-training Corpus",
+              "score": 100.0
+            },
+            {
+              "gold": "5 Downstream Tasks/Datasets",
+              "pred": "5 Downstream Tasks/Datasets",
+              "score": 100.0
+            },
+            {
+              "gold": "6 Experiments",
+              "pred": "6 Experiments",
+              "score": 100.0
+            },
+            {
+              "gold": "6.1 Ablations on PEGASUSBASE",
+              "pred": "6.1 Ablations on PEGASUS BASE",
+              "score": 98.0
+            },
+            {
+              "gold": "6.2 Larger Model Results",
+              "pred": "6.2 Larger Model Results",
+              "score": 100.0
+            },
+            {
+              "gold": "6.3 Zero and Low-Resource Summarization",
+              "pred": "6.3 Zero and Low-Resource Summarization",
+              "score": 100.0
+            },
+            {
+              "gold": "6.4 Qualitative Observations and Human Evaluation",
+              "pred": "6.4 Qualitative Observations and Human Evaluation",
+              "score": 100.0
+            },
+            {
+              "gold": "6.5 Test-set Overlap with Pre-training Corpus",
+              "pred": "6.5 Test-set Overlap with Pre-training Corpus",
+              "score": 100.0
+            },
+            {
+              "gold": "6.6 Additional PEGASUSLARGE Improvements",
+              "pred": "6.6 Additional PEGASUS LARGE Improvements",
+              "score": 98.6
+            },
+            {
+              "gold": "7 Conclusion",
+              "pred": "7 Conclusion",
+              "score": 100.0
+            },
+            {
+              "gold": "8 Code and Model Checkpoints Release",
+              "pred": "8 Code and Model Checkpoints Release",
+              "score": 100.0
+            },
+            {
+              "gold": "A Datasets Statistics",
+              "pred": "A Datasets Statistics",
+              "score": 100.0
+            },
+            {
+              "gold": "B Pre-training Steps",
+              "pred": "B Pre-training Steps",
+              "score": 100.0
+            },
+            {
+              "gold": "C PEGASUS Hyper Parameters",
+              "pred": "C PEGASUS Hyper Parameters",
+              "score": 100.0
+            },
+            {
+              "gold": "D Experiment Figures' Numbers",
+              "pred": null,
+              "score": 0.0
+            },
+            {
+              "gold": "E Low Resource Numbers",
+              "pred": "E Low Resource Numbers",
+              "score": 100.0
+            },
+            {
+              "gold": "F Human Evaluation Details",
+              "pred": "F Human Evaluation Details",
+              "score": 100.0
+            },
+            {
+              "gold": "G Example of summary with relatively low ROUGE2-F but qualitatively good.",
+              "pred": null,
+              "score": 0.0
+            },
+            {
+              "gold": "H Abstractiveness of Summaries",
+              "pred": "H Abstractiveness of Summaries",
+              "score": 100.0
+            },
+            {
+              "gold": "I Example Model Outputs",
+              "pred": "I Example Model Outputs",
+              "score": 100.0
+            }
+          ]
+        },
+        "levels_1_only": {
+          "gold_n": 17,
+          "pred_n": 35,
+          "matched": 15,
+          "heading_recall": 0.8824,
+          "heading_precision": 0.4286,
+          "heading_f1": 0.5769,
+          "section_split_accuracy": 0.8824,
+          "pairs": [
+            {
+              "gold": "1 Introduction",
+              "pred": "1 Introduction",
+              "score": 100.0
+            },
+            {
+              "gold": "2 Related Work",
+              "pred": "2 Related Work",
+              "score": 100.0
+            },
+            {
+              "gold": "3 Pre-training Objectives",
+              "pred": "3 Pre-training Objectives",
+              "score": 100.0
+            },
+            {
+              "gold": "4 Pre-training Corpus",
+              "pred": "4 Pre-training Corpus",
+              "score": 100.0
+            },
+            {
+              "gold": "5 Downstream Tasks/Datasets",
+              "pred": "5 Downstream Tasks/Datasets",
+              "score": 100.0
+            },
+            {
+              "gold": "6 Experiments",
+              "pred": "6 Experiments",
+              "score": 100.0
+            },
+            {
+              "gold": "7 Conclusion",
+              "pred": "7 Conclusion",
+              "score": 100.0
+            },
+            {
+              "gold": "8 Code and Model Checkpoints Release",
+              "pred": "8 Code and Model Checkpoints Release",
+              "score": 100.0
+            },
+            {
+              "gold": "A Datasets Statistics",
+              "pred": "A Datasets Statistics",
+              "score": 100.0
+            },
+            {
+              "gold": "B Pre-training Steps",
+              "pred": "B Pre-training Steps",
+              "score": 100.0
+            },
+            {
+              "gold": "C PEGASUS Hyper Parameters",
+              "pred": "C PEGASUS Hyper Parameters",
+              "score": 100.0
+            },
+            {
+              "gold": "D Experiment Figures' Numbers",
+              "pred": null,
+              "score": 0.0
+            },
+            {
+              "gold": "E Low Resource Numbers",
+              "pred": "E Low Resource Numbers",
+              "score": 100.0
+            },
+            {
+              "gold": "F Human Evaluation Details",
+              "pred": "F Human Evaluation Details",
+              "score": 100.0
+            },
+            {
+              "gold": "G Example of summary with relatively low ROUGE2-F but qualitatively good.",
+              "pred": null,
+              "score": 0.0
+            },
+            {
+              "gold": "H Abstractiveness of Summaries",
+              "pred": "H Abstractiveness of Summaries",
+              "score": 100.0
+            },
+            {
+              "gold": "I Example Model Outputs",
+              "pred": "I Example Model Outputs",
+              "score": 100.0
+            }
+          ]
+        },
+        "levels_1_2_excl_abstract_pred": {
+          "gold_n": 25,
+          "pred_n": 34,
+          "matched": 23,
+          "heading_recall": 0.92,
+          "heading_precision": 0.6765,
+          "heading_f1": 0.7797,
+          "section_split_accuracy": 0.92,
+          "pairs": [
+            {
+              "gold": "1 Introduction",
+              "pred": "1 Introduction",
+              "score": 100.0
+            },
+            {
+              "gold": "2 Related Work",
+              "pred": "2 Related Work",
+              "score": 100.0
+            },
+            {
+              "gold": "3 Pre-training Objectives",
+              "pred": "3 Pre-training Objectives",
+              "score": 100.0
+            },
+            {
+              "gold": "3.1 Gap Sentences Generation (GSG)",
+              "pred": "3.1 Gap Sentences Generation (GSG)",
+              "score": 100.0
+            },
+            {
+              "gold": "3.2 Masked Language Model (MLM)",
+              "pred": "3.2 Masked Language Model (MLM)",
+              "score": 100.0
+            },
+            {
+              "gold": "4 Pre-training Corpus",
+              "pred": "4 Pre-training Corpus",
+              "score": 100.0
+            },
+            {
+              "gold": "5 Downstream Tasks/Datasets",
+              "pred": "5 Downstream Tasks/Datasets",
+              "score": 100.0
+            },
+            {
+              "gold": "6 Experiments",
+              "pred": "6 Experiments",
+              "score": 100.0
+            },
+            {
+              "gold": "6.1 Ablations on PEGASUSBASE",
+              "pred": "6.1 Ablations on PEGASUS BASE",
+              "score": 98.0
+            },
+            {
+              "gold": "6.2 Larger Model Results",
+              "pred": "6.2 Larger Model Results",
+              "score": 100.0
+            },
+            {
+              "gold": "6.3 Zero and Low-Resource Summarization",
+              "pred": "6.3 Zero and Low-Resource Summarization",
+              "score": 100.0
+            },
+            {
+              "gold": "6.4 Qualitative Observations and Human Evaluation",
+              "pred": "6.4 Qualitative Observations and Human Evaluation",
+              "score": 100.0
+            },
+            {
+              "gold": "6.5 Test-set Overlap with Pre-training Corpus",
+              "pred": "6.5 Test-set Overlap with Pre-training Corpus",
+              "score": 100.0
+            },
+            {
+              "gold": "6.6 Additional PEGASUSLARGE Improvements",
+              "pred": "6.6 Additional PEGASUS LARGE Improvements",
+              "score": 98.6
+            },
+            {
+              "gold": "7 Conclusion",
+              "pred": "7 Conclusion",
+              "score": 100.0
+            },
+            {
+              "gold": "8 Code and Model Checkpoints Release",
+              "pred": "8 Code and Model Checkpoints Release",
+              "score": 100.0
+            },
+            {
+              "gold": "A Datasets Statistics",
+              "pred": "A Datasets Statistics",
+              "score": 100.0
+            },
+            {
+              "gold": "B Pre-training Steps",
+              "pred": "B Pre-training Steps",
+              "score": 100.0
+            },
+            {
+              "gold": "C PEGASUS Hyper Parameters",
+              "pred": "C PEGASUS Hyper Parameters",
+              "score": 100.0
+            },
+            {
+              "gold": "D Experiment Figures' Numbers",
+              "pred": null,
+              "score": 0.0
+            },
+            {
+              "gold": "E Low Resource Numbers",
+              "pred": "E Low Resource Numbers",
+              "score": 100.0
+            },
+            {
+              "gold": "F Human Evaluation Details",
+              "pred": "F Human Evaluation Details",
+              "score": 100.0
+            },
+            {
+              "gold": "G Example of summary with relatively low ROUGE2-F but qualitatively good.",
+              "pred": null,
+              "score": 0.0
+            },
+            {
+              "gold": "H Abstractiveness of Summaries",
+              "pred": "H Abstractiveness of Summaries",
+              "score": 100.0
+            },
+            {
+              "gold": "I Example Model Outputs",
+              "pred": "I Example Model Outputs",
+              "score": 100.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "reference",
+      "file": "SciBERT A Pretrained Language Model for Scientific Text.pdf",
+      "paper_id": "p_6cd768c13674",
+      "status": "ok",
+      "errors": [],
+      "parser_version": "papermage=0.20.0; vila=0.5.0; smashed=0.1.10; transformers=4.31.0; tokenizers=0.13.3; model=allenai/ivila-row-layoutlm-finetuned-s2vl-v2",
+      "duration_ms": 22873.0,
+      "parse_ms": 6934.62,
+      "predict_ms": 15369.0,
+      "n_blocks": 643.0,
+      "n_vila_entities": 68,
+      "vila_label_counts": {
+        "Paragraph": 30,
+        "Title": 1,
+        "Author": 1,
+        "Abstract": 1,
+        "Section": 20,
+        "List": 2,
+        "Footnote": 3,
+        "Table": 2,
+        "Caption": 2,
+        "Bibliography": 6
+      },
+      "tracemalloc_peak_kb": 47230.3,
+      "rss_delta_kb": -426440.0,
+      "page_count": 6,
+      "title": ": A Pretrained Language Model for Scientific Text",
+      "has_title": true,
+      "n_authors": 3,
+      "abstract_chars": 818,
+      "n_sections": 21,
+      "headings": [
+        "Abstract",
+        "1 Introduction",
+        "2 Methods Background",
+        "Vocabulary",
+        "3 Experimental Setup 3.1 Tasks",
+        "3.2 Datasets",
+        "3.3 Pretrained B ERT Variants B ERT -Base",
+        "S CI B ERT",
+        "Casing",
+        "3.4 Finetuning B ERT",
+        "3.5 Frozen B ERT Embeddings",
+        "4 Results",
+        "4.1 Biomedical Domain",
+        "4.2 Computer Science Domain",
+        "4.3 Multiple Domains",
+        "5 Discussion 5.1 Effect of Finetuning",
+        "5.2 Effect of S CI V OCAB",
+        "6 Related Work",
+        "7 Conclusion and Future Work",
+        "Acknowledgment",
+        "References"
+      ],
+      "heading_norms": [
+        "abstract",
+        "introduction",
+        "method",
+        "other",
+        "experiments",
+        "other",
+        "other",
+        "other",
+        "other",
+        "other",
+        "other",
+        "results",
+        "other",
+        "other",
+        "other",
+        "discussion",
+        "other",
+        "related_work",
+        "future_work",
+        "other",
+        "references"
+      ],
+      "n_paragraphs": 40,
+      "n_references": 33,
+      "full_text_chars": 17422,
+      "n_citation_markers": 30,
+      "n_citation_markers_non_b_id": 0,
+      "n_citation_contexts": 47,
+      "paragraphs_with_coords": 40,
+      "coords_coverage": 1.0,
+      "page_numbers_in_range": true,
+      "unique_section_ids": true,
+      "unique_para_ids": true,
+      "references_leaked_into_full_text": 0,
+      "schema_valid": true,
+      "schema_error": null,
+      "metadata_provider": "parsed"
+    }
+  ]
+}

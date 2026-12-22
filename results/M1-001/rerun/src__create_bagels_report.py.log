@@ -1,0 +1,18 @@
+script: src/create_bagels_report.py
+ran_at_utc: 2026-12-18T18:22:35.673075+00:00
+argv: python src/create_bagels_report.py
+exit_code: 0
+timed_out: False
+duration_s: 0.290
+--- stdout ---
+=================================================================
+BAGELS INSPECTION REPORT GENERATED
+=================================================================
+Output file: reference\BAGELS_INSPECTION_REPORT.md
+Report size: 3797 bytes
+Report generation completed successfully.
+
+--- stderr ---
+
+--- file changes vs original (isolated copy) ---
+IDENTICAL after normalising dates: reference/BAGELS_INSPECTION_REPORT.md

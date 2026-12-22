@@ -1,0 +1,507 @@
+{
+  "task": "M1-010",
+  "generated_utc": "2026-12-20T03:04:38.985997+00:00",
+  "passed": true,
+  "errors": [],
+  "checks": {
+    "protocol_frozen_with_m1_tag_and_later_m3_tag": {
+      "passed": true,
+      "details": {
+        "protocol_id": "protocol-m1-v1",
+        "protocol_version": "m1-v1",
+        "status": "FROZEN",
+        "frozen_on": "2026-12-20",
+        "tags": {
+          "m1_freeze_tag": "protocol-m1-v1",
+          "m3_equal_budget_freeze_tag_later": "protocol-v1",
+          "m3_note": "M3-104 must later freeze the equal-budget recipe in config/m3/protocol.yaml and tag protocol-v1 before M3-105..107 start.  M3-104, M3-102, M3-112 and downstream consumers must read dataset sizes, seeds and targets from this frozen M1 file and must not alter them silently."
+        }
+      }
+    },
+    "approval_q09_pending_with_blank_fields_and_no_approval_claim": {
+      "passed": true,
+      "details": {
+        "approval": {
+          "question": "Q-09",
+          "approval_status": "PENDING-EXTERNAL",
+          "approved": false,
+          "team_approver": null,
+          "team_signature": null,
+          "team_date": null,
+          "guide_approver": null,
+          "guide_signature": null,
+          "guide_date": null,
+          "approval_record_path": null
+        },
+        "statement": "No team or guide approval signature/date has been recorded.  Every entry under numeric_targets is a PROPOSED hypothesis/threshold for human review (Q-09), not an approved commitment and not an achieved result.  Blank fields must be filled only by a human with a date and an approval record; the agent must never fabricate approval."
+      }
+    },
+    "numeric_targets_are_proposed_hypotheses_not_outcomes": {
+      "passed": true,
+      "details": [
+        {
+          "id": "H1",
+          "name": "fine_tuned_beats_pretrained_rougeL",
+          "status": "PROPOSED_PENDING_APPROVAL",
+          "evidence_status": "NOT_RUN"
+        },
+        {
+          "id": "H2",
+          "name": "best_fine_tuned_beats_lead3",
+          "status": "PROPOSED_PENDING_APPROVAL",
+          "evidence_status": "NOT_RUN"
+        },
+        {
+          "id": "H3",
+          "name": "sectionwise_beats_truncation_rougeL",
+          "status": "PROPOSED_PENDING_APPROVAL",
+          "evidence_status": "NOT_RUN"
+        },
+        {
+          "id": "H4",
+          "name": "recent_test_beats_lead3_rougeL_with_validity_gate",
+          "status": "PROPOSED_PENDING_APPROVAL",
+          "evidence_status": "NOT_RUN"
+        },
+        {
+          "id": "H5",
+          "name": "limitgen_macro_f1_beats_majority",
+          "status": "PROPOSED_PENDING_APPROVAL",
+          "evidence_status": "NOT_RUN"
+        }
+      ]
+    },
+    "licence_registry_matches_target_gates": {
+      "passed": true,
+      "details": {
+        "registry_datasets": [
+          {
+            "dataset": "arxiv",
+            "registry_licence": "UNKNOWN",
+            "target_licence": "UNKNOWN",
+            "permit": false
+          },
+          {
+            "dataset": "pubmed",
+            "registry_licence": "UNKNOWN",
+            "target_licence": "UNKNOWN",
+            "permit": false
+          },
+          {
+            "dataset": "scitldr",
+            "registry_licence": "UNKNOWN",
+            "target_licence": "UNKNOWN",
+            "permit": false
+          },
+          {
+            "dataset": "multixscience",
+            "registry_licence": "UNKNOWN",
+            "target_licence": "UNKNOWN",
+            "permit": false
+          },
+          {
+            "dataset": "bagels",
+            "registry_licence": "UNKNOWN",
+            "target_licence": "UNKNOWN",
+            "permit": false
+          },
+          {
+            "dataset": "limitgen",
+            "registry_licence": "CC-BY-4.0",
+            "target_licence": "CC-BY-4.0",
+            "permit": true
+          }
+        ],
+        "settings_evaluation_datasets": [
+          "limitgen"
+        ],
+        "problems": []
+      }
+    },
+    "own_corpus_manifest_counts_hashes_and_target_sizes_match": {
+      "passed": true,
+      "details": {
+        "sha256": "6271a8ed9b0d017ebb1ccf8a64a4126c666d5d137aa8e5b2a1e2038909db9b23",
+        "counts": {
+          "total": 26,
+          "all_licence_ok": true,
+          "parser_test": 16,
+          "gap_dev": 13,
+          "gap_test": 13,
+          "synthesis_total": 21,
+          "synthesis_by_topic": {
+            "limitations_and_gaps": 8,
+            "scientific_literature": 5,
+            "summarization_evaluation": 8
+          }
+        },
+        "target_sizes": {
+          "train": 0,
+          "val": 13,
+          "test": 13
+        }
+      }
+    },
+    "recent_test_and_m1_009_cutoff_gate_match_policy": {
+      "passed": true,
+      "details": {
+        "csv_sha256": "f7df5529506efb13417f5b2b4e5a3b1a8379c8ed6146851ec093a5fa9b759cc5",
+        "accepted_papers": 50,
+        "cutoff": {
+          "base_utc": "2026-10-28T04:34:32Z",
+          "safety_margin_hours": 48,
+          "timestamp_utc": "2026-10-30T04:34:32Z",
+          "date": "2026-10-30"
+        },
+        "valid_for_all_evaluated_models": false,
+        "all_evaluated_model_cutoffs_recorded": false,
+        "pending_match": true,
+        "gate": {
+          "status": "PARTIAL",
+          "full_contamination_validity": false,
+          "m3_112_full_claim_permitted": false,
+          "valid_for_all_evaluated_models": false,
+          "all_evaluated_model_cutoffs_recorded": false,
+          "pending_model_cutoffs": [
+            {
+              "id": "ollama_local_llm",
+              "label": "Local Ollama LLM (M3-110)",
+              "blocker": "The Ollama model tag is not selected yet (Q-07). No card-stated knowledge/pretraining cutoff can be recorded until a human/team chooses the tag and verifies its model card; any selected LLM whose stated cutoff is later than the computed M1-009 cutoff requires recomputation and re-collection of the recent test set before M3-112 claims."
+            }
+          ],
+          "blockers": [
+            "ollama_local_llm: The Ollama model tag is not selected yet (Q-07). No card-stated knowledge/pretraining cutoff can be recorded until a human/team chooses the tag and verifies its model card; any selected LLM whose stated cutoff is later than the computed M1-009 cutoff requires recomputation and re-collection of the recent test set before M3-112 claims.",
+            "valid_for_all_evaluated_models is not true",
+            "all_evaluated_model_cutoffs_recorded is not true"
+          ],
+          "closed_model_caveat_required": true
+        },
+        "require_full_raised": true,
+        "final_audit_passed": true,
+        "m1_009_validator_passed": true
+      }
+    },
+    "limitgen_splits_items_mapped_counts_and_hashes_match_targets": {
+      "passed": true,
+      "details": {
+        "split_sha256": "c41b4f3360f4f6f8267aaa6025a1aad6e98469110a5eba42427975d8fddf4a75",
+        "jsonl_sha256": "5c53b0701f1b01cf69bd80611e69827ec73fb679b435861fa2e4b4ff03f17e70",
+        "items": 7046,
+        "split_rows": 1442,
+        "computed": {
+          "paper_counts": {
+            "human:dev": 500,
+            "human:test": 500,
+            "syn:dev": 221,
+            "syn:test": 221
+          },
+          "item_counts": {
+            "human:dev": 2992,
+            "human:test": 3054,
+            "syn:dev": 493,
+            "syn:test": 507
+          },
+          "mapped_counts": {
+            "syn": {
+              "dev": 374,
+              "test": 376
+            },
+            "human": {
+              "dev": 1937,
+              "test": 1975
+            }
+          },
+          "null_counts": {
+            "syn": {
+              "dev": 119,
+              "test": 131
+            },
+            "human": {
+              "dev": 1055,
+              "test": 1079
+            }
+          },
+          "mapped_total": 4662,
+          "null_total": 2384,
+          "labels": [
+            "Dataset Gap",
+            "Evaluation Gap",
+            "Methodological Gap",
+            "None"
+          ]
+        }
+      }
+    },
+    "bagels_id_only_manifest_fail_closed_and_counts_match": {
+      "passed": true,
+      "details": {
+        "manifest_sha256": "358b21e5174292c2950ff2d6b25fba535095f05fde93d442c5123961e5719358",
+        "fields": [
+          "item_id",
+          "folder",
+          "split",
+          "seed",
+          "source_revision"
+        ],
+        "rows": 13986,
+        "splits": {
+          "dev": 6993,
+          "test": 6993
+        },
+        "content_downloaded": false,
+        "target_sizes": {
+          "train": 0,
+          "val": 0,
+          "test": 0
+        },
+        "proposed_if_cleared": {
+          "target_use": "gap-eval",
+          "sizes": {
+            "train": 0,
+            "val": 6993,
+            "test": 6993
+          },
+          "selection_rule": "Existing m1/data/bagels_split_manifest.csv ID-level split (seed 42, dev 6,993 / test 6,993); activation requires recorded licence and new protocol revision; no content downloaded yet."
+        },
+        "licence_permitted": false,
+        "bagels_files_in_m1_data": [
+          "bagels_split_manifest.csv"
+        ]
+      }
+    },
+    "ci_width_has_no_pilot_and_recomputed_analytic_sensitivity": {
+      "passed": true,
+      "details": {
+        "ci_width": {
+          "pilot_run_exists": false,
+          "status": "PENDING-EXTERNAL",
+          "empirical_half_width": null,
+          "pilot_run": null,
+          "n_for_planning": 500
+        },
+        "grid": [
+          {
+            "sigma": 0.05,
+            "half_width": 0.0043827
+          },
+          {
+            "sigma": 0.1,
+            "half_width": 0.0087654
+          },
+          {
+            "sigma": 0.2,
+            "half_width": 0.0175308
+          },
+          {
+            "sigma": 0.5,
+            "half_width": 0.0438269
+          }
+        ],
+        "expected": [
+          {
+            "sigma": 0.05,
+            "half_width": 0.0043827
+          },
+          {
+            "sigma": 0.1,
+            "half_width": 0.0087654
+          },
+          {
+            "sigma": 0.2,
+            "half_width": 0.0175308
+          },
+          {
+            "sigma": 0.5,
+            "half_width": 0.0438269
+          }
+        ]
+      }
+    },
+    "compute_budget_proposed_cap_and_active_gpu_hours": {
+      "passed": true,
+      "details": {
+        "status": "PROPOSED_PENDING_EXTERNAL",
+        "question": "Q-10",
+        "gpu_available_locally": false,
+        "active_now_gpu_hours": 0.0,
+        "core_runs": 36,
+        "long_baseline_runs": 24,
+        "total_runs": 60,
+        "proposed_cap_gpu_hours": 61.0,
+        "optimizer_steps_per_run": 2000,
+        "effective_batch_size": 16,
+        "training_seeds": [
+          42,
+          43,
+          44
+        ]
+      }
+    },
+    "all_referenced_evidence_paths_exist": {
+      "passed": true,
+      "details": {
+        "missing": []
+      }
+    },
+    "protocol_report_present_with_required_sections_values_hashes_caveats": {
+      "passed": true,
+      "details": {
+        "report_path": "m1/reports/PROTOCOL.md",
+        "report_sha256": "514b52fe941b000ab89eedee675ede4595f549963555ae62544d130e21f48c1e",
+        "targets_sha256_recorded_in_report": true,
+        "markers_checked": 88,
+        "missing_markers": []
+      }
+    },
+    "blocked_datasets_have_zero_active_sizes_and_only_declared_active_ones": {
+      "passed": true,
+      "details": {
+        "datasets": {
+          "arxiv": {
+            "train": 0,
+            "val": 0,
+            "test": 0
+          },
+          "pubmed": {
+            "train": 0,
+            "val": 0,
+            "test": 0
+          },
+          "scitldr": {
+            "train": 0,
+            "val": 0,
+            "test": 0
+          },
+          "multixscience": {
+            "train": 0,
+            "val": 0,
+            "test": 0
+          },
+          "bagels": {
+            "train": 0,
+            "val": 0,
+            "test": 0
+          },
+          "limitgen": {
+            "train": 0,
+            "val": 3485,
+            "test": 3561
+          },
+          "recent_test": {
+            "train": 0,
+            "val": 0,
+            "test": 50
+          },
+          "own_corpus": {
+            "train": 0,
+            "val": 13,
+            "test": 13
+          }
+        }
+      }
+    }
+  },
+  "summary": {
+    "protocol_id": "protocol-m1-v1",
+    "protocol_version": "m1-v1",
+    "status": "FROZEN",
+    "frozen_on": "2026-12-20",
+    "targets_path": "config/m3/targets.yaml",
+    "targets_sha256": "42b95bcbcc06a466816fc90df3d76c2857b8498f08177d4da2581da5e32850ad",
+    "report_path": "m1/reports/PROTOCOL.md",
+    "report_sha256": "514b52fe941b000ab89eedee675ede4595f549963555ae62544d130e21f48c1e",
+    "approval_q09": {
+      "approval_status": "PENDING-EXTERNAL",
+      "approved": false
+    },
+    "datasets": {
+      "arxiv": {
+        "train": 0,
+        "val": 0,
+        "test": 0
+      },
+      "pubmed": {
+        "train": 0,
+        "val": 0,
+        "test": 0
+      },
+      "scitldr": {
+        "train": 0,
+        "val": 0,
+        "test": 0
+      },
+      "multixscience": {
+        "train": 0,
+        "val": 0,
+        "test": 0
+      },
+      "bagels": {
+        "train": 0,
+        "val": 0,
+        "test": 0
+      },
+      "limitgen": {
+        "train": 0,
+        "val": 3485,
+        "test": 3561
+      },
+      "recent_test": {
+        "train": 0,
+        "val": 0,
+        "test": 50
+      },
+      "own_corpus": {
+        "train": 0,
+        "val": 13,
+        "test": 13
+      }
+    },
+    "hypotheses": [
+      {
+        "id": "H1",
+        "status": "PROPOSED_PENDING_APPROVAL",
+        "evidence_status": "NOT_RUN"
+      },
+      {
+        "id": "H2",
+        "status": "PROPOSED_PENDING_APPROVAL",
+        "evidence_status": "NOT_RUN"
+      },
+      {
+        "id": "H3",
+        "status": "PROPOSED_PENDING_APPROVAL",
+        "evidence_status": "NOT_RUN"
+      },
+      {
+        "id": "H4",
+        "status": "PROPOSED_PENDING_APPROVAL",
+        "evidence_status": "NOT_RUN"
+      },
+      {
+        "id": "H5",
+        "status": "PROPOSED_PENDING_APPROVAL",
+        "evidence_status": "NOT_RUN"
+      }
+    ],
+    "ci_width": {
+      "pilot_run_exists": false,
+      "status": "PENDING-EXTERNAL",
+      "empirical_half_width": null,
+      "analytic_n": 500
+    },
+    "compute_budget": {
+      "status": "PROPOSED_PENDING_EXTERNAL",
+      "question": "Q-10",
+      "active_now_gpu_hours": 0.0,
+      "proposed_cap_gpu_hours": 61.0,
+      "total_runs_if_all_cleared": 60
+    },
+    "contamination_gate": {
+      "status": "PARTIAL",
+      "m3_112_full_claim_permitted": false,
+      "closed_model_caveat_required": true,
+      "require_full_raised": true
+    }
+  },
+  "evidence_dir": "results/M1-010"
+}

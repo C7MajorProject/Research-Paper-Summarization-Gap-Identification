@@ -1,0 +1,648 @@
+paper_key,group,pdf_path,pdf_page_count,expected_heading,expected_source,parser_heading,parser_section_index,match_status,fuzzy_score,reviewer_decision,reviewer_corrected_heading,reviewer_notes,human_verified
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,Introduction,PDF outline bookmark (provisional),1 Introduction,1,matched,100.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,Background,PDF outline bookmark (provisional),2 Background,2,matched,100.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,Model Architecture,PDF outline bookmark (provisional),3 Model Architecture,3,matched,100.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,Encoder and Decoder Stacks,PDF outline bookmark (provisional),3.1 Encoder and Decoder Stacks,4,matched,100.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,Attention,PDF outline bookmark (provisional),3.2 Attention,5,matched,100.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,Position-wise Feed-Forward Networks,PDF outline bookmark (provisional),3.3 Position-wise Feed-Forward Networks,9,matched,100.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,Embeddings and Softmax,PDF outline bookmark (provisional),3.4 Embeddings and Softmax,10,matched,100.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,Positional Encoding,PDF outline bookmark (provisional),3.5 Positional Encoding,11,matched,100.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,Why Self-Attention,PDF outline bookmark (provisional),4 Why Self-Attention,12,matched,100.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,Training,PDF outline bookmark (provisional),5 Training,13,matched,100.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,Training Data and Batching,PDF outline bookmark (provisional),5.1 Training Data and Batching,14,matched,100.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,Hardware and Schedule,PDF outline bookmark (provisional),5.2 Hardware and Schedule,15,matched,100.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,Optimizer,PDF outline bookmark (provisional),5.3 Optimizer,16,matched,100.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,Regularization,PDF outline bookmark (provisional),5.4 Regularization,17,matched,100.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,Results,PDF outline bookmark (provisional),6 Results,19,matched,100.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,Machine Translation,PDF outline bookmark (provisional),6.1 Machine Translation,20,matched,100.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,Model Variations,PDF outline bookmark (provisional),6.2 Model Variations,21,matched,100.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,English Constituency Parsing,PDF outline bookmark (provisional),6.3 English Constituency Parsing,22,matched,100.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,Conclusion,PDF outline bookmark (provisional),7 Conclusion,23,matched,100.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,,PDF outline bookmark (provisional),Abstract,0,extra_in_parser,0.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,,PDF outline bookmark (provisional),3.2.1 Scaled Dot-Product Attention,6,extra_in_parser,0.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,,PDF outline bookmark (provisional),3.2.2 Multi-Head Attention,7,extra_in_parser,0.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,,PDF outline bookmark (provisional),3.2.3 Applications of Attention in our Model,8,extra_in_parser,0.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,,PDF outline bookmark (provisional),Label Smoothing,18,extra_in_parser,0.0,,,,False
+Attention Is All You Need (Transformers).pdf,reference,Pavan/Attention Is All You Need (Transformers).pdf,15,,PDF outline bookmark (provisional),Attention Visualizations,24,extra_in_parser,0.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,1 Introduction,PDF outline bookmark (provisional),1 Introduction,1,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,2 Related Work,PDF outline bookmark (provisional),2 Related Work,2,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,3 Pre-training Objectives,PDF outline bookmark (provisional),3 Pre-training Objectives,3,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,3.1 Gap Sentences Generation (GSG),PDF outline bookmark (provisional),3.1 Gap Sentences Generation (GSG),4,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,3.2 Masked Language Model (MLM),PDF outline bookmark (provisional),3.2 Masked Language Model (MLM),7,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,4 Pre-training Corpus,PDF outline bookmark (provisional),4 Pre-training Corpus,8,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,5 Downstream Tasks/Datasets,PDF outline bookmark (provisional),5 Downstream Tasks/Datasets,9,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,6 Experiments,PDF outline bookmark (provisional),6 Experiments,10,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,6.1 Ablations on PEGASUSBASE,PDF outline bookmark (provisional),6.1 Ablations on PEGASUSBASE,11,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,6.2 Larger Model Results,PDF outline bookmark (provisional),6.2 Larger Model Results,14,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,6.3 Zero and Low-Resource Summarization,PDF outline bookmark (provisional),6.3 Zero and Low-Resource Summarization,15,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,6.4 Qualitative Observations and Human Evaluation,PDF outline bookmark (provisional),6.4 Qualitative Observations and Human Evaluation,16,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,6.5 Test-set Overlap with Pre-training Corpus,PDF outline bookmark (provisional),6.5 Test-set Overlap with Pre-training Corpus,17,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,6.6 Additional PEGASUSLARGE Improvements,PDF outline bookmark (provisional),6.6 Additional PEGASUSLARGE Improvements,18,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,7 Conclusion,PDF outline bookmark (provisional),7 Conclusion,19,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,8 Code and Model Checkpoints Release,PDF outline bookmark (provisional),8 Code and Model Checkpoints Release,20,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,A Datasets Statistics,PDF outline bookmark (provisional),A Datasets Statistics,22,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,B Pre-training Steps,PDF outline bookmark (provisional),B Pre-training Steps,23,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,C PEGASUS Hyper Parameters,PDF outline bookmark (provisional),C PEGASUS Hyper Parameters,24,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,D Experiment Figures' Numbers,PDF outline bookmark (provisional),D Experiment Figures' Numbers,25,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,E Low Resource Numbers,PDF outline bookmark (provisional),E Low Resource Numbers,26,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,F Human Evaluation Details,PDF outline bookmark (provisional),F Human Evaluation Details,27,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,G Example of summary with relatively low ROUGE2-F but qualitatively good.,PDF outline bookmark (provisional),,,missing_from_parser,0.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,H Abstractiveness of Summaries,PDF outline bookmark (provisional),H Abstractiveness of Summaries,28,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,I Example Model Outputs,PDF outline bookmark (provisional),I Example Model Outputs,29,matched,100.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,,PDF outline bookmark (provisional),Abstract,0,extra_in_parser,0.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,,PDF outline bookmark (provisional),Random,5,extra_in_parser,0.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,,PDF outline bookmark (provisional),Principal,6,extra_in_parser,0.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,,PDF outline bookmark (provisional),6.1.1 PRE-TRAINING CORPUS,12,extra_in_parser,0.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,,PDF outline bookmark (provisional),6.1.3 EFFECT OF VOCABULARY,13,extra_in_parser,0.0,,,,False
+PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,reference,Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf,55,,PDF outline bookmark (provisional),Acknowledgments,21,extra_in_parser,0.0,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,Introduction,PDF outline bookmark (provisional),1 Introduction,1,matched,100.0,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,Related Work,PDF outline bookmark (provisional),2 Related Work,2,matched,100.0,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,Structure-Aware Retrieval-Augmented Generation,PDF outline bookmark (provisional),2.1 Structure-Aware Retrieval-Augmented Generation,3,matched,100.0,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,Rhetorical Structure Theory for Text Generation,PDF outline bookmark (provisional),2.2 Rhetorical Structure Theory for Text Generation,4,matched,100.0,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,Proposed Method,PDF outline bookmark (provisional),3 Proposed Method,5,matched,100.0,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,Experimental Settings,PDF outline bookmark (provisional),4 Experimental Settings,6,matched,100.0,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,Results and Analysis,PDF outline bookmark (provisional),5 Results and Analysis,7,matched,100.0,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,Conclusion,PDF outline bookmark (provisional),6 Conclusion,9,matched,100.0,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,Details of Evaluation Metrics,PDF outline bookmark (provisional),A Details of Evaluation Metrics,13,matched,96.7,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,Details of Baselines,PDF outline bookmark (provisional),B Details of Baselines,14,matched,95.2,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,Parsing Evaluation,PDF outline bookmark (provisional),C Parsing Evaluation,15,matched,94.7,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,Comparison with Shallow Discourse Markers,PDF outline bookmark (provisional),D Comparison with Shallow Discourse Markers,16,matched,97.6,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,Significance Testing,PDF outline bookmark (provisional),E Significance Testing,17,matched,95.2,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,Case Studies,PDF outline bookmark (provisional),F Case Studies,18,matched,92.3,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,Use of Large Language Models,PDF outline bookmark (provisional),G Use of Large Language Models,19,matched,96.6,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,Prompts for Disco-RAG,PDF outline bookmark (provisional),H Prompts for Disco-RAG,20,matched,95.5,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,Human Evaluation Guidelines,PDF outline bookmark (provisional),I Human Evaluation Guidelines,21,matched,96.4,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,,PDF outline bookmark (provisional),Abstract,0,extra_in_parser,0.0,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,,PDF outline bookmark (provisional),Impact of Structure Quality and Perturbation,8,extra_in_parser,0.0,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,,PDF outline bookmark (provisional),Ethical Considerations,10,extra_in_parser,0.0,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,,PDF outline bookmark (provisional),Limitations,11,extra_in_parser,0.0,,,,False
+2601.04377.pdf,corpus,data/corpus_pdfs/2601.04377.pdf,31,,PDF outline bookmark (provisional),Acknowledgements,12,extra_in_parser,0.0,,,,False
+2602.08709.pdf,corpus,data/corpus_pdfs/2602.08709.pdf,10,Introduction,PDF outline bookmark (provisional),1 Introduction,1,matched,100.0,,,,False
+2602.08709.pdf,corpus,data/corpus_pdfs/2602.08709.pdf,10,Opinion Summarization Evaluation,PDF outline bookmark (provisional),2 Opinion Summarization Evaluation,2,matched,100.0,,,,False
+2602.08709.pdf,corpus,data/corpus_pdfs/2602.08709.pdf,10,FactSim: A new method to evaluate text summarization,PDF outline bookmark (provisional),3 FactSim: A new method to evaluate text summarization,3,matched,100.0,,,,False
+2602.08709.pdf,corpus,data/corpus_pdfs/2602.08709.pdf,10,Formulation,PDF outline bookmark (provisional),3.1 Formulation,4,matched,100.0,,,,False
+2602.08709.pdf,corpus,data/corpus_pdfs/2602.08709.pdf,10,Extraction of fact tuples,PDF outline bookmark (provisional),3.2 Extraction of fact tuples,5,matched,100.0,,,,False
+2602.08709.pdf,corpus,data/corpus_pdfs/2602.08709.pdf,10,Experiments,PDF outline bookmark (provisional),4 Experiments,6,matched,100.0,,,,False
+2602.08709.pdf,corpus,data/corpus_pdfs/2602.08709.pdf,10,Datasets,PDF outline bookmark (provisional),4.1 Datasets,7,matched,100.0,,,,False
+2602.08709.pdf,corpus,data/corpus_pdfs/2602.08709.pdf,10,Experimental setup,PDF outline bookmark (provisional),4.2 Experimental setup,8,matched,100.0,,,,False
+2602.08709.pdf,corpus,data/corpus_pdfs/2602.08709.pdf,10,Results,PDF outline bookmark (provisional),5 Results,9,matched,100.0,,,,False
+2602.08709.pdf,corpus,data/corpus_pdfs/2602.08709.pdf,10,FactSim as a factuality score,PDF outline bookmark (provisional),5.1 FactSim as a factuality score,10,matched,100.0,,,,False
+2602.08709.pdf,corpus,data/corpus_pdfs/2602.08709.pdf,10,FactSim as a summarization score,PDF outline bookmark (provisional),5.2 FactSim as a summarization score,11,matched,100.0,,,,False
+2602.08709.pdf,corpus,data/corpus_pdfs/2602.08709.pdf,10,Fact-tuple analysis for explainable summaries,PDF outline bookmark (provisional),5.3 Fact-tuple analysis for explainable summaries,12,matched,100.0,,,,False
+2602.08709.pdf,corpus,data/corpus_pdfs/2602.08709.pdf,10,Conclusion,PDF outline bookmark (provisional),6 Conclusion,13,matched,100.0,,,,False
+2602.08709.pdf,corpus,data/corpus_pdfs/2602.08709.pdf,10,Limitations,PDF outline bookmark (provisional),7 Limitations,14,matched,100.0,,,,False
+2602.08709.pdf,corpus,data/corpus_pdfs/2602.08709.pdf,10,Annotated dataset,PDF outline bookmark (provisional),7.1 Annotated dataset,15,matched,100.0,,,,False
+2602.08709.pdf,corpus,data/corpus_pdfs/2602.08709.pdf,10,Information extraction,PDF outline bookmark (provisional),7.2 Information extraction,16,matched,100.0,,,,False
+2602.08709.pdf,corpus,data/corpus_pdfs/2602.08709.pdf,10,Summarization Prompt,PDF outline bookmark (provisional),A Summarization Prompt,17,matched,95.2,,,,False
+2602.08709.pdf,corpus,data/corpus_pdfs/2602.08709.pdf,10,Facts similarities for a sample product,PDF outline bookmark (provisional),B Facts similarities for a sample product,18,matched,97.5,,,,False
+2602.08709.pdf,corpus,data/corpus_pdfs/2602.08709.pdf,10,,PDF outline bookmark (provisional),Abstract,0,extra_in_parser,0.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,Abstract,PDF outline bookmark (provisional),Abstract,0,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,1 Introduction,PDF outline bookmark (provisional),1 Introduction,1,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,2 Methodology,PDF outline bookmark (provisional),2 Methodology,2,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,2.1 Problem statement,PDF outline bookmark (provisional),2.1 Problem statement,3,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,2.2 Background,PDF outline bookmark (provisional),2.2 Background,4,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,2.3 Baselines,PDF outline bookmark (provisional),2.3 Baselines,5,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,2.4 Proposed framework: VILLA,PDF outline bookmark (provisional),2.4 Proposed framework: VILLA,6,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,2.5 Expert curated influenza A dataset,PDF outline bookmark (provisional),2.5 Expert curated influenza A dataset,7,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,2.6 Evaluation strategy,PDF outline bookmark (provisional),2.6 Evaluation strategy,8,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,3 Experimental Setup,PDF outline bookmark (provisional),3 Experimental Setup,9,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,3.1 Response generators for zero-shot prompting and RAG-based methods,PDF outline bookmark (provisional),3.1 Response generators for zero-shot prompting and RAG-based methods,10,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,3.2 Embedders for RAG-based methods,PDF outline bookmark (provisional),3.2 Embedders for RAG-based methods,11,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,3.3 Other frameworks,PDF outline bookmark (provisional),3.3 Other frameworks,12,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,4 Results,PDF outline bookmark (provisional),4 Results,13,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,4.1 Performance of zero-shot prompting,PDF outline bookmark (provisional),4.1 Performance of zero-shot prompting,14,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,4.2 Viral mutation extraction using RAG with abstracts,PDF outline bookmark (provisional),4.2 Viral mutation extraction using RAG with abstracts,15,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,4.3 Viral mutation extraction using RAG with full text,PDF outline bookmark (provisional),4.3 Viral mutation extraction using RAG with full text,16,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,4.4 Viral mutation extraction using VILLA,PDF outline bookmark (provisional),4.4 Viral mutation extraction using VILLA,17,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,4.5 Benchmarking RAG-based frameworks for viral mutation extraction,PDF outline bookmark (provisional),4.5 Benchmarking RAG-based frameworks for viral mutation extraction,18,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,4.6 Qualitative evaluation,PDF outline bookmark (provisional),4.6 Qualitative evaluation,19,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,5 Contribution to Virology,PDF outline bookmark (provisional),5 Contribution to Virology,20,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,6 Limitations and Ethical Considerations,PDF outline bookmark (provisional),6 Limitations and Ethical Considerations,21,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,7 Conclusion,PDF outline bookmark (provisional),7 Conclusion,22,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,Acknowledgments,PDF outline bookmark (provisional),Acknowledgments,23,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,A Related Work,PDF outline bookmark (provisional),A Related Work,24,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,B Benchmark Datasets for Scientific Information Extraction,PDF outline bookmark (provisional),B Benchmark Datasets for Scientific Information Extraction,25,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,B.1 Named entity recognition,PDF outline bookmark (provisional),B.1 Named entity recognition,26,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,B.2 Information extraction,PDF outline bookmark (provisional),B.2 Information extraction,27,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,B.3 Relation extraction,PDF outline bookmark (provisional),B.3 Relation extraction,28,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,B.4 Document classification,PDF outline bookmark (provisional),B.4 Document classification,29,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,B.5 Question answering,PDF outline bookmark (provisional),B.5 Question answering,30,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,C Baseline Implementation,PDF outline bookmark (provisional),C Baseline Implementation,31,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,C.1 Zero-shot prompting,PDF outline bookmark (provisional),C.1 Zero-shot prompting,32,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,C.2 RAG with abstracts,PDF outline bookmark (provisional),C.2 RAG with abstracts,33,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,C.3 RAG with full text,PDF outline bookmark (provisional),C.3 RAG with full text,34,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,C.4 Response generator models,PDF outline bookmark (provisional),C.4 Response generator models,35,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,C.5 Embedder models,PDF outline bookmark (provisional),C.5 Embedder models,36,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,C.6 Other frameworks,PDF outline bookmark (provisional),C.6 Other frameworks,37,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,D Qualitative Evaluation,PDF outline bookmark (provisional),D Qualitative Evaluation,38,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,D.1 Rubrics for evaluating LLM responses,PDF outline bookmark (provisional),D.1 Rubrics for evaluating LLM responses,39,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,D.2 User interface for qualitative evaluation,PDF outline bookmark (provisional),D.2 User interface for qualitative evaluation,40,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,D.3 Implementation,PDF outline bookmark (provisional),D.3 Implementation,41,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,E Viral Mutation Extraction Using Baseline Models,PDF outline bookmark (provisional),E Viral Mutation Extraction Using Baseline Models,42,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,E.1 Zero-shot prompting,PDF outline bookmark (provisional),E.1 Zero-shot prompting,43,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,E.2 Vanilla retrieval-augmented generation (RAG),PDF outline bookmark (provisional),E.2 Vanilla retrieval-augmented generation,44,matched,93.8,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,E.3 Viral mutation extraction using VILLA,PDF outline bookmark (provisional),E.3 Viral mutation extraction using VILLA,45,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,F Benchmarking SIE Methods for Viral Mutation Extraction,PDF outline bookmark (provisional),F Benchmarking SIE Methods for Viral Mutation Extraction,46,matched,100.0,,,,False
+2603.23849.pdf,corpus,data/corpus_pdfs/2603.23849.pdf,24,,PDF outline bookmark (provisional),"HiPerRAG, and Qwen3-Next-80B-A3B-Instruct as responder",47,extra_in_parser,0.0,,,,False
+2604.03583.pdf,corpus,data/corpus_pdfs/2604.03583.pdf,14,Introduction,PDF outline bookmark (provisional),1 Introduction,1,matched,100.0,,,,False
+2604.03583.pdf,corpus,data/corpus_pdfs/2604.03583.pdf,14,Related works,PDF outline bookmark (provisional),2 Related works,2,matched,100.0,,,,False
+2604.03583.pdf,corpus,data/corpus_pdfs/2604.03583.pdf,14,Proposed model,PDF outline bookmark (provisional),3 Proposed model,3,matched,100.0,,,,False
+2604.03583.pdf,corpus,data/corpus_pdfs/2604.03583.pdf,14,Encoder,PDF outline bookmark (provisional),3.1 Encoder,4,matched,100.0,,,,False
+2604.03583.pdf,corpus,data/corpus_pdfs/2604.03583.pdf,14,Decoder,PDF outline bookmark (provisional),3.2 Decoder,5,matched,100.0,,,,False
+2604.03583.pdf,corpus,data/corpus_pdfs/2604.03583.pdf,14,Fine-tuning and experimental setup,PDF outline bookmark (provisional),3.3 Fine-tuning and experimental setup,6,matched,100.0,,,,False
+2604.03583.pdf,corpus,data/corpus_pdfs/2604.03583.pdf,14,Evaluation,PDF outline bookmark (provisional),4 Evaluation,7,matched,100.0,,,,False
+2604.03583.pdf,corpus,data/corpus_pdfs/2604.03583.pdf,14,Results,PDF outline bookmark (provisional),4.1 Results,8,matched,100.0,,,,False
+2604.03583.pdf,corpus,data/corpus_pdfs/2604.03583.pdf,14,Discussions,PDF outline bookmark (provisional),4.2 Discussions,9,matched,100.0,,,,False
+2604.03583.pdf,corpus,data/corpus_pdfs/2604.03583.pdf,14,Conclusion and future directions,PDF outline bookmark (provisional),5 Conclusion and future directions,10,matched,100.0,,,,False
+2604.03583.pdf,corpus,data/corpus_pdfs/2604.03583.pdf,14,GNN main components,PDF outline bookmark (provisional),A GNN main components,11,matched,95.0,,,,False
+2604.03583.pdf,corpus,data/corpus_pdfs/2604.03583.pdf,14,Additional evaluation,PDF outline bookmark (provisional),B Additional evaluation,12,matched,95.5,,,,False
+2604.03583.pdf,corpus,data/corpus_pdfs/2604.03583.pdf,14,Dataset generation,PDF outline bookmark (provisional),C Dataset generation,13,matched,94.7,,,,False
+2604.03583.pdf,corpus,data/corpus_pdfs/2604.03583.pdf,14,Architectural details for reproducibility,PDF outline bookmark (provisional),D Architectural details for reproducibility,14,matched,97.6,,,,False
+2604.03583.pdf,corpus,data/corpus_pdfs/2604.03583.pdf,14,Assessment of MLP-GAT performance gap,PDF outline bookmark (provisional),E Assessment of MLP-GAT performance gap,15,matched,97.4,,,,False
+2604.03583.pdf,corpus,data/corpus_pdfs/2604.03583.pdf,14,,PDF outline bookmark (provisional),Abstract,0,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Introduction,PDF outline bookmark (provisional),1 Introduction,1,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Related Work,PDF outline bookmark (provisional),2 Related Work,2,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Proposed IntraView Task,PDF outline bookmark (provisional),3 Proposed IntraView Task,3,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Proposed IntrAgent Framework,PDF outline bookmark (provisional),4 Proposed IntrAgent Framework,4,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Overview of IntrAgent,PDF outline bookmark (provisional),4.1 Overview of IntrAgent,5,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Section Ranking,PDF outline bookmark (provisional),4.2 Section Ranking,6,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Iterative Reading,PDF outline bookmark (provisional),4.3 Iterative Reading,8,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Proposed IntraBench for Evaluation,PDF outline bookmark (provisional),5 Proposed IntraBench for Evaluation,10,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Overview of IntraBench,PDF outline bookmark (provisional),5.1 Overview of IntraBench,11,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,LLM-Grounded Multiple-Choice Evaluation for IntraBench,PDF outline bookmark (provisional),5.2 LLM-Grounded Multiple-Choice Evaluation for IntraBench,12,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Construction of IntraBench Dataset,PDF outline bookmark (provisional),5.3 Construction of IntraBench Dataset,13,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Experiments,PDF outline bookmark (provisional),6 Experiments,14,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Experiment Settings,PDF outline bookmark (provisional),6.1 Experiment Settings,15,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Main Result,PDF outline bookmark (provisional),6.2 Main Result,16,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Ablation Studies,PDF outline bookmark (provisional),6.3 Ablation Studies,17,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Robustness of IntrAgent to Mapping Model and Input Variability,PDF outline bookmark (provisional),6.4 Robustness of IntrAgent to Mapping Model and Input Variability,19,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Conclusion,PDF outline bookmark (provisional),7 Conclusion,20,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Details about IntraBench,PDF outline bookmark (provisional),A Details about IntraBench,22,matched,96.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Research Fields in IntraBench,PDF outline bookmark (provisional),A.1 Research Fields in IntraBench,23,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Research Literature in IntraBench,PDF outline bookmark (provisional),A.2 Research Literature in IntraBench,25,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Research Questions in IntraBench,PDF outline bookmark (provisional),A.3 Research Questions in IntraBench,26,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Main Result Report over Task-oriented Categories,PDF outline bookmark (provisional),A.4 Main Result Report over Task-oriented Categories,27,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Additional Experiments and Reports,PDF outline bookmark (provisional),B Additional Experiments and Reports,28,matched,97.1,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Main Experiment - Domain-level Accuracy Breakdown,PDF outline bookmark (provisional),B.1 Main Experiment - Domain-level Accuracy Breakdown,29,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Statistical Analysis,PDF outline bookmark (provisional),B.2 Statistical Analysis,30,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Execution Time Report,PDF outline bookmark (provisional),B.3 Execution Time Report,35,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Ablation Studies Detail,PDF outline bookmark (provisional),C Ablation Studies Detail,36,matched,95.8,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Failure Case Study,PDF outline bookmark (provisional),C.1 Failure Case Study,37,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Robustness of IntrAgent to Mapping Model and Input Variability Detail,PDF outline bookmark (provisional),D Robustness of IntrAgent to Mapping Model and Input Variability Detail,40,matched,98.6,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Section Heading Rework,PDF outline bookmark (provisional),D.1 Section Heading Rework,41,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Section Heading Rework - Highly Noisy Version Reasoning Example,PDF outline bookmark (provisional),D.2 Section Heading Rework - Highly Noisy Version Reasoning Example,45,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Prompts,PDF outline bookmark (provisional),,,missing_from_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Section Ranking Prompts,PDF outline bookmark (provisional),E.1 Section Ranking Prompts,47,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Iterative Reading Prompts,PDF outline bookmark (provisional),E.2 Iterative Reading Prompts,50,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Evaluation Protocol Prompts,PDF outline bookmark (provisional),E.3 Evaluation Protocol Prompts,56,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Confidence Level Ablation Study Prompts,PDF outline bookmark (provisional),E.4 Confidence Level Ablation Study Prompts,59,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Contextual RAG Prompt,PDF outline bookmark (provisional),E.5 Contextual RAG Prompt,63,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Baseline Evaluation Details,PDF outline bookmark (provisional),F Baseline Evaluation Details,64,matched,96.4,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Vanilla RAG,PDF outline bookmark (provisional),F.1 Vanilla RAG,65,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Contexual RAG,PDF outline bookmark (provisional),F.2 Contexual RAG,66,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,DRAGIN,PDF outline bookmark (provisional),F.3 DRAGIN,67,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,R2AG,PDF outline bookmark (provisional),F.4 R2AG,68,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,LongRAG,PDF outline bookmark (provisional),F.5 LongRAG,69,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Agent LUMOS,PDF outline bookmark (provisional),F.6 Agent LUMOS,70,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,PaperQA2,PDF outline bookmark (provisional),F.7 PaperQA2,71,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Agentic-Hybrid-Rag,PDF outline bookmark (provisional),F.8 Agentic-Hybrid-Rag,72,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,SciMaster,PDF outline bookmark (provisional),F.9 SciMaster,73,matched,100.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Experiments Compute Resources and Model Choices,PDF outline bookmark (provisional),G Experiments Compute Resources and Model Choices,74,matched,97.9,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Detailed Impact of Mapping Model Across Domains,PDF outline bookmark (provisional),H Detailed Impact of Mapping Model Across Domains,75,matched,97.9,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,Similarity-Based Section Selection,PDF outline bookmark (provisional),I Similarity-Based Section Selection,76,matched,97.1,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),Abstract,0,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),Reasoning-Based Ranking,7,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),Section Detail Extraction,9,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),Study on Confidence Level,18,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),Limitations,21,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),Surface-enhanced Raman Spectroscopy (SERS),24,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),B.2.1 Significance Testing of IntrAgent Performance,31,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),Hypotheses,32,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),B.2.2 Statistical Analysis of Paper Length and IntrAgent Performance,33,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),Hypotheses,34,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),C.1.1 Hallucination Failure Case from Missing Information Sufficiency Check,38,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),C.1.2 Contextual Relationship Blindness from Domain-Specific Knowledge Gaps,39,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),1. Introduction,42,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),5. Conclusion,43,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),Acknowledgement,44,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),E Prompts,46,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),E.1.1 Hierarchy Preservation Prompt,48,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),E.1.2 Reasoning-Based Ranking Prompt,49,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),E.2.1 Action Loop Prompt,51,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),E.2.2 Action Loop - Default Balanced,52,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),E.2.3 Section Detail Extraction Prompt,53,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),E.2.4 Default Balanced Information Sufficiency Check Prompt,54,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),E.2.5 Detail Aggregation Final Answer,55,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),E.3.1 Evaluation Protocol - Baseline Final Answer Prompt,57,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),E.3.2 Evaluation Protocol - Final Answer to,58,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),Check Prompt,60,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),Aggressive Information Sufficiency Check Prompt,61,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),Action Loop Aggressive Instruction,62,extra_in_parser,0.0,,,,False
+2604.22861.pdf,corpus,data/corpus_pdfs/2604.22861.pdf,42,,PDF outline bookmark (provisional),Method,77,extra_in_parser,0.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,Introduction,PDF outline bookmark (provisional),1. Introduction,1,matched,100.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,Related Work,PDF outline bookmark (provisional),2. Related Work,2,matched,100.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,Large Language Models (LLMs),PDF outline bookmark (provisional),2.1. Large Language Models (LLMs),3,matched,100.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,Retrieval Augmented Langue Models,PDF outline bookmark (provisional),2.2. Retrieval Augmented Langue Models,4,matched,100.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,Evaluation of Retrieval Augmented Language Models for literature summaries,PDF outline bookmark (provisional),2.3. Evaluation of Retrieval Augmented Language Models for literature summaries,5,matched,100.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,Methods,PDF outline bookmark (provisional),3. Methods,6,matched,100.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,Models,PDF outline bookmark (provisional),3.1. Models,7,matched,100.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,Retrieval Pipeline,PDF outline bookmark (provisional),3.2. Retrieval Pipeline,8,matched,100.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,Dataset collection,PDF outline bookmark (provisional),3.3. Dataset collection,9,matched,100.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,Evaluation by Headache Specialists,PDF outline bookmark (provisional),3.4. Evaluation by Headache Specialists,10,matched,100.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,Results,PDF outline bookmark (provisional),4. Results,11,matched,100.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,Identification of Expert Written Summaries and Additional Feedback,PDF outline bookmark (provisional),4.2. Identification of Expert Written Summaries and Additional Feedback,12,matched,100.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,Discussion,PDF outline bookmark (provisional),5. Discussion,13,matched,100.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,"Beyond metrics, free-text evaluation",PDF outline bookmark (provisional),"5.1. Beyond metrics, free-text evaluation",14,matched,100.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,Limitations,PDF outline bookmark (provisional),6. Limitations,16,matched,100.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,Conclusion,PDF outline bookmark (provisional),7. Conclusion,17,matched,100.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,,PDF outline bookmark (provisional),Abstract,0,extra_in_parser,0.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,,PDF outline bookmark (provisional),"5.1.1. Structural elements: Flow, Focus, and Synthesization",15,extra_in_parser,0.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,,PDF outline bookmark (provisional),Conflict of Interest,18,extra_in_parser,0.0,,,,False
+2606.05436.pdf,corpus,data/corpus_pdfs/2606.05436.pdf,24,,PDF outline bookmark (provisional),Acknowledgments,19,extra_in_parser,0.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,Introduction,PDF outline bookmark (provisional),1 Introduction,1,matched,100.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,Related Work,PDF outline bookmark (provisional),2 Related Work,2,matched,100.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,SproutRAG,PDF outline bookmark (provisional),3 SPROUTRAG,3,matched,100.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,Attention-Guided Indexing,PDF outline bookmark (provisional),3.1 Attention-Guided Indexing,4,matched,100.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,Hierarchical Retrieval,PDF outline bookmark (provisional),3.2 Hierarchical Retrieval,5,matched,100.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,Joint Training,PDF outline bookmark (provisional),3.3 Joint Training,6,matched,100.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,Experiments and Results,PDF outline bookmark (provisional),4 Experiments and Results,7,matched,100.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,Experimental Setup,PDF outline bookmark (provisional),4.1 Experimental Setup,8,matched,100.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,Retrieval Quality,PDF outline bookmark (provisional),4.2 Retrieval Quality,9,matched,100.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,End-to-End Performance and Efficiency,PDF outline bookmark (provisional),4.3 End-to-End Performance and Efficiency,11,matched,100.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,Ablation Study,PDF outline bookmark (provisional),4.4 Ablation Study,12,matched,100.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,Conclusion and Future Work,PDF outline bookmark (provisional),5 Conclusion and Future Work,14,matched,100.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,Benchmark and Baseline Details,PDF outline bookmark (provisional),A Benchmark and Baseline Details,16,matched,96.8,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,Benchmark Dataset Details,PDF outline bookmark (provisional),A.1 Benchmark Dataset Details,17,matched,100.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,Baseline Details,PDF outline bookmark (provisional),A.2 Baseline Details,19,matched,100.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,Retrieval Performance at Different Cutoffs,PDF outline bookmark (provisional),B Retrieval Performance at Different Cutoffs,20,matched,97.7,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,Qualitative Analysis: Recovering Multi-Sentence Legal Evidence,PDF outline bookmark (provisional),C Qualitative Analysis: Recovering Multi-Sentence Legal Evidence,21,matched,98.4,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,,PDF outline bookmark (provisional),Abstract,0,extra_in_parser,0.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,,PDF outline bookmark (provisional),Method,10,extra_in_parser,0.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,,PDF outline bookmark (provisional),Final Performance,13,extra_in_parser,0.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,,PDF outline bookmark (provisional),Limitations,15,extra_in_parser,0.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,,PDF outline bookmark (provisional),"LegalBench-RAG (Pipitone and Alami, 2024)",18,extra_in_parser,0.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,,PDF outline bookmark (provisional),LegalBench-RAG,22,extra_in_parser,0.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,,PDF outline bookmark (provisional),MSMARCO,23,extra_in_parser,0.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,,PDF outline bookmark (provisional),Method,24,extra_in_parser,0.0,,,,False
+2606.18381.pdf,corpus,data/corpus_pdfs/2606.18381.pdf,15,,PDF outline bookmark (provisional),Method,25,extra_in_parser,0.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,Introduction,PDF outline bookmark (provisional),1 Introduction,1,matched,100.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,Background,PDF outline bookmark (provisional),2 Background,2,matched,100.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,Methodology,PDF outline bookmark (provisional),3 Methodology,3,matched,100.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,Dataset,PDF outline bookmark (provisional),3.1 Dataset,4,matched,100.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,Word embedding,PDF outline bookmark (provisional),3.2 Word embedding,5,matched,100.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,Automated scoring system,PDF outline bookmark (provisional),3.3 Automated scoring system,6,matched,100.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,Baseline and ablation design,PDF outline bookmark (provisional),3.4 Baseline and ablation design,10,matched,100.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,Automated scoring system performance evaluation,PDF outline bookmark (provisional),3.5 Automated scoring system performance evaluation,11,matched,100.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,Summarized text quality evaluation,PDF outline bookmark (provisional),3.6 Summarized text quality evaluation,12,matched,100.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,Results,PDF outline bookmark (provisional),4 Results,16,matched,100.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,Summary & Discussion,PDF outline bookmark (provisional),5 Summary & Discussion,17,matched,100.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,Conclusion & Future Work,PDF outline bookmark (provisional),6 Conclusion & Future Work,18,matched,100.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,Data Availability,PDF outline bookmark (provisional),7 Data Availability,19,matched,100.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,Ethics Statement,PDF outline bookmark (provisional),8 Ethics Statement,20,matched,100.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,Declaration of Generative AI Use,PDF outline bookmark (provisional),9 Declaration of Generative AI Use,21,matched,100.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,,PDF outline bookmark (provisional),Abstract,0,extra_in_parser,0.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,,PDF outline bookmark (provisional),3.3.1 Text summarization,7,extra_in_parser,0.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,,PDF outline bookmark (provisional),3.3.2 Handcrafted features,8,extra_in_parser,0.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,,PDF outline bookmark (provisional),3.3.3 Classification system,9,extra_in_parser,0.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,,PDF outline bookmark (provisional),3.6.1 Basic similarity metrics,13,extra_in_parser,0.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,,PDF outline bookmark (provisional),3.6.2 Information preservation metrics,14,extra_in_parser,0.0,,,,False
+2607.15829.pdf,corpus,data/corpus_pdfs/2607.15829.pdf,23,,PDF outline bookmark (provisional),3.6.3 Quality control metrics,15,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Introduction,PDF outline bookmark (provisional),1 Introduction,1,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Methods,PDF outline bookmark (provisional),2 Methods,2,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Extraction Template Development,PDF outline bookmark (provisional),2.1 Extraction Template Development,3,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Human-Validated Test Dataset Creation,PDF outline bookmark (provisional),2.2 Human-Validated Test Dataset Creation,4,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,LLM Selection,PDF outline bookmark (provisional),2.3 LLM Selection,8,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Generation of LLM Outputs,PDF outline bookmark (provisional),2.4 Generation of LLM Outputs,9,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Assessing LLM Outputs,PDF outline bookmark (provisional),2.5 Assessing LLM Outputs,10,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Data Analysis,PDF outline bookmark (provisional),2.6 Data Analysis,15,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Results,PDF outline bookmark (provisional),3 Results,16,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Inter-Expert Agreement,PDF outline bookmark (provisional),3.1 Inter-Expert Agreement,17,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Overall LLM Performance Across Extraction Template,PDF outline bookmark (provisional),3.2 Overall LLM Performance Across Extraction Template,21,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Performance by Template Section,PDF outline bookmark (provisional),3.3 Performance by Template Section,27,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,LLM-Expert Similarity Pattern Analysis,PDF outline bookmark (provisional),3.4 LLM-Expert Similarity Pattern Analysis,34,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Stability of GPT-5 Outputs,PDF outline bookmark (provisional),3.5 Stability of GPT-5 Outputs,35,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Discussion,PDF outline bookmark (provisional),4 Discussion,36,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Interpreting Nuanced Biomedical Language,PDF outline bookmark (provisional),4.1 Interpreting Nuanced Biomedical Language,37,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Critically Appraising Biomedical Research,PDF outline bookmark (provisional),4.2 Critically Appraising Biomedical Research,38,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Applying Microbial Oncogenesis Criteria,PDF outline bookmark (provisional),4.3 Applying Microbial Oncogenesis Criteria,39,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,"Producing Accurate, Trustworthy Outputs with Minimal Hallucinations or Omissions",PDF outline bookmark (provisional),"4.4 Producing Accurate, Trustworthy Outputs with Minimal Hallucinations or Omissions",40,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Limitations,PDF outline bookmark (provisional),4.5 Limitations,41,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Conclusion,PDF outline bookmark (provisional),4.6 Conclusion,42,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Supplementary Material,PDF outline bookmark (provisional),A Supplementary Material,47,matched,95.7,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Figures,PDF outline bookmark (provisional),A.1 Figures,48,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Tables,PDF outline bookmark (provisional),A.2 Tables,49,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Extraction Template (Questionnaire),PDF outline bookmark (provisional),A.3 Extraction Template (Questionnaire),50,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,Abridged Extraction Template for Repeat Experiments,PDF outline bookmark (provisional),A.4 Abridged Extraction Template for Repeat Experiments,55,matched,100.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),ABSTRACT,0,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),2.2.1 Locating Papers,5,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),2.2.2 Expert Recruitment,6,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),2.2.3 Expert Response Collection,7,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),2.5.1 Multiple-Choice Questions (MCQ),11,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),2.5.2 Likert-Scale Questions,12,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),2.5.3 Multi-select Questions,13,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),2.5.4 Long-Answer Questions,14,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),3.1.1 MCQ Agreement,18,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),3.1.2 Likert-Scale Agreement,19,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),3.1.3 Long-Answer Question Agreement,20,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),3.2.1 Aggregate Performance,22,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),3.2.2 Performance by Question Type,23,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),MCQ Performance,24,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),Likert-Scale Performance,25,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),Long-Answer Performance,26,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),3.3.1 Relevancy,28,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),3.3.2 Paper Integrity and Reliability,29,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),3.3.3 Summary of Paper Contents,30,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),3.3.4 Strength of Evidence,31,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),3.3.5 Microbial Oncogenesis Criteria,32,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),Cumulative Oncogenesis Score,33,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),Conflict of Interest Statement,43,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),Author Contributions,44,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),Funding,45,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),Acknowledgments,46,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),Relevancy,51,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),Paper Integrity & Reliability,52,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),Summary of Paper Contents,53,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),Strength of Evidence,54,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),Relevancy,56,extra_in_parser,0.0,,,,False
+2608.07250.pdf,corpus,data/corpus_pdfs/2608.07250.pdf,45,,PDF outline bookmark (provisional),Strength of Evidence,57,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Introduction,PDF outline bookmark (provisional),1 Introduction,2,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Background,PDF outline bookmark (provisional),2 Background,3,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Prognostics and Health Management,PDF outline bookmark (provisional),2.1 Prognostics and Health Management,4,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Physics-Informed Machine Learning,PDF outline bookmark (provisional),2.2 Physics-Informed Machine Learning,5,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Related Work,PDF outline bookmark (provisional),2.3 Related Work,6,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Methodology,PDF outline bookmark (provisional),3 Methodology,7,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Keywords,PDF outline bookmark (provisional),3.1 Keywords,8,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Databases,PDF outline bookmark (provisional),3.2 Databases,9,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Screening Procedure,PDF outline bookmark (provisional),3.3 Screening Procedure,10,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Quality-Based Refinement,PDF outline bookmark (provisional),3.4 Quality-Based Refinement,11,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Results,PDF outline bookmark (provisional),3.5 Results,12,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Limitations,PDF outline bookmark (provisional),3.6 Limitations,13,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Literature Review,PDF outline bookmark (provisional),4 Literature Review,14,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Classification,PDF outline bookmark (provisional),4.1 Classification,15,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Reviews,PDF outline bookmark (provisional),4.2 Reviews,16,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Observational Bias,PDF outline bookmark (provisional),4.3 Observational Bias,17,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Inductive Bias,PDF outline bookmark (provisional),4.4 Inductive Bias,24,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Learning Bias,PDF outline bookmark (provisional),4.5 Learning Bias,32,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Hybrid Approaches,PDF outline bookmark (provisional),4.6 Hybrid Approaches,41,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Discussion,PDF outline bookmark (provisional),5 Discussion,49,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Methodological Patterns,PDF outline bookmark (provisional),5.1 Methodological Patterns,50,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,The Effects of Incorporating Physics,PDF outline bookmark (provisional),5.2 The Effects of Incorporating Physics,56,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Contextual Limitations,PDF outline bookmark (provisional),5.3 Contextual Limitations,64,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Barriers to Deployment,PDF outline bookmark (provisional),5.4 Barriers to Deployment,65,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Terminology,PDF outline bookmark (provisional),5.5 Terminology,69,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Future Research,PDF outline bookmark (provisional),5.6 Future Research,70,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,Conclusion,PDF outline bookmark (provisional),6 Conclusion,71,matched,100.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),Abstract,0,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),Abbreviations (Technical Terms),1,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),4.3.1 Fault Detection,18,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),4.3.2 Diagnosis,19,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),Observational Bias for Diagnosis,20,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),4.3.3 Health Assessment,21,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),Observational Bias for Health Assessment,22,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),4.3.4 Prognosis,23,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),4.4.1 Fault Detection,25,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),Observational Bias for Prognosis,26,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),4.4.2 Diagnosis,27,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),4.4.3 Health Assessment,28,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),Inductive Bias for Health Assessment,29,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),4.4.4 Prognosis,30,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),Inductive Bias for Prognosis,31,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),4.5.1 Fault Detection,33,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),Learning Bias for Fault Detection,34,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),4.5.2 Diagnosis,35,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),Learning Bias for Diagnosis,36,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),4.5.3 Health Assessment,37,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),Learning Bias for Health Assessment,38,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),4.5.4 Prognosis,39,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),Learning Bias for Prognosis,40,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),4.6.1 Fault Detection,42,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),Hybrid Approaches for Diagnosis,43,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),4.6.2 Diagnosis,44,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),4.6.3 Health Assessment,45,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),4.6.4 Prognosis,46,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),Hybrid Approaches for Health Assessment,47,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),Hybrid Approaches for Prognosis,48,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),5.1.1 Observational Bias,51,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),5.1.2 Inductive Bias,52,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),5.1.3 Learning Bias,53,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),5.1.4 Hybrid Approaches,54,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),5.1.5 Multi-Class Approaches,55,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),5.2.1 Predictive Performance,57,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),5.2.2 Generalizability,58,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),5.2.3 Robustness,59,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),5.2.4 Data Efficiency,60,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),5.2.5 Interpretability,61,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),5.2.6 Physical Consistency,62,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),5.2.7 Caveats on Reported Effects,63,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),5.4.1 Implementation Effort and Expertise,66,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),5.4.2 Uncertainty Quantification,67,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),5.4.3 Computational Cost and Operational Readiness,68,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),Declarations,72,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),Appendix,73,extra_in_parser,0.0,,,,False
+2608.10047.pdf,corpus,data/corpus_pdfs/2608.10047.pdf,89,,PDF outline bookmark (provisional),Excluded Studies,74,extra_in_parser,0.0,,,,False
+2608.11973.pdf,corpus,data/corpus_pdfs/2608.11973.pdf,5,Abstract,PDF outline bookmark (provisional),Abstract,0,matched,100.0,,,,False
+2608.11973.pdf,corpus,data/corpus_pdfs/2608.11973.pdf,5,1 Introduction,PDF outline bookmark (provisional),1 Introduction,1,matched,100.0,,,,False
+2608.11973.pdf,corpus,data/corpus_pdfs/2608.11973.pdf,5,2 Sci-Surf Workflow,PDF outline bookmark (provisional),2 Sci-Surf Workflow,5,matched,100.0,,,,False
+2608.11973.pdf,corpus,data/corpus_pdfs/2608.11973.pdf,5,2.1 User Onboarding,PDF outline bookmark (provisional),2.1 User Onboarding,6,matched,100.0,,,,False
+2608.11973.pdf,corpus,data/corpus_pdfs/2608.11973.pdf,5,2.2 Daily Feed Generation,PDF outline bookmark (provisional),2.2 Daily Feed Generation,7,matched,100.0,,,,False
+2608.11973.pdf,corpus,data/corpus_pdfs/2608.11973.pdf,5,3 Experiments,PDF outline bookmark (provisional),3 Experiments,9,matched,100.0,,,,False
+2608.11973.pdf,corpus,data/corpus_pdfs/2608.11973.pdf,5,3.1 Personalized Recommendation Effectiveness,PDF outline bookmark (provisional),3.1 Personalized Recommendation Effectiveness,10,matched,100.0,,,,False
+2608.11973.pdf,corpus,data/corpus_pdfs/2608.11973.pdf,5,3.2 Digestion Faithfulness,PDF outline bookmark (provisional),3.2 Digestion Faithfulness,11,matched,100.0,,,,False
+2608.11973.pdf,corpus,data/corpus_pdfs/2608.11973.pdf,5,4 Conclusion,PDF outline bookmark (provisional),4 Conclusion,12,matched,100.0,,,,False
+2608.11973.pdf,corpus,data/corpus_pdfs/2608.11973.pdf,5,,PDF outline bookmark (provisional),Abstract,2,extra_in_parser,0.0,,,,False
+2608.11973.pdf,corpus,data/corpus_pdfs/2608.11973.pdf,5,,PDF outline bookmark (provisional),Abstract,3,extra_in_parser,0.0,,,,False
+2608.11973.pdf,corpus,data/corpus_pdfs/2608.11973.pdf,5,,PDF outline bookmark (provisional),Abstract,4,extra_in_parser,0.0,,,,False
+2608.11973.pdf,corpus,data/corpus_pdfs/2608.11973.pdf,5,,PDF outline bookmark (provisional),Profile Extraction,8,extra_in_parser,0.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Introduction,PDF outline bookmark (provisional),1 Introduction,1,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Related Work,PDF outline bookmark (provisional),2 Related Work,2,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Methodology,PDF outline bookmark (provisional),3 Methodology,3,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Safety Alignment Methods for Low-Resource Languages,PDF outline bookmark (provisional),4 Safety Alignment Methods for Low-Resource Languages,4,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Culturally Grounded Data Adaptation,PDF outline bookmark (provisional),4.1 Culturally Grounded Data Adaptation,5,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Cross-Lingual Transfer and Objective Optimization,PDF outline bookmark (provisional),4.2 Cross-Lingual Transfer and Objective Optimization,6,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Mechanistic and Parameter-Level Alignment,PDF outline bookmark (provisional),4.3 Mechanistic and Parameter-Level Alignment,8,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Safety Risks in Multilingual and Low resource Language Contexts,PDF outline bookmark (provisional),5 Safety Risks in Multilingual and Low resource Language Contexts,9,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Cross-Lingual Jailbreaks,PDF outline bookmark (provisional),5.1 Cross-Lingual Jailbreaks,10,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Fine-Tuning on New Languages as an Attack Vector,PDF outline bookmark (provisional),5.2 Fine-Tuning on New Languages as an Attack Vector,11,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Code-Switching and Multilingual Blending,PDF outline bookmark (provisional),5.3 Code-Switching and Multilingual Blending,12,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Culturally Specific Harm,PDF outline bookmark (provisional),5.4 Culturally Specific Harm,13,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Safety Evaluation Benchmarks,PDF outline bookmark (provisional),6 Safety Evaluation Benchmarks,14,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Global Multilingual Safety Benchmarks,PDF outline bookmark (provisional),6.1 Global Multilingual Safety Benchmarks,15,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Regional and Culturally Localized Benchmarks,PDF outline bookmark (provisional),6.2 Regional and Culturally Localized Benchmarks,16,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,African Language Safety Benchmarks,PDF outline bookmark (provisional),6.3 African Language Safety Benchmarks,17,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Cross-Lingual Transferability of Safety Alignment,PDF outline bookmark (provisional),7 Cross-Lingual Transferability of Safety Alignment,18,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Discussion,PDF outline bookmark (provisional),8 Discussion,19,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Conclusion,PDF outline bookmark (provisional),9 Conclusion,20,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Appendix,PDF outline bookmark (provisional),,,missing_from_parser,0.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Search Strings and Criteria,PDF outline bookmark (provisional),A.1 Search Strings and Criteria,22,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,LLM Usage: LLM Screening Prompt,PDF outline bookmark (provisional),A.2 LLM Usage: LLM Screening Prompt,23,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,Further Analysis,PDF outline bookmark (provisional),A.3 Further Analysis,24,matched,100.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,,PDF outline bookmark (provisional),Abstract,0,extra_in_parser,0.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,,PDF outline bookmark (provisional),4.2.2 Reasoning and Consistency Transfer,7,extra_in_parser,0.0,,,,False
+2608.14626.pdf,corpus,data/corpus_pdfs/2608.14626.pdf,13,,PDF outline bookmark (provisional),A Appendix,21,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,",𝐌𝐮𝐡𝐚𝐦𝐦𝐚𝐝 𝐀𝐥𝐢 𝐂𝐡𝐚𝐮𝐝𝐡𝐫𝐲-1, 2.,  ,𝐗𝐢𝐧𝐲𝐮𝐚𝐧 𝐇𝐚𝐨-1., ,𝐇𝐚𝐢𝐟𝐚 𝐀𝐥𝐰𝐚𝐡𝐚𝐛𝐲 -1.",PDF outline bookmark (provisional),,,missing_from_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,Abstract,PDF outline bookmark (provisional),Abstract,0,matched,100.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,1. Introduction,PDF outline bookmark (provisional),1. Introduction,1,matched,100.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,3. Methodology,PDF outline bookmark (provisional),3. Methodology,3,matched,100.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,6. Limitations and Future Work,PDF outline bookmark (provisional),6. Limitations and Future Work,19,matched,100.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,7. Conclusion,PDF outline bookmark (provisional),7. Conclusion,20,matched,100.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),2. Literature Review,2,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),Fail,4,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),4. Findings,5,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),4.1 Repetition of Content,6,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),4.2 Omission of Key Works,7,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),4.3 Descriptive Nature,8,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),4.4 Woody Transitions,9,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),4.5 Inconsistent Use of Tense,10,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),4.6 Inclusion of Irrelevant Content,11,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),5. Discussions,12,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),5.1 Repetition and the Impact of Context Window Size,13,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),5.2 Descriptive Nature vs. Analytical Depth,14,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),5.3 First Draft Helper,15,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),5.4 Stylistic and Grammatical Challenges,16,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),5.5 The Role of Human Expertise in AI-Generated,17,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),Reviews,18,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),8. Impact Statement,21,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),Appendix,22,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),Rubric,23,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),Introduction:,24,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),Introduction,25,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),Conclusion:,26,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),Rating,27,extra_in_parser,0.0,,,,False
+2608.26145.pdf,corpus,data/corpus_pdfs/2608.26145.pdf,10,,PDF outline bookmark (provisional),Score,28,extra_in_parser,0.0,,,,False
+2608.26150.pdf,corpus,data/corpus_pdfs/2608.26150.pdf,12,Introduction,PDF outline bookmark (provisional),1 INTRODUCTION,1,matched,100.0,,,,False
+2608.26150.pdf,corpus,data/corpus_pdfs/2608.26150.pdf,12,Large Language Models in Systematic Literature Reviews,PDF outline bookmark (provisional),2 LARGE LANGUAGE MODELS IN SYSTEMATIC LITERATURE REVIEWS,2,matched,100.0,,,,False
+2608.26150.pdf,corpus,data/corpus_pdfs/2608.26150.pdf,12,Methods,PDF outline bookmark (provisional),3 METHODS,3,matched,100.0,,,,False
+2608.26150.pdf,corpus,data/corpus_pdfs/2608.26150.pdf,12,LLM Pipeline,PDF outline bookmark (provisional),3.2 LLM Pipeline,4,matched,100.0,,,,False
+2608.26150.pdf,corpus,data/corpus_pdfs/2608.26150.pdf,12,Evaluation Logic,PDF outline bookmark (provisional),3.3 Evaluation Logic,5,matched,100.0,,,,False
+2608.26150.pdf,corpus,data/corpus_pdfs/2608.26150.pdf,12,Results,PDF outline bookmark (provisional),4 RESULTS,6,matched,100.0,,,,False
+2608.26150.pdf,corpus,data/corpus_pdfs/2608.26150.pdf,12,Field-level Accuracy,PDF outline bookmark (provisional),4.1 Field-level Accuracy,7,matched,100.0,,,,False
+2608.26150.pdf,corpus,data/corpus_pdfs/2608.26150.pdf,12,Paper-level Accuracy,PDF outline bookmark (provisional),4.2 Paper-level Accuracy,8,matched,100.0,,,,False
+2608.26150.pdf,corpus,data/corpus_pdfs/2608.26150.pdf,12,"Discussion, Conclusion, and Future Work",PDF outline bookmark (provisional),"5 DISCUSSION, CONCLUSION, AND FUTURE WORK",9,matched,100.0,,,,False
+2608.26150.pdf,corpus,data/corpus_pdfs/2608.26150.pdf,12,,PDF outline bookmark (provisional),ABSTRACT,0,extra_in_parser,0.0,,,,False
+2608.26150.pdf,corpus,data/corpus_pdfs/2608.26150.pdf,12,,PDF outline bookmark (provisional),ACKNOWLEDGMENTS,10,extra_in_parser,0.0,,,,False
+2608.26150.pdf,corpus,data/corpus_pdfs/2608.26150.pdf,12,,PDF outline bookmark (provisional),AUTHOR BIOGRAPHIES,11,extra_in_parser,0.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,Results,PDF outline bookmark (provisional),1 Results,1,matched,100.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,SciLitBench connects screening and extraction in a single review pipeline,PDF outline bookmark (provisional),1.1 SCILITBENCH connects screening and extraction in a single review pipeline,2,matched,100.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,Explicit decision protocols and calibrated voting improve title and abstract screening,PDF outline bookmark (provisional),1.2 Explicit decision protocols and calibrated voting improve title and abstract screening,3,matched,100.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,"Long-document reliability depends on model capacity and context, while research rationales improve full-text screening",PDF outline bookmark (provisional),"1.3 Long-document reliability depends on model capacity and context, while research rationales improve full-text screening",4,matched,100.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,Open-ended targets expose the limits of data extraction,PDF outline bookmark (provisional),1.4 Open-ended targets expose the limits of data extraction,5,matched,100.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,Discussion,PDF outline bookmark (provisional),2 Discussion,6,matched,100.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,Methods,PDF outline bookmark (provisional),3 Methods,7,matched,100.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,Search strategy,PDF outline bookmark (provisional),3.1 Search strategy,8,matched,100.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,Experimental settings,PDF outline bookmark (provisional),3.2 Experimental settings,9,matched,100.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,Title and abstract screening,PDF outline bookmark (provisional),3.3 Title and abstract screening,10,matched,100.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,Full-text screening,PDF outline bookmark (provisional),3.4 Full-text screening,11,matched,100.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,Data extraction,PDF outline bookmark (provisional),3.5 Data extraction,12,matched,100.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,Benchmark release and harmonization,PDF outline bookmark (provisional),3.6 Benchmark release and harmonization,13,matched,100.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,Search query,PDF outline bookmark (provisional),A Search query,16,matched,92.3,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,Prompts,PDF outline bookmark (provisional),,,missing_from_parser,0.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,Benchmark results,PDF outline bookmark (provisional),C Benchmark results,20,matched,94.4,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,Additional performance analysis,PDF outline bookmark (provisional),D Additional performance analysis,21,matched,96.9,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,,PDF outline bookmark (provisional),ABSTRACT,0,extra_in_parser,0.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,,PDF outline bookmark (provisional),Acknowledgments,14,extra_in_parser,0.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,,PDF outline bookmark (provisional),Supplementary Information,15,extra_in_parser,0.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,,PDF outline bookmark (provisional),B Prompts,17,extra_in_parser,0.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,,PDF outline bookmark (provisional),B.1 Title and abstract screening,18,extra_in_parser,0.0,,,,False
+2609.05505.pdf,corpus,data/corpus_pdfs/2609.05505.pdf,22,,PDF outline bookmark (provisional),B.2 Full-text screening,19,extra_in_parser,0.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,Introduction,PDF outline bookmark (provisional),1 Introduction,1,matched,100.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,Results,PDF outline bookmark (provisional),2 Results,2,matched,100.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,Benchmark dataset,PDF outline bookmark (provisional),2.1 Benchmark dataset,3,matched,100.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,Description of the experiments,PDF outline bookmark (provisional),2.2 Description of the experiments,4,matched,100.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,Evaluation metrics,PDF outline bookmark (provisional),2.3 Evaluation metrics,5,matched,100.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,Results of the experiments,PDF outline bookmark (provisional),2.4 Results of the experiments,6,matched,100.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,Discussion,PDF outline bookmark (provisional),3 Discussion,8,matched,100.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,Methods,PDF outline bookmark (provisional),4 Methods,9,matched,100.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,Ontology/Schema building,PDF outline bookmark (provisional),4.1 Ontology/Schema building,10,matched,100.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,eolas extraction pipeline,PDF outline bookmark (provisional),4.2 eolas extraction pipeline,11,matched,100.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,eolas user interface,PDF outline bookmark (provisional),4.3 eolas user interface,18,matched,100.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,Additional results: percentage of success at different thresholds,PDF outline bookmark (provisional),Appendix A Additional results: percentage of success at different thresholds,19,matched,92.2,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,Competency Questions and Graph-RAG,PDF outline bookmark (provisional),,,missing_from_parser,0.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,Effect of prompting strategies,PDF outline bookmark (provisional),,,missing_from_parser,0.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,,PDF outline bookmark (provisional),ABSTRACT,0,extra_in_parser,0.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,,PDF outline bookmark (provisional),Guidelines,7,extra_in_parser,0.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,,PDF outline bookmark (provisional),4.2.1 Step 1 - document ingestion and pre-processing,12,extra_in_parser,0.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,,PDF outline bookmark (provisional),4.2.2 Step 2 - filtering,13,extra_in_parser,0.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,,PDF outline bookmark (provisional),4.2.3 Step 3 - annotation,14,extra_in_parser,0.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,,PDF outline bookmark (provisional),4.2.4 Step 4 - merging annotations,15,extra_in_parser,0.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,,PDF outline bookmark (provisional),4.2.5 Step 5 - knowledge graph extraction,16,extra_in_parser,0.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,,PDF outline bookmark (provisional),4.2.6 Step 6 - consolidation heuristics,17,extra_in_parser,0.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,,PDF outline bookmark (provisional),Appendix B Competency Questions and Graph-RAG,20,extra_in_parser,0.0,,,,False
+2609.17291.pdf,corpus,data/corpus_pdfs/2609.17291.pdf,32,,PDF outline bookmark (provisional),Appendix C Effect of prompting strategies,21,extra_in_parser,0.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Introduction,PDF outline bookmark (provisional),1 INTRODUCTION,1,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Related Work,PDF outline bookmark (provisional),2 RELATED WORK,2,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Visual Analytics for Scientific Literature Exploration,PDF outline bookmark (provisional),2.1 Visual Analytics for Scientific Literature Exploration,3,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,RAG-based Scientific Literature Exploration,PDF outline bookmark (provisional),2.2 RAG-based Scientific Literature Exploration,4,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Visual Analytics for RAG-based Workflows,PDF outline bookmark (provisional),2.3 Visual Analytics for RAG-based Workflows,5,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Formative Study,PDF outline bookmark (provisional),3 FORMATIVE STUDY,6,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Experts and Procedure,PDF outline bookmark (provisional),3.1 Experts and Procedure,7,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Findings,PDF outline bookmark (provisional),3.2 Findings,8,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Design Goals,PDF outline bookmark (provisional),3.3 Design Goals,9,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,FootprintRAG Overview,PDF outline bookmark (provisional),4 FOOTPRINTRAG OVERVIEW,10,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Evidence Context Refinement Workflow,PDF outline bookmark (provisional),5 EVIDENCE CONTEXT REFINEMENT WORKFLOW,11,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Evidence Unit Construction,PDF outline bookmark (provisional),5.1 Evidence Unit Construction,12,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Query Expansion and Retrieval,PDF outline bookmark (provisional),5.2 Query Expansion and Retrieval,13,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Candidate Assessment and Supplementary Candidate Selection,PDF outline bookmark (provisional),,,missing_from_parser,0.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Evidence Context Refinement and Summarization,PDF outline bookmark (provisional),5.4 Evidence Context Refinement and Summarization,14,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,FootprintRAG System,PDF outline bookmark (provisional),6 FOOTPRINTRAG SYSTEM,15,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Control Panel,PDF outline bookmark (provisional),6.1 Control Panel,16,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,RAG-Iteration Matrix View,PDF outline bookmark (provisional),6.2 RAG-Iteration Matrix View,17,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Evidence Space Revision View,PDF outline bookmark (provisional),6.3 Evidence Space Revision View,18,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Context Summarization View,PDF outline bookmark (provisional),6.4 Context Summarization View,19,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Case Study,PDF outline bookmark (provisional),7 CASE STUDY,20,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Case 1: Refining Evidence Pathways from VOC Mechanisms to Air Quality Modeling,PDF outline bookmark (provisional),7.1 Case 1: Refining Evidence Pathways from VOC Mechanisms to Air Quality Modeling,21,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Case 2: Redirecting LLM-assisted Visualization from Benchmark Evaluation to Workflow Reliability,PDF outline bookmark (provisional),7.2 Case 2: Redirecting LLM-assisted Visualization from Benchmark Evaluation to Workflow Reliability,22,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,User Study,PDF outline bookmark (provisional),8 USER STUDY,23,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Participants and Corpus,PDF outline bookmark (provisional),8.1 Participants and Corpus,24,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,"Apparatus, Task, and Procedure",PDF outline bookmark (provisional),"8.2 Apparatus, Task, and Procedure",25,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Measures,PDF outline bookmark (provisional),8.3 Measures,26,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Results,PDF outline bookmark (provisional),8.4 Results,27,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Discussion,PDF outline bookmark (provisional),9 DISCUSSION,28,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Multi-Perspective Workflow Comparison,PDF outline bookmark (provisional),9.1 Multi-Perspective Workflow Comparison,29,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Latency and Cost,PDF outline bookmark (provisional),9.2 Latency and Cost,30,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Limitations and Future Work,PDF outline bookmark (provisional),9.3 Limitations and Future Work,31,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,Conclusion,PDF outline bookmark (provisional),10 CONCLUSION,32,matched,100.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,,PDF outline bookmark (provisional),ABSTRACT,0,extra_in_parser,0.0,,,,False
+2609.19601.pdf,corpus,data/corpus_pdfs/2609.19601.pdf,12,,PDF outline bookmark (provisional),APPENDIX ' LLM PROMPT GALLERY,33,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,"Usable Is Not Enough: Trust in Unchecked AI Synthesis in CoSLR, a Human–AI System for Systematic Literature Reviews",PDF outline bookmark (provisional),,,missing_from_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),Abstract,0,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),1 Introduction,1,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),2 Background & Related Work,2,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),2.1 Machine Learning Tools for SLR Support,3,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),2.2 LLM- and Agent-Based Support,4,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),2.3 Human Oversight of AI Output,5,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),2.4 Research Gap,6,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),3 Proposed System,7,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),3.1 System Overview,8,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),3.2 Three-Phase Workflow,9,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),4 Study Design,10,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),4.1 Research Objectives and Questions,11,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),4.2 Study Design and Procedure,12,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),4.3 Data Collection Instruments,13,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),4.4 Data Collection,14,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),4.5 Data Analysis,15,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),5 Results,16,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),5.1 RQ1: Usefulness of the Proposed System,17,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),5.2 RQ2: Usability and Expected Efficiency,18,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),5.3 RQ3: Trust in Unchecked Output,19,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),6 Discussion,20,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),"6.1 Usefulness and Expected Efficiency (RQ1, RQ2)",21,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),6.2 Trust in Unchecked Output (RQ3),22,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),6.3 Implications for Human'AI SLR Systems,23,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),7 Threats to Validity,24,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),8 Conclusion,25,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),Data and Code Availability,26,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),Declaration on Generative AI,27,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),A Additional Figures and Tables,28,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),2 Open-ended,29,extra_in_parser,0.0,,,,False
+2609.22248.pdf,corpus,data/corpus_pdfs/2609.22248.pdf,23,,PDF outline bookmark (provisional),Total,30,extra_in_parser,0.0,,,,False
+2610.38267.pdf,corpus,data/corpus_pdfs/2610.38267.pdf,13,Introduction,PDF outline bookmark (provisional),1 Introduction,1,matched,100.0,,,,False
+2610.38267.pdf,corpus,data/corpus_pdfs/2610.38267.pdf,13,Related Work,PDF outline bookmark (provisional),2 Related Work,2,matched,100.0,,,,False
+2610.38267.pdf,corpus,data/corpus_pdfs/2610.38267.pdf,13,Dataset Selection & Preparation,PDF outline bookmark (provisional),3 Dataset Selection & Preparation,3,matched,100.0,,,,False
+2610.38267.pdf,corpus,data/corpus_pdfs/2610.38267.pdf,13,Summarization Approach and PLM Selection,PDF outline bookmark (provisional),4 Summarization Approach and PLM Selection,4,matched,100.0,,,,False
+2610.38267.pdf,corpus,data/corpus_pdfs/2610.38267.pdf,13,Experimental Setup,PDF outline bookmark (provisional),5 Experimental Setup,5,matched,100.0,,,,False
+2610.38267.pdf,corpus,data/corpus_pdfs/2610.38267.pdf,13,Evaluation and Validation,PDF outline bookmark (provisional),6 Evaluation and Validation,6,matched,100.0,,,,False
+2610.38267.pdf,corpus,data/corpus_pdfs/2610.38267.pdf,13,Results,PDF outline bookmark (provisional),7 Results,7,matched,100.0,,,,False
+2610.38267.pdf,corpus,data/corpus_pdfs/2610.38267.pdf,13,Conclusion,PDF outline bookmark (provisional),8 Conclusion,8,matched,100.0,,,,False
+2610.38267.pdf,corpus,data/corpus_pdfs/2610.38267.pdf,13,Future Work,PDF outline bookmark (provisional),9 Future Work,9,matched,100.0,,,,False
+2610.38267.pdf,corpus,data/corpus_pdfs/2610.38267.pdf,13,,PDF outline bookmark (provisional),ABSTRACT,0,extra_in_parser,0.0,,,,False
+2610.38267.pdf,corpus,data/corpus_pdfs/2610.38267.pdf,13,,PDF outline bookmark (provisional),Acknowledgments,10,extra_in_parser,0.0,,,,False

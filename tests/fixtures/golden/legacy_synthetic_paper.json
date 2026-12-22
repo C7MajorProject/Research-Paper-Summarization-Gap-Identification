@@ -1,0 +1,44 @@
+{
+  "contributions": [
+    "Our main contributions are a toy dataset and a reproducible evaluation script",
+    "It has an abstract, two body sections and a short reference list.",
+    "1 Introduction Recent work studies abstractive summarization of scientific papers"
+  ],
+  "methodology": [
+    "We use gradient descent with a fixed learning rate.",
+    "Our main contributions are a toy dataset and a reproducible evaluation script",
+    "Method We train a small encoder-decoder model with a cross entropy loss."
+  ],
+  "limitations": [],
+  "future_work": [
+    "In the future we plan to extend the study to more domains and larger datasets.",
+    "1 Introduction Recent work studies abstractive summarization of scientific papers",
+    "A Synthetic Study of Gaps in Research Summarization Ada Lovelace, Alan Turing Abstract"
+  ],
+  "identified_gaps": [
+    {
+      "gap_category": "Future Scope Gap",
+      "confidence_score": 0.446,
+      "statement": "In the future we plan to extend the study to more domains and larger datasets.",
+      "recommendation": "Extend the proposed framework to multi-task transfer, edge streaming, or cross-modal environments."
+    },
+    {
+      "gap_category": "Dataset Gap",
+      "confidence_score": 0.335,
+      "statement": "Our main contributions are a toy dataset and a reproducible evaluation script",
+      "recommendation": "Benchmark generalization across low-resource, out-of-domain, or specialized scientific corpora."
+    },
+    {
+      "gap_category": "Evaluation Gap",
+      "confidence_score": 0.286,
+      "statement": "A Synthetic Study of Gaps in Research Summarization Ada Lovelace, Alan Turing Abstract",
+      "recommendation": "Conduct comprehensive validation using diverse human evaluators, significance testing, and broader domain benchmarks."
+    },
+    {
+      "gap_category": "Future Scope Gap",
+      "confidence_score": 0.168,
+      "statement": "1 Introduction Recent work studies abstractive summarization of scientific papers",
+      "recommendation": "Extend the proposed framework to multi-task transfer, edge streaming, or cross-modal environments."
+    }
+  ]
+}

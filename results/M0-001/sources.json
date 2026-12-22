@@ -1,0 +1,25 @@
+{
+  "task": "M0-001",
+  "checked_on": "2026-12-18",
+  "local_source_dir": "C:/Users/devir/AppData/Local/Temp/opencode/m0_pdfs (not committed)",
+  "papers": [
+    {"id": "bagels", "arxiv": "2505.18207v2", "pages_read": [1, 10]},
+    {"id": "limitgen", "arxiv": "2507.02694v1", "pages_read": [1, 10]},
+    {"id": "futuregen", "arxiv": "2503.16561", "pages_read": [1, 7]},
+    {"id": "ref1", "doi": "10.3390/fi17090389", "pages_read": [1, 17]},
+    {"id": "ref3", "arxiv": "2502.19339v2", "pages_read": [1, 5]},
+    {"id": "ref4", "arxiv": "2306.10555v1", "pages_read": [1, 8]},
+    {"id": "ref5", "arxiv": "2303.12796v1", "pages_read": [1, 10]},
+    {"id": "t5", "arxiv": "1910.10683v4", "venue": "JMLR 21 (2020) 1-67"},
+    {"id": "bart", "arxiv": "1910.13461v1", "venue": "ACL 2020"},
+    {"id": "pegasus", "arxiv": "1912.08777v3", "venue": "ICML 2020 PMLR 119"},
+    {"id": "led", "arxiv": "2004.05150v2", "venue": "arXiv"},
+    {"id": "longt5", "arxiv": "2112.07916v2", "venue": "arXiv"}
+  ],
+  "licence_checks": {
+    "bagels_hf_api": "license:other; README has no further licence terms; GitHub LICENSE 404 -> UNKNOWN",
+    "futuregen_hf_api": "license: cc-by-4.0 (HF README); GitHub LICENSE 404",
+    "limitgen": "CC BY 4.0 per paper p. 10",
+    "ref1": "CC BY 4.0 per paper p. 1"
+  }
+}

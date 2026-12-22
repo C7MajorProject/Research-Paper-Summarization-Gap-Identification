@@ -1,0 +1,30 @@
+{
+  "properties": {
+    "marker": {
+      "title": "Marker",
+      "type": "string"
+    },
+    "ref_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Ref Id"
+    },
+    "sentence": {
+      "title": "Sentence",
+      "type": "string"
+    }
+  },
+  "required": [
+    "marker",
+    "sentence"
+  ],
+  "title": "CitationContext",
+  "type": "object"
+}

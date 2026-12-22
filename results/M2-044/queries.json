@@ -1,0 +1,15 @@
+{
+  "queries": [
+    "research gap identification in scientific papers",
+    "abstractive summarization of scientific papers",
+    "limitations and future work extraction from papers",
+    "retrieval augmented generation for scientific literature",
+    "multi-document summarization",
+    "transformer language models for text summarization",
+    "evaluation benchmarks for scientific summarization",
+    "citation-aware scientific summarization",
+    "dataset construction for paper summarization",
+    "automatic related work generation"
+  ],
+  "source": "M1 topics/corpus tags"
+}

@@ -1,0 +1,113 @@
+{
+  "$defs": {
+    "Evidence": {
+      "properties": {
+        "paper_id": {
+          "pattern": "^p_[0-9a-f]{12}$",
+          "title": "Paper Id",
+          "type": "string"
+        },
+        "section_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Section Id"
+        },
+        "heading_norm": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Heading Norm"
+        },
+        "page": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Page"
+        },
+        "para_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Para Id"
+        },
+        "sentence": {
+          "title": "Sentence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "paper_id",
+        "sentence"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "category": {
+      "enum": [
+        "Methodological Gap",
+        "Dataset Gap",
+        "Evaluation Gap",
+        "Application Gap",
+        "Future Scope Gap"
+      ],
+      "title": "Category",
+      "type": "string"
+    },
+    "statement": {
+      "title": "Statement",
+      "type": "string"
+    },
+    "evidence": {
+      "$ref": "#/$defs/Evidence"
+    },
+    "similarity_score": {
+      "title": "Similarity Score",
+      "type": "number"
+    },
+    "recommendation": {
+      "title": "Recommendation",
+      "type": "string"
+    },
+    "below_threshold": {
+      "default": false,
+      "title": "Below Threshold",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "category",
+    "statement",
+    "evidence",
+    "similarity_score",
+    "recommendation"
+  ],
+  "title": "GapItem",
+  "type": "object"
+}

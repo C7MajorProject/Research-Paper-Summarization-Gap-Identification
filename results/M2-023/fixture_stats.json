@@ -1,0 +1,15 @@
+{
+  "fixture": "tests/fixtures/tei/sample.tei.xml",
+  "synthetic_fixture": true,
+  "title": "A Synthetic TEI Study of Gaps",
+  "sections": 5,
+  "references": 3,
+  "markers_total": 3,
+  "markers_resolved": 3,
+  "linkage_ratio": 1.0,
+  "full_text_chars": 392,
+  "pages": [
+    1,
+    2
+  ]
+}

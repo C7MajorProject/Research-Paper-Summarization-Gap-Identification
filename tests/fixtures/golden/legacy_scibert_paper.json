@@ -1,0 +1,46 @@
+{
+  "contributions": [
+    "In this work, we make the following contributions: (i)",
+    "We also achieve new SOTA results on many of these tasks using SCIBERT."
+  ],
+  "methodology": [
+    "We did not perform extensive hyperparameter search, but while optimal hyperparameters are going to be task-dependent, some light experimentation showed these settings work fairly well across most tasks and BERT variants.",
+    "Optimal hyperparameters for deep lstm-networks for sequence labeling tasks.",
+    "These models return contextualized embeddings for each token which can be passed into minimal task-specific neural architectures."
+  ],
+  "limitations": [
+    "In all settings, we apply a dropout of 0.1 and optimize cross entropy loss using Adam (Kingma and Ba, 2015).",
+    "We optimize cross entropy loss using Adam, but holding BERT weights frozen and applying a dropout of 0.5."
+  ],
+  "future_work": [
+    "We also achieve new SOTA results on many of these tasks using SCIBERT.",
+    "(iii) We evaluate SCIBERT on a suite of tasks in the scientific domain, and achieve new state-ofthe-art (SOTA) results on many of these tasks.",
+    "We evaluated SCIBERT on a suite of tasks and datasets from scientific domains."
+  ],
+  "identified_gaps": [
+    {
+      "gap_category": "Methodological Gap",
+      "confidence_score": 0.356,
+      "statement": "In all settings, we apply a dropout of 0.1 and optimize cross entropy loss using Adam (Kingma and Ba, 2015).",
+      "recommendation": "Explore alternative attention topologies or hybrid architectures to overcome algorithmic trade-offs."
+    },
+    {
+      "gap_category": "Dataset Gap",
+      "confidence_score": 0.336,
+      "statement": "We optimize cross entropy loss using Adam, but holding BERT weights frozen and applying a dropout of 0.5.",
+      "recommendation": "Benchmark generalization across low-resource, out-of-domain, or specialized scientific corpora."
+    },
+    {
+      "gap_category": "Future Scope Gap",
+      "confidence_score": 0.324,
+      "statement": "We evaluated SCIBERT on a suite of tasks and datasets from scientific domains.",
+      "recommendation": "Extend the proposed framework to multi-task transfer, edge streaming, or cross-modal environments."
+    },
+    {
+      "gap_category": "Dataset Gap",
+      "confidence_score": 0.281,
+      "statement": "We release SCIBERT, a new resource demonstrated to improve performance on a range of NLP tasks in the scientific domain.",
+      "recommendation": "Benchmark generalization across low-resource, out-of-domain, or specialized scientific corpora."
+    }
+  ]
+}

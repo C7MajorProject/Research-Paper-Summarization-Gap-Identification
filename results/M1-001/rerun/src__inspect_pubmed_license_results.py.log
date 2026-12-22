@@ -1,0 +1,129 @@
+script: src/inspect_pubmed_license_results.py
+ran_at_utc: 2026-12-18T18:22:38.936462+00:00
+argv: python src/inspect_pubmed_license_results.py
+exit_code: 0
+timed_out: False
+duration_s: 0.247
+--- stdout ---
+
+PUBMED ARTICLE LICENCE REVIEW
+======================================================================
+
+RECORD 1
+----------------------------------------------------------------------
+article_id: PMC3872579
+dataset: PubMed
+paper_title: To assess the effects of nutritional intervention based on advocacy approach on malnutrition status among school-aged children in Shiraz
+licence_or_rights: Copyright: © Journal of Research in Medical Sciences This is an open-access article distributed under the terms of the Creative Commons Attribution-Noncommercial-Share Alike 3.0 Unported, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited. | http://creativecommons.org/licenses/by-nc-sa/3.0 | https://creativecommons.org/licenses/by-nc-sa/3.0/
+verification_date: 2026-11-07
+status: pending_review
+notes: Rights metadata retrieved; inspect the article's full licence statement and conditions.
+license_classification: CC BY-NC-SA 3.0
+reuse_conditions: See the article-specific licence URL for attribution, commercial-use, adaptation and redistribution conditions.
+pdf_processing_review: requires_review
+text_mining_review: requires_review
+model_training_review: requires_review
+original_text_redistribution_review: requires_review
+modified_text_redistribution_review: requires_review
+generated_summary_review: requires_review
+compatibility_notes: Check non-commercial research conditions and ShareAlike requirements. Confirm text mining and model-training use.
+final_permission_decision: not_determined
+license_source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3872579/
+license_evidence: Official PMC article copyright statement explicitly identifies CC BY-NC-SA 3.0 Unported.
+
+RECORD 2
+----------------------------------------------------------------------
+article_id: PMC3770628
+dataset: PubMed
+paper_title: Intravenous iron monotherapy for the treatment of non-iron-deficiency anemia in cancer patients undergoing chemotherapy: a pilot study
+licence_or_rights: © 2013 Abdel-Razeq et al, publisher and licensee Dove Medical Press Ltd This is an Open Access article which permits unrestricted noncommercial use, provided the original work is properly cited.
+verification_date: 2026-11-07
+status: pending_review
+notes: Rights metadata retrieved; inspect the article's full licence statement and conditions.
+license_classification: Dove non-commercial open-access terms (exact CC version not specified)
+reuse_conditions: Non-commercial reuse permitted with proper attribution. Confirm adaptation, text mining and model-training permissions against applicable publisher terms.
+pdf_processing_review: requires_review
+text_mining_review: requires_review
+model_training_review: requires_review
+original_text_redistribution_review: requires_review
+modified_text_redistribution_review: requires_review
+generated_summary_review: requires_review
+compatibility_notes: Article-specific non-commercial reuse statement located. Exact Creative Commons version and intended model-training permissions still require confirmation.
+final_permission_decision: not_determined
+license_source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3770628/
+license_evidence: Article copyright statement: Open Access article which permits unrestricted noncommercial use, provided the original work is properly cited.
+
+RECORD 3
+----------------------------------------------------------------------
+article_id: PMC5330001
+dataset: PubMed
+paper_title: Severe Tardive Dystonia on Low Dose Short Duration Exposure to Atypical Antipsychotics: Factors Explored
+licence_or_rights: Copyright: © 2017 Indian Journal of Psychological Medicine This is an open access article distributed under the terms of the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 License, which allows others to remix, tweak, and build upon the work non-commercially, as long as the author is credited and the new creations are licensed under the identical terms. | http://creativecommons.org/licenses/by-nc-sa/3.0 | https://creativecommons.org/licenses/by-nc-sa/3.0/
+verification_date: 2026-11-07
+status: pending_review
+notes: Rights metadata retrieved; inspect the article's full licence statement and conditions.
+license_classification: CC BY-NC-SA 3.0
+reuse_conditions: See the article-specific licence URL for attribution, commercial-use, adaptation and redistribution conditions.
+pdf_processing_review: requires_review
+text_mining_review: requires_review
+model_training_review: requires_review
+original_text_redistribution_review: requires_review
+modified_text_redistribution_review: requires_review
+generated_summary_review: requires_review
+compatibility_notes: Check non-commercial research conditions and ShareAlike requirements. Confirm text mining and model-training use.
+final_permission_decision: not_determined
+license_source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5330001/
+license_evidence: Official PMC article copyright statement explicitly identifies Creative Commons Attribution-NonCommercial-ShareAlike 3.0.
+
+RECORD 4
+----------------------------------------------------------------------
+article_id: PMC4386667
+dataset: PubMed
+paper_title: Immune Signaling and Antimicrobial Peptide Expression in Lepidoptera
+licence_or_rights: © 2013 by the authors; licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution license (http://creativecommons.org/licenses/by/3.0/). | http://creativecommons.org/licenses/by/3.0/ | https://creativecommons.org/licenses/by/3.0/
+verification_date: 2026-11-07
+status: pending_review
+notes: Rights metadata retrieved; inspect the article's full licence statement and conditions.
+license_classification: CC BY 3.0
+reuse_conditions: See the article-specific licence URL for attribution, commercial-use, adaptation and redistribution conditions.
+pdf_processing_review: requires_review
+text_mining_review: requires_review
+model_training_review: requires_review
+original_text_redistribution_review: requires_review
+modified_text_redistribution_review: requires_review
+generated_summary_review: requires_review
+compatibility_notes: Check attribution requirements and any third-party material excluded from the article licence.
+final_permission_decision: not_determined
+license_source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4386667/
+license_evidence: Official PMC article copyright statement explicitly identifies Creative Commons Attribution 3.0.
+
+RECORD 5
+----------------------------------------------------------------------
+article_id: PMC4307954
+dataset: PubMed
+paper_title: Cough syncope in a 43-year-old woman with glomus jugulare tumor()
+licence_or_rights: © 2014 The Authors This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/3.0/). | http://creativecommons.org/licenses/by-nc-nd/3.0/ | https://creativecommons.org/licenses/by-nc-nd/3.0/
+verification_date: 2026-11-07
+status: pending_review
+notes: Rights metadata retrieved; inspect the article's full licence statement and conditions.
+license_classification: CC BY-NC-ND 3.0
+reuse_conditions: See the article-specific licence URL for attribution, commercial-use, adaptation and redistribution conditions.
+pdf_processing_review: requires_review
+text_mining_review: requires_review
+model_training_review: requires_review
+original_text_redistribution_review: requires_review
+modified_text_redistribution_review: requires_review
+generated_summary_review: requires_review
+compatibility_notes: Check whether internal computational processing is allowed. Do not redistribute modified versions without permission.
+final_permission_decision: not_determined
+license_source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4307954/
+license_evidence: Official PMC article copyright statement provides the CC BY-NC-ND 3.0 licence URL.
+
+======================================================================
+Total PubMed records: 5
+Inspection completed.
+
+--- stderr ---
+
+--- file changes vs original (isolated copy) ---
+(no files changed)

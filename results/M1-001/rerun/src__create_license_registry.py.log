@@ -1,0 +1,17 @@
+script: src/create_license_registry.py
+ran_at_utc: 2026-12-18T18:22:36.037007+00:00
+argv: python src/create_license_registry.py
+exit_code: 0
+timed_out: False
+duration_s: 0.308
+--- stdout ---
+LICENCE REGISTRY CREATED
+File: reference\licence_registry.csv
+Records: 2
+PubMed sample: recorded with licence conditions
+arXiv sample: excluded pending reuse permission
+
+--- stderr ---
+
+--- file changes vs original (isolated copy) ---
+(no files changed)

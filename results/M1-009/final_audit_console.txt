@@ -1,0 +1,7 @@
+PASS 1_reference_pool_completeness: 37 reference PDFs cover all available training/development references
+PASS 2_cutoff_calculation_and_sources: Exact cutoff calculations and source evidence verified
+PASS 3_accepted_papers_and_provenance: 50 accepted papers and their provenance verified
+PASS 4_no_restricted_pdfs_or_datasets_committed: No restricted PDFs or dataset content committed
+PASS 5_valid_for_all_evaluated_models_false_preserved: valid_for_all_evaluated_models=false preserved wherever applicable
+PASS 6_m3_112_full_claim_gated_until_ollama_cutoff_resolved: M3-112 cannot claim full contamination-controlled validity until Ollama cutoff is resolved
+overall_passed=True wrote=C:\Users\devir\OneDrive\Documents\pulakesi\college project\Project By Team\Research-Paper-Summarization-Gap-Identification\results\M1-009\final_audit.json

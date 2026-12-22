@@ -1,0 +1,54 @@
+name: ci
+
+on:
+  push:
+    branches: ["agent/m0-m3", "main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - name: Install CPU-only PyTorch
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.5.1+cpu"
+          python -c "import torch; print('torch', torch.__version__); assert torch.__version__ == '2.5.1+cpu'"
+      - name: Install
+        run: |
+          pip install -e ".[dev,ml,legacy]"
+      - name: Verify resolved dependencies
+        run: |
+          python - <<'PY'
+          import importlib.metadata as md
+
+          expected = {
+              "transformers": "4.46.3",
+              "sentence-transformers": "3.2.1",
+              "torch": "2.5.1+cpu",
+              "spacy": "3.8.21",
+              "scikit-learn": "1.6.0",
+          }
+          for package, version in expected.items():
+              resolved = md.version(package)
+              print(f"{package}=={resolved}")
+              if resolved != version:
+                  raise SystemExit(f"expected {package}=={version}, got {resolved}")
+          PY
+      - name: Fetch required offline model assets
+        run: |
+          python -c "from transformers import AutoTokenizer; AutoTokenizer.from_pretrained('sentence-transformers/all-MiniLM-L6-v2')"
+          python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('all-MiniLM-L6-v2')"
+          python -m spacy download en_core_web_sm
+      - name: Lint
+        run: ruff check src tests scripts || true
+      - name: Tests (non-slow, no network)
+        run: pytest -q -m "not slow and not network and not grobid"

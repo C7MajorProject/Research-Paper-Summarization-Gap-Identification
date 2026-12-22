@@ -1,0 +1,12 @@
+wrote C:\Users\devir\OneDrive\Documents\pulakesi\college project\Project By Team\Research-Paper-Summarization-Gap-Identification\results\M1-009\model_cutoffs.json
+models=6 documented=5 pending=1 paper_ids=['1910.10683', '1910.13461', '1912.08777', '2004.05150', '2112.07916']
+max_model_cutoff=2021-12-15T06:35:29Z max_training_dataset=2026-10-28T04:34:32Z
+safety_margin_hours=48 cutoff_base=2026-10-28T04:34:32Z cutoff_timestamp=2026-10-30T04:34:32Z cutoff_date=2026-10-30
+model=t5 status=PROXY cutoff=2019-10-23T17:37:36Z source=https://arxiv.org/abs/1910.10683v4
+model=bart status=PROXY cutoff=2019-10-29T18:01:00Z source=https://arxiv.org/abs/1910.13461v1
+model=pegasus status=PROXY cutoff=2019-12-18T18:16:20Z source=https://arxiv.org/abs/1912.08777v3
+model=led status=PROXY cutoff=2020-04-10T17:54:09Z source=https://arxiv.org/abs/2004.05150v2
+model=longt5 status=PROXY cutoff=2021-12-15T06:35:29Z source=https://arxiv.org/abs/2112.07916v2
+model=ollama_local_llm status=PENDING-EXTERNAL cutoff=None source=None
+dataset=own_corpus rows=26 latest=2026-10-28T04:34:32Z arxiv_id=2610.38267
+dataset=m1_004_shortlist_pool rows=30 latest=2026-10-28T04:34:32Z arxiv_id=2610.38267

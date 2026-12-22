@@ -1,0 +1,95 @@
+{
+  "dataset_id": "yale-nlp/LimitGen",
+  "revision": "b31bf061d6a111245ce97e51792fdcd7e0eb9233",
+  "licence": "CC-BY-4.0",
+  "licence_evidence_url": "https://arxiv.org/abs/2507.02694",
+  "downloaded_utc": "2026-12-19T05:23:21.563294+00:00",
+  "local_cache_dir": "data/limitgen (ignored, never committed)",
+  "file_count": 12,
+  "files": [
+    {
+      "path": "syn/sections/ablation.json",
+      "source_url": "https://huggingface.co/datasets/yale-nlp/LimitGen/resolve/b31bf061d6a111245ce97e51792fdcd7e0eb9233/syn/sections/ablation.json",
+      "sha256": "736057ea72be0e0af93b6595eb620bc9e2710c154e9cf9d5e726fc7a7048f7d5",
+      "bytes": 33206,
+      "fetched_this_run": true
+    },
+    {
+      "path": "syn/sections/analysis.json",
+      "source_url": "https://huggingface.co/datasets/yale-nlp/LimitGen/resolve/b31bf061d6a111245ce97e51792fdcd7e0eb9233/syn/sections/analysis.json",
+      "sha256": "e9093c988f8a52eca710910ae850534cc452b555ff23e8c0f8a680320f6672f3",
+      "bytes": 77220,
+      "fetched_this_run": true
+    },
+    {
+      "path": "syn/sections/baseline.json",
+      "source_url": "https://huggingface.co/datasets/yale-nlp/LimitGen/resolve/b31bf061d6a111245ce97e51792fdcd7e0eb9233/syn/sections/baseline.json",
+      "sha256": "c5f1a52ebe348a825fc9a74f47f78df50c85aa17e982696021a7b5004139bc19",
+      "bytes": 28441,
+      "fetched_this_run": true
+    },
+    {
+      "path": "syn/sections/citation.json",
+      "source_url": "https://huggingface.co/datasets/yale-nlp/LimitGen/resolve/b31bf061d6a111245ce97e51792fdcd7e0eb9233/syn/sections/citation.json",
+      "sha256": "92347fecbf3fc9fcc3479c37ed0cf1d6596b2d461c38e5de415a96b962fd4852",
+      "bytes": 31991,
+      "fetched_this_run": true
+    },
+    {
+      "path": "syn/sections/data.json",
+      "source_url": "https://huggingface.co/datasets/yale-nlp/LimitGen/resolve/b31bf061d6a111245ce97e51792fdcd7e0eb9233/syn/sections/data.json",
+      "sha256": "9055c6fd992ad4f0b66e52c5653c23fd4f2b42da1548de8aa8373ea258e00148",
+      "bytes": 56054,
+      "fetched_this_run": true
+    },
+    {
+      "path": "syn/sections/dataset.json",
+      "source_url": "https://huggingface.co/datasets/yale-nlp/LimitGen/resolve/b31bf061d6a111245ce97e51792fdcd7e0eb9233/syn/sections/dataset.json",
+      "sha256": "64d997ba3b643aa96d05fff827a617e2df61393311770f2f1e68527a7158c1d8",
+      "bytes": 24918,
+      "fetched_this_run": true
+    },
+    {
+      "path": "syn/sections/description.json",
+      "source_url": "https://huggingface.co/datasets/yale-nlp/LimitGen/resolve/b31bf061d6a111245ce97e51792fdcd7e0eb9233/syn/sections/description.json",
+      "sha256": "dab751c309a3a8f65869860090a8fdef142beb24a767ebbb7c324dc1c9ac14cb",
+      "bytes": 47887,
+      "fetched_this_run": true
+    },
+    {
+      "path": "syn/sections/inappropriate.json",
+      "source_url": "https://huggingface.co/datasets/yale-nlp/LimitGen/resolve/b31bf061d6a111245ce97e51792fdcd7e0eb9233/syn/sections/inappropriate.json",
+      "sha256": "0a20e11e24b41e5143797e1580b9cebd41c031ac007431b1ea709a96532b377b",
+      "bytes": 58649,
+      "fetched_this_run": true
+    },
+    {
+      "path": "syn/sections/metric.json",
+      "source_url": "https://huggingface.co/datasets/yale-nlp/LimitGen/resolve/b31bf061d6a111245ce97e51792fdcd7e0eb9233/syn/sections/metric.json",
+      "sha256": "5c8ed87556f5d5407d7b069a58d5b2b353f6b2b3143d55a9beb6e3d3e7e35e4e",
+      "bytes": 44879,
+      "fetched_this_run": true
+    },
+    {
+      "path": "syn/sections/replace.json",
+      "source_url": "https://huggingface.co/datasets/yale-nlp/LimitGen/resolve/b31bf061d6a111245ce97e51792fdcd7e0eb9233/syn/sections/replace.json",
+      "sha256": "8db4d07304748f337c0ac4a8684746b9aff1310dc6b24fca13e5d0fea3347212",
+      "bytes": 22590,
+      "fetched_this_run": true
+    },
+    {
+      "path": "syn/sections/review.json",
+      "source_url": "https://huggingface.co/datasets/yale-nlp/LimitGen/resolve/b31bf061d6a111245ce97e51792fdcd7e0eb9233/syn/sections/review.json",
+      "sha256": "a3cd295902af827085550e4087e015b3fa0a372b4c7c08ca7219f646abec92ca",
+      "bytes": 50860,
+      "fetched_this_run": true
+    },
+    {
+      "path": "human/classified_limitations.json",
+      "source_url": "https://huggingface.co/datasets/yale-nlp/LimitGen/resolve/b31bf061d6a111245ce97e51792fdcd7e0eb9233/human/classified_limitations.json",
+      "sha256": "8e676b2e11d869ee9b67f92f6c33ae54b121aa1e773590ce99a8e523d9c8815a",
+      "bytes": 4423795,
+      "fetched_this_run": true
+    }
+  ]
+}

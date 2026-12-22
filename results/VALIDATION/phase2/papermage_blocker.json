@@ -1,0 +1,53 @@
+{
+  "papermage_version": "0.20.0",
+  "requires_dist": [
+    "tqdm",
+    "pdf2image",
+    "pdfplumber ==0.7.4",
+    "requests",
+    "numpy >=1.23.2",
+    "scipy >=1.9.0",
+    "ncls ==0.0.68",
+    "necessary >=0.3.2",
+    "grobid-client-python ==0.0.5",
+    "charset-normalizer",
+    "decontext ==0.1.6 ; extra == 'decontext'",
+    "pytest ; extra == 'dev'",
+    "pytest-xdist ; extra == 'dev'",
+    "pytest-cov ; extra == 'dev'",
+    "mypy >=0.971 ; extra == 'dev'",
+    "thefuzz[speedup] ; extra == 'predictors'",
+    "scikit-learn >=1.3.0 ; extra == 'predictors'",
+    "xgboost >=1.6.2 ; extra == 'predictors'",
+    "spacy >=3.4.2 ; extra == 'predictors'",
+    "pysbd ==0.3.4 ; extra == 'predictors'",
+    "tokenizers ==0.13.3 ; extra == 'predictors'",
+    "torch >=2.0.1 ; extra == 'predictors'",
+    "torchvision >=0.15.2 ; extra == 'predictors'",
+    "layoutparser ==0.3.4 ; extra == 'predictors'",
+    "transformers ==4.31.0 ; extra == 'predictors'",
+    "smashed ==0.1.10 ; extra == 'predictors'",
+    "pytorch-lightning >=2.0.5 ; extra == 'predictors'",
+    "springs ==1.13.0 ; extra == 'predictors'",
+    "wandb >=0.15.7 ; extra == 'predictors'",
+    "seqeval ==1.2.2 ; extra == 'predictors'",
+    "effdet ==0.3.0 ; extra == 'predictors'",
+    "vila ==0.5.0 ; extra == 'predictors'",
+    "optimum[onnxruntime] ==1.10.0 ; extra == 'production'",
+    "layoutparser ==0.3.4 ; extra == 'visualizers'"
+  ],
+  "installed_conflicting": {
+    "transformers": "4.46.3",
+    "tokenizers": "0.20.3"
+  },
+  "predictors_pins": [
+    "xgboost >=1.6.2 ; extra == 'predictors'",
+    "tokenizers ==0.13.3 ; extra == 'predictors'",
+    "layoutparser ==0.3.4 ; extra == 'predictors'",
+    "transformers ==4.31.0 ; extra == 'predictors'",
+    "smashed ==0.1.10 ; extra == 'predictors'",
+    "pytorch-lightning >=2.0.5 ; extra == 'predictors'",
+    "springs ==1.13.0 ; extra == 'predictors'",
+    "layoutparser ==0.3.4 ; extra == 'visualizers'"
+  ]
+}

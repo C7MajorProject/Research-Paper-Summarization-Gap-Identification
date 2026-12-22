@@ -1,0 +1,19 @@
+script: src/create_m1_3_selection_matrix.py
+ran_at_utc: 2026-12-18T18:22:36.722065+00:00
+argv: python src/create_m1_3_selection_matrix.py
+exit_code: 0
+timed_out: False
+duration_s: 0.291
+--- stdout ---
+=================================================================
+M1.3 DATASET SELECTION MATRIX GENERATED
+=================================================================
+Output: reference\M1_3_DATASET_SELECTION_MATRIX.md
+Size: 3651 bytes
+Status: Candidate selection documented.
+Licence approval: Still pending.
+
+--- stderr ---
+
+--- file changes vs original (isolated copy) ---
+IDENTICAL after normalising dates: reference/M1_3_DATASET_SELECTION_MATRIX.md

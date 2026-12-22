@@ -1,0 +1,103 @@
+{
+  "schema": "validation-phase1-matrix-v1",
+  "captured_at_utc": "2026-12-20",
+  "repository": {
+    "branch": "agent/m0-m3",
+    "head": "c3ee96a3be2d5ca87b03cfbc5f362b7431143e65",
+    "tags": ["protocol-m1-v1"]
+  },
+  "status_vocabulary": ["PLANNED", "IMPLEMENTED", "TESTED", "VALIDATED", "ACCEPTED", "BLOCKED"],
+  "environment": {
+    "python": "3.10.7",
+    "platform": "Windows 11",
+    "cpu": "13th Gen Intel Core i7-1355U 10 cores / 12 logical",
+    "ram_gb": 16.86,
+    "gpu": "none; torch 2.5.1+cpu, torch.cuda.is_available()=false",
+    "docker": "29.1.3 daemon running",
+    "ollama": "0.40.22; models qwen3:8b, qwen2.5-coder:7b",
+    "missing_packages": ["bert-score", "papermage", "semanticscholar"],
+    "semantic_scholar_api_key_present": false,
+    "semantic_scholar_live_status": "HTTP 429 unauthenticated",
+    "protocol_v1_tag_present": false
+  },
+  "baseline_tests": {
+    "command": "python -m pytest -o addopts=\"\" -q --tb=no",
+    "passed": 313,
+    "skipped": 5,
+    "failed": 0,
+    "skipped_reason": "live GROBID integration tests (service not running at baseline)",
+    "evidence": "results/VALIDATION/phase1/test_baseline.txt"
+  },
+  "m2_tasks": [
+    {"id": "M2-001", "requirement": "scaffold, config, schemas, CI", "status": "TESTED", "evidence": "results/M2-001/; docs/schemas/ (25 files); .github/workflows/ci.yml", "blocker": null},
+    {"id": "M2-002", "requirement": "legacy snapshot + characterisation", "status": "TESTED", "evidence": "results/M2-002/; tests/characterization/test_legacy_gap_engine.py", "blocker": null},
+    {"id": "M2-010", "requirement": "PDF intake & validation", "status": "TESTED", "evidence": "results/M2-010/; tests/unit/test_ingestion.py (13 tests)", "blocker": null},
+    {"id": "M2-011", "requirement": "representative parser test set with manual ground truth", "status": "PLANNED", "evidence": null, "blocker": "no tests/parser_testset/, no gold/*.json"},
+    {"id": "M2-020", "requirement": "heading normaliser", "status": "TESTED", "evidence": "results/M2-020/; tests/unit/test_headings.py (51 parametrised cases)", "blocker": null},
+    {"id": "M2-021", "requirement": "PyMuPDF structured parser", "status": "TESTED", "evidence": "results/M2-021/; tests/unit/test_pymupdf_parser.py (15 tests)", "blocker": null},
+    {"id": "M2-022", "requirement": "GROBID service (Docker) + client", "status": "IMPLEMENTED", "evidence": "results/M2-022/; tests/unit/test_grobid_client.py (10 mocked tests)", "blocker": "live TEI not yet run; Docker daemon running and image pull attempted in Phase 2"},
+    {"id": "M2-023", "requirement": "TEI -> ParsedPaper converter", "status": "IMPLEMENTED", "evidence": "results/M2-023/; tests/unit/test_tei.py (18 synthetic-fixture tests)", "blocker": "live GROBID TEI not yet run"},
+    {"id": "M2-024", "requirement": "parser router with fallback + quality gate", "status": "IMPLEMENTED", "evidence": "results/M2-024/; tests/unit/test_router.py (16 mocked tests)", "blocker": "live GROBID fallback not yet validated"},
+    {"id": "M2-030", "requirement": "parser evaluation harness and report; section-split accuracy", "status": "PLANNED", "evidence": null, "blocker": "evaluation/parser_eval.py, scripts/run_parser_eval.py, results/M2-030/, docs/M2_PARSER_COMPARISON_REPORT.md absent"},
+    {"id": "M2-031", "requirement": "papermage adapter + comparison (MANDATORY)", "status": "PLANNED", "evidence": null, "blocker": "parsing/papermage_parser.py absent; papermage package not installed (PyPI 0.20.0 available; install attempted Phase 2)"},
+    {"id": "M2-040", "requirement": "Semantic Scholar client", "status": "PLANNED", "evidence": null, "blocker": "retrieval/ absent; semanticscholar not installed; live S2 HTTP 429, no API key"},
+    {"id": "M2-041", "requirement": "metadata normaliser", "status": "PLANNED", "evidence": null, "blocker": "retrieval/normalize.py absent"},
+    {"id": "M2-042", "requirement": "deduplicator", "status": "PLANNED", "evidence": null, "blocker": "retrieval/dedup.py absent"},
+    {"id": "M2-043", "requirement": "OA PDF fetcher with licence guard", "status": "PLANNED", "evidence": null, "blocker": "retrieval/pdf_fetch.py absent"},
+    {"id": "M2-044", "requirement": "retrieval evaluation", "status": "PLANNED", "evidence": null, "blocker": "scripts/run_retrieval_eval.py and report absent"},
+    {"id": "M2-045", "requirement": "S2 citations + references", "status": "PLANNED", "evidence": null, "blocker": "retrieval/semantic_scholar_graph.py absent; S2 HTTP 429 / no API key"},
+    {"id": "M2-046", "requirement": "related-paper links (PaperLinks)", "status": "PLANNED", "evidence": null, "blocker": "retrieval/links.py and paper_links table absent; depends on M2-045"},
+    {"id": "M2-047", "requirement": "chunk store + embedding service", "status": "PLANNED", "evidence": null, "blocker": "parsing/chunking.py, chunks table, analysis/embeddings.py absent"},
+    {"id": "M2-050", "requirement": "storage layer", "status": "PLANNED", "evidence": null, "blocker": "storage/ absent"},
+    {"id": "M2-060", "requirement": "gap-engine adapter (OPTIONAL bridge)", "status": "PLANNED", "evidence": null, "blocker": "analysis/ absent; optional/not official M2"},
+    {"id": "M2-061", "requirement": "legacy-shape converter (OPTIONAL bridge)", "status": "PLANNED", "evidence": null, "blocker": "analysis/ absent; optional/not official M2"},
+    {"id": "M2-062", "requirement": "batch pipeline with isolation", "status": "PLANNED", "evidence": null, "blocker": "pipeline.py absent"},
+    {"id": "M2-063", "requirement": "API endpoints for M2", "status": "PLANNED", "evidence": null, "blocker": "api/ absent"},
+    {"id": "M2-070", "requirement": "M2 integration test + evidence report", "status": "PLANNED", "evidence": null, "blocker": "tests/integration/test_m2_end_to_end.py, scripts/demo_m2.py, docs/M2_COMPLETION_REPORT.md absent"},
+    {"id": "M2-080", "requirement": "OpenAlex adapter (OPTIONAL)", "status": "PLANNED", "evidence": null, "blocker": "gated after M2-070; optional"},
+    {"id": "M2-081", "requirement": "BM25/dense/RRF/cross-encoder retrieval (OPTIONAL)", "status": "PLANNED", "evidence": null, "blocker": "gated after M2-070; optional"}
+  ],
+  "m2_official_requirements": [
+    {"req": "2.1 GROBID sections + references", "status": "IMPLEMENTED", "evidence": "parsing/grobid.py, grobid_parser.py, tei.py, router.py; mocked/synthetic tests pass", "blocker": "live GROBID + >=10-paper gold + section-split accuracy not validated"},
+    {"req": "2.2 papermage comparison (MANDATORY)", "status": "PLANNED", "evidence": null, "blocker": "adapter absent; package not installed; no gold set"},
+    {"req": "2.3 Semantic Scholar citations + references", "status": "PLANNED", "evidence": null, "blocker": "client absent; S2 HTTP 429 unauthenticated, no API key"},
+    {"req": "Deliverable: parsed papers with related-paper links", "status": "PLANNED", "evidence": null, "blocker": "depends on M2-045/046/050; absent"},
+    {"req": "Metric: section-split accuracy", "status": "PLANNED", "evidence": null, "blocker": "no M2-011 gold / M2-030 harness"},
+    {"req": "Integration with M1", "status": "IMPLEMENTED", "evidence": "m1/data/corpus_manifest.csv + data/corpus_pdfs/ (26 PDFs); ingestion+router modules exist", "blocker": "no links/pipeline; ingest->parse flow testable"}
+  ],
+  "m3_tasks": [
+    {"id": "M3-101", "requirement": "experiment infrastructure and compute plan", "status": "PLANNED", "evidence": null, "blocker": "train/, notebooks/, config/m3/base.yaml, docs/M3_COMPUTE_PLAN.md, Makefile absent"},
+    {"id": "M3-102", "requirement": "data loading/preprocessing for fine-tuning", "status": "PLANNED", "evidence": null, "blocker": "data/summ_datasets.py absent; active dataset only limitgen gap-eval; arxiv/pubmed/scitldr/multixscience licence UNKNOWN use=none"},
+    {"id": "M3-103", "requirement": "non-fine-tuned and extractive baselines", "status": "PLANNED", "evidence": null, "blocker": "evaluation/baselines.py absent"},
+    {"id": "M3-104", "requirement": "equal-budget fine-tuning protocol (pre-registered)", "status": "PLANNED", "evidence": "config/m3/targets.yaml frozen as protocol-m1-v1", "blocker": "config/m3/protocol.yaml and tag protocol-v1 absent; Q-06b unresolved; Q-09/Q-10 unapproved"},
+    {"id": "M3-105", "requirement": "fine-tune BART", "status": "PLANNED", "evidence": null, "blocker": "config/code absent; no GPU; protocol-v1 not frozen; dataset licences blocked"},
+    {"id": "M3-106", "requirement": "fine-tune T5", "status": "PLANNED", "evidence": null, "blocker": "config/code absent; no GPU; protocol-v1 not frozen; dataset licences blocked"},
+    {"id": "M3-107", "requirement": "fine-tune PEGASUS", "status": "PLANNED", "evidence": null, "blocker": "config/code absent; no GPU; protocol-v1 not frozen; dataset licences blocked"},
+    {"id": "M3-108", "requirement": "section-wise summarise-then-combine", "status": "PLANNED", "evidence": null, "blocker": "summarization/sectionwise.py absent; depends on M2-047 chunking"},
+    {"id": "M3-109", "requirement": "LED + LongT5 long-input baselines", "status": "PLANNED", "evidence": null, "blocker": "configs/adapters absent; no GPU"},
+    {"id": "M3-110", "requirement": "local LLM baseline via Ollama", "status": "PLANNED", "evidence": "Ollama 0.40.22 running; qwen3:8b and qwen2.5-coder:7b pulled", "blocker": "client/prompt/config/script absent; Q-07 tag/cutoff unresolved"},
+    {"id": "M3-111", "requirement": "evaluation harness (ROUGE, BERTScore, time, params)", "status": "PLANNED", "evidence": "rouge-score 0.1.2 installed", "blocker": "evaluation/summ_metrics.py absent; bert-score not installed"},
+    {"id": "M3-112", "requirement": "recent-paper contamination-controlled evaluation", "status": "PLANNED", "evidence": "m1/data/recent_test_set.csv (50 papers); data/recent_pdfs/ (63 PDFs)", "blocker": "contamination gate PARTIAL/Q-07; M2 router pipeline and M3 models absent"},
+    {"id": "M3-113", "requirement": "comparison table, analysis and model selection", "status": "PLANNED", "evidence": null, "blocker": "report/results absent"},
+    {"id": "M3-114", "requirement": "integrate trained models into application", "status": "PLANNED", "evidence": null, "blocker": "summarization/base.py, hf_seq2seq.py, registry, CLI absent"},
+    {"id": "M3-115", "requirement": "M3 reproducibility package", "status": "PLANNED", "evidence": null, "blocker": "docs/M3_REPRODUCE.md, scripts/run_m3_all.sh, requirements-train.txt absent"}
+  ],
+  "m3_official_requirements": [
+    {"req": "3.1 fine-tune T5/BART/PEGASUS equal budgets", "status": "PLANNED", "evidence": null, "blocker": "no code; protocol-v1 missing; Q-06b/Q-09/Q-10 pending; no GPU; dataset licences blocked"},
+    {"req": "3.2 section-wise summarise-then-combine", "status": "PLANNED", "evidence": null, "blocker": "no code; needs M2 chunking and fine-tuned model"},
+    {"req": "3.3 LED + LongT5 baselines", "status": "PLANNED", "evidence": null, "blocker": "no configs/adapters; no GPU"},
+    {"req": "3.4 local LLM baseline (Ollama)", "status": "PLANNED", "evidence": "Ollama runtime + two models present", "blocker": "no client code; Q-07 unresolved"},
+    {"req": "Metrics: ROUGE, BERTScore, training time, params", "status": "PLANNED", "evidence": "rouge-score installed", "blocker": "no harness; bert-score not installed"},
+    {"req": "Deliverable: comparison table (Review II)", "status": "PLANNED", "evidence": null, "blocker": "no runs/data/models"},
+    {"req": "Integration with M1/M2", "status": "IMPLEMENTED", "evidence": "config/m3/targets.yaml frozen; m1 manifests/recent set present; ingestion/parsing modules exist", "blocker": "M2 links/chunking/pipeline and all M3 code absent"}
+  ],
+  "human_approvals_pending": [
+    "Q-06b fine-tune mode (LoRA/PEFT vs full) and exact checkpoints",
+    "Q-07 Ollama model tag and pre-training cutoff (contamination gate PARTIAL)",
+    "Q-09 numeric targets approval (approval fields null, approved=false)",
+    "Q-10 GPU/Colab budget (proposed 61.0 GPU-h unapproved; active 0.0 GPU-h)",
+    "Dataset-level licences UNKNOWN for arxiv, pubmed, scitldr, multixscience, bagels; only limitgen cleared (CC-BY-4.0, gap-eval)",
+    "M1-004 shortlist approval / M1-006 dataset decision sign-off",
+    "Owner/guide acceptance of end-to-end M2/M3 workflow"
+  ]
+}

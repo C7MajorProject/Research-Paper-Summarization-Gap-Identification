@@ -1,0 +1,64 @@
+{
+  "captured_at_utc": "2026-12-21T03:28:14.842505+00:00",
+  "compose_image_before": "grobid/grobid:0.8.1",
+  "image": {
+    "id": "sha256:201340c63c3457ea2068271d8fd68509ed2efc5d07737c3dbf65be31cc49ff6c",
+    "repo_digests": [
+      "grobid/grobid@sha256:201340c63c3457ea2068271d8fd68509ed2efc5d07737c3dbf65be31cc49ff6c"
+    ],
+    "labels": {
+      "authors": "The contributors",
+      "maintainer": "NVIDIA CORPORATION <cudatools@nvidia.com>",
+      "org.label-schema.description": "Image with GROBID service",
+      "org.label-schema.name": "GROBID",
+      "org.label-schema.url": "https://github.com/kermitt2/grobid",
+      "org.label-schema.version": "0.8.1"
+    },
+    "created": "2024-09-24T14:32:08.501087716+02:00",
+    "architecture": "amd64",
+    "os": "linux"
+  },
+  "container": {
+    "name": "/csmc07-grobid",
+    "image": "grobid/grobid:0.8.1",
+    "image_id": "sha256:201340c63c3457ea2068271d8fd68509ed2efc5d07737c3dbf65be31cc49ff6c",
+    "status": "running",
+    "started_at": "2026-12-21T03:22:53.850741433Z",
+    "labels": {
+      "authors": "The contributors",
+      "com.docker.compose.config-hash": "1e13fc91c76695a036df26f3b228e98c4d7068aa83e7186ea4eb4f910ddee424",
+      "com.docker.compose.container-number": "1",
+      "com.docker.compose.depends_on": "",
+      "com.docker.compose.image": "sha256:201340c63c3457ea2068271d8fd68509ed2efc5d07737c3dbf65be31cc49ff6c",
+      "com.docker.compose.oneoff": "False",
+      "com.docker.compose.project": "docker",
+      "com.docker.compose.project.config_files": "C:\\Users\\devir\\OneDrive\\Documents\\pulakesi\\college project\\Project By Team\\Research-Paper-Summarization-Gap-Identification\\docker\\docker-compose.grobid.yml",
+      "com.docker.compose.project.working_dir": "C:\\Users\\devir\\OneDrive\\Documents\\pulakesi\\college project\\Project By Team\\Research-Paper-Summarization-Gap-Identification\\docker",
+      "com.docker.compose.service": "grobid",
+      "com.docker.compose.version": "5.0.1",
+      "maintainer": "NVIDIA CORPORATION <cudatools@nvidia.com>",
+      "org.label-schema.description": "Image with GROBID service",
+      "org.label-schema.name": "GROBID",
+      "org.label-schema.url": "https://github.com/kermitt2/grobid",
+      "org.label-schema.version": "0.8.1"
+    }
+  },
+  "manifest_digests_amd64": [
+    "sha256:201340c63c3457ea2068271d8fd68509ed2efc5d07737c3dbf65be31cc49ff6c",
+    "sha256:1db0e5601d70d9153f63083c49a537c0e09e68b279dab1f8c6586f8a6353932c",
+    "sha256:35807b77a593c1147d13dc926a91dcc3015616ff7307cc30442c5a8e07546283",
+    "sha256:1ad5f8a5dfc8f6de8b3c0cfc6cca51ab00cde78ed6a2ff85f7bd21a70a9873c6"
+  ],
+  "image_jars": [
+    "grobid-core-0.8.2-SNAPSHOT.jar",
+    "grobid-service-0.8.2-SNAPSHOT.jar",
+    "grobid-trainer-0.8.2-SNAPSHOT.jar"
+  ],
+  "api_version": "0.8.2-SNAPSHOT",
+  "api_isalive": "true",
+  "interpretation": {
+    "intended_production_pin": "grobid/grobid:0.8.1 (Docker tag, pinned by RepoDigest)",
+    "realized_runtime_version": "0.8.2-SNAPSHOT",
+    "finding": "The official grobid/grobid:0.8.1 image reports /api/version 0.8.2-SNAPSHOT and ships grobid-*-0.8.2-SNAPSHOT.jar while its image label and Docker tag say 0.8.1. This is an upstream image packaging detail; the tag/digest is the deployment pin and ParserInfo.version records the actual /api/version response."
+  }
+}

@@ -1,0 +1,14 @@
+# BART — Originals sheet (M0-001)
+
+**Citation:** Mike Lewis, Yinhan Liu, Naman Goyal, Marjan Ghazvininejad, Abdelrahman Mohamed, Omer Levy, Ves Stoyanov, Luke Zettlemoyer. *BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension.* ACL 2020 (arXiv:1910.13461v1). Licence not verified in this extraction; do not redistribute PDF.
+
+1. **Problem.** Pre-train a sequence-to-sequence model for generation and comprehension by learning to reconstruct corrupted text (pp. 1–2).
+2. **Method.** Denoising autoencoder: corrupt text with a noising function (token masking, token deletion, text infilling, sentence permutation, document rotation), reconstruct original text with a bidirectional encoder and left-to-right decoder (pp. 1–2).
+3. **Algorithms/models.** BART-base: 6 encoder + 6 decoder layers; BART-large: 12 + 12 layers, hidden size 1024; comparable to BERT/RoBERTa size; fine-tuned variants include CNN/DM and XSum checkpoints (pp. 2, 5–6).
+4. **Math.** Reconstruction cross-entropy over decoder outputs; standard beam search at inference. No special new closed-form loss beyond denoising likelihood. See `m0/MATH_NOTES.md`.
+5. **Data.** Pre-training on books + Wikipedia (1M steps for base), large model on 160 GB of news, books, stories and web text (pp. 5–6). Downstream: SQuAD 1.1/2.0, GLUE, CNN/DailyMail, XSum, ELI5, ConvAI2 (pp. 5–6; Tables 2–3). Licences not stated in extracted text.
+6. **Models/hyper-parameters.** Base 6+6 layers; Large 12+12 layers, hidden 1024, batch 8000, 500,000 steps (pp. 2, 5); final 10% of CNN/DM training with dropout disabled (p. 6). Model checkpoint names used by project: `facebook/bart-base`, `facebook/bart-large-cnn`.
+7. **Metrics.** SQuAD EM/F1, MNLI/GLUE accuracies, perplexity on generation tasks, ROUGE-1/2/L on CNN/DM and XSum (Tables 1–3, pp. 5–6).
+8. **Headline results (exact, with refs).** CNN/DailyMail R1/R2/RL (Table 3, p. 6): BART 44.16 / 21.28 / 40.90; Lead-3 40.42 / 17.62 / 36.67; UniLM 43.33 / 20.21 / 40.51. XSum: BART 45.14 / 22.27 / 37.25; Lead-3 16.30 / 1.60 / 11.95; BERTSUMEXTABS 38.81 / 16.50 / 31.27. SQuAD 1.1 F1 94.6/EM 88.8 for BART vs RoBERTa 94.6/88.9 (Table 2, p. 6).
+9. **Stated limitations / risks.** Pre-training data is news/books/web; CNN/DM fine-tuned checkpoint may carry news-domain bias; 1024-token input limit (project guidance); license/checkpoint provenance must be recorded; long scientific documents exceed context. Abstract notes gains of up to 6 ROUGE (p. 1). Exact limitations section not present/extracted.
+10. **What we reuse / how M1/M3 differ.** Reuse: BART-base/large checkpoints, denoising/noising concepts, decoding and adapter design, baseline ROUGE reference, 1024-token limit motivation for chunking. M3 fine-tunes `facebook/bart-base` under equal budget and compares against T5/PEGASUS/LED/LongT5/local LLM on scientific papers; we do not reuse news numbers as our results.

@@ -1,0 +1,149 @@
+script: src/validate_m1_4_candidates.py
+ran_at_utc: 2026-12-18T18:22:42.025608+00:00
+argv: python src/validate_m1_4_candidates.py
+exit_code: 0
+timed_out: False
+duration_s: 0.443
+--- stdout ---
+=================================================================
+M1.4 CANDIDATE VALIDATION REPORT
+=================================================================
+
+TOTAL RECORDS: 200
+
+1. PRIMARY CATEGORY DISTRIBUTION
+cs.LG: 61
+cs.AI: 34
+cs.CL: 32
+cs.CV: 16
+stat.ML: 10
+cs.IR: 10
+cs.CR: 5
+cs.SE: 5
+cs.DC: 3
+cs.RO: 3
+cs.SD: 3
+eess.AS: 2
+cs.HC: 2
+math.OC: 2
+cs.LO: 1
+quant-ph: 1
+stat.ME: 1
+cs.GT: 1
+math.NA: 1
+cs.IT: 1
+eess.IV: 1
+cs.CY: 1
+math.ST: 1
+cond-mat.mtrl-sci: 1
+cs.MA: 1
+math-ph: 1
+
+2. ALL CATEGORY TAG DISTRIBUTION
+cs.LG: 105
+cs.AI: 85
+cs.CL: 45
+cs.CV: 20
+stat.ML: 15
+cs.IR: 14
+cs.CY: 7
+math.OC: 7
+cs.SE: 6
+cs.CR: 6
+cs.DC: 6
+eess.AS: 6
+cs.SD: 5
+cs.MA: 4
+math.ST: 4
+eess.SY: 4
+cs.NI: 4
+stat.ME: 3
+math.NA: 3
+cs.RO: 3
+cs.PF: 3
+cs.HC: 3
+stat.AP: 2
+q-bio.NC: 2
+cs.NE: 2
+cs.LO: 1
+astro-ph.IM: 1
+physics.flu-dyn: 1
+physics.plasm-ph: 1
+q-bio.QM: 1
+physics.soc-ph: 1
+quant-ph: 1
+cs.GT: 1
+cs.DS: 1
+cs.IT: 1
+cs.DL: 1
+math.CO: 1
+cs.OS: 1
+eess.IV: 1
+cs.GR: 1
+cs.CE: 1
+cs.DB: 1
+cond-mat.dis-nn: 1
+eess.SP: 1
+cs.ET: 1
+cs.FL: 1
+math.RA: 1
+q-bio.BM: 1
+physics.chem-ph: 1
+math.DS: 1
+physics.data-an: 1
+cond-mat.mtrl-sci: 1
+cond-mat.soft: 1
+math-ph: 1
+astro-ph.GA: 1
+
+3. TARGET CATEGORY CHECK
+Target categories: cs.AI, cs.CL, cs.IR, cs.LG
+Papers with at least one target category: 200
+Papers without any target category: 0
+
+4. PUBLICATION DATE CHECK
+Within selected date range: 200
+Outside selected date range: 0
+Missing or invalid dates: 0
+
+5. FIRST FIVE RECORDS
+
+1. Interpreting Classical Readability Formulae as Surprisal
+   ID: 2611.01359
+   Published: 2026-10-31T23:58:01Z
+   Primary category: cs.CL
+   All categories: cs.CL
+
+2. ProofPatch: Reviewing Lean Statements and Keeping the Reviews Valid as Formalizations Evolve
+   ID: 2611.01357
+   Published: 2026-10-31T23:55:48Z
+   Primary category: cs.LO
+   All categories: cs.LO, cs.AI, cs.SE
+
+3. Learned Surrogates of Three-Dimensional Magnetohydrodynamic Turbulence
+   ID: 2611.01356
+   Published: 2026-10-31T23:54:52Z
+   Primary category: cs.LG
+   All categories: cs.LG, astro-ph.IM, physics.flu-dyn, physics.plasm-ph
+
+4. Wrong Together: Shared Bias in User Simulation
+   ID: 2611.01354
+   Published: 2026-10-31T23:48:40Z
+   Primary category: cs.CL
+   All categories: cs.CL, cs.IR
+
+5. Infinite Quantiles Inference under Local Differential Privacy
+   ID: 2611.01353
+   Published: 2026-10-31T23:48:00Z
+   Primary category: stat.ML
+   All categories: stat.ML, cs.LG
+
+=================================================================
+VALIDATION INSPECTION COMPLETED
+No candidate records have been modified.
+=================================================================
+
+--- stderr ---
+
+--- file changes vs original (isolated copy) ---
+(no files changed)

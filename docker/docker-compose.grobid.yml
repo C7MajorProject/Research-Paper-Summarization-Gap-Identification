@@ -1,0 +1,21 @@
+# GROBID service for CSM-C07 (M2-022).
+# Start: docker compose -f docker/docker-compose.grobid.yml up -d
+# Image tag pinned; verify availability on Docker Hub before first pull:
+#   docker manifest inspect grobid/grobid:0.8.1 >/dev/null && echo ok
+# Memory: GROBID full model needs ~4 GB RAM; the limit below leaves headroom on a 16 GB laptop.
+services:
+  grobid:
+    # Pin both tag and the official multi-arch RepoDigest for reproducibility.
+    # Note: the official 0.8.1 image ships grobid-*-0.8.2-SNAPSHOT jars and
+    # /api/version reports "0.8.2-SNAPSHOT" (see results/M2-022/version_evidence.md).
+    image: grobid/grobid:0.8.1@sha256:201340c63c3457ea2068271d8fd68509ed2efc5d07737c3dbf65be31cc49ff6c
+    container_name: csmc07-grobid
+    ports:
+      - "8070:8070"
+    environment:
+      JAVA_OPTS: "-Xmx2g"
+    deploy:
+      resources:
+        limits:
+          memory: 5g
+    restart: unless-stopped

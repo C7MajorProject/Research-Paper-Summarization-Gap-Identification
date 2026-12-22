@@ -1,0 +1,189 @@
+{
+  "scenario": "5_failure_isolation",
+  "generated_at": "2026-12-21T05:49:00.547427+00:00",
+  "status": "completed",
+  "pipeline": {
+    "run_id": "3b07f31004da43c9b52eef492638c754",
+    "papers": [
+      {
+        "paper_id": "p_579f7f3af5a5",
+        "title": "A Synthetic Study of Gaps in Research Summarization",
+        "provider": "parsed",
+        "arxiv_id": null,
+        "doi": null,
+        "year": null,
+        "pdf_url": null,
+        "parsed_status": {
+          "name": "pymupdf",
+          "version": "1.28.2",
+          "status": "ok",
+          "duration_ms": 48,
+          "errors": [],
+          "fallback_from": null
+        },
+        "gap_analysis_present": false,
+        "summaries_count": 0,
+        "errors": []
+      }
+    ],
+    "failures": {
+      "p_1515c00c5fa7": "CORRUPT",
+      "p_ccac6254fcd7": "PARSE_FAILED: NO_TEXT_LAYER",
+      "input:3": "NOT_FOUND",
+      "p_bc1507528c3c": "LICENCE_BLOCKED"
+    },
+    "progress": [
+      {
+        "index": 1,
+        "total": 5,
+        "paper_id": "p_579f7f3af5a5",
+        "status": "ok"
+      },
+      {
+        "index": 2,
+        "total": 5,
+        "paper_id": "p_1515c00c5fa7",
+        "status": "failed"
+      },
+      {
+        "index": 3,
+        "total": 5,
+        "paper_id": "p_ccac6254fcd7",
+        "status": "failed"
+      },
+      {
+        "index": 4,
+        "total": 5,
+        "paper_id": "input:3",
+        "status": "failed"
+      },
+      {
+        "index": 5,
+        "total": 5,
+        "paper_id": "p_bc1507528c3c",
+        "status": "failed"
+      }
+    ],
+    "run_status": "completed",
+    "success_paper_chunks": {
+      "count": 4,
+      "tokens_min": 45,
+      "tokens_max": 65,
+      "tokens_total": 228
+    },
+    "table_counts": {
+      "papers": 5,
+      "pdf_files": 2,
+      "parsed_papers": 2,
+      "analyses": 1,
+      "runs": 1,
+      "merge_events": 0,
+      "paper_links": 0,
+      "chunks": 4,
+      "embeddings": 0,
+      "chunk_embeddings": 0,
+      "stage_timings": 8
+    },
+    "timings": [
+      {
+        "paper_id": "p_579f7f3af5a5",
+        "stage": "ingest",
+        "duration_ms": 25,
+        "parser": null,
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_579f7f3af5a5",
+        "stage": "parse",
+        "duration_ms": 58,
+        "parser": "pymupdf",
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_579f7f3af5a5",
+        "stage": "chunk",
+        "duration_ms": 72,
+        "parser": "pymupdf",
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_1515c00c5fa7",
+        "stage": "ingest",
+        "duration_ms": 6,
+        "parser": null,
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_ccac6254fcd7",
+        "stage": "ingest",
+        "duration_ms": 19,
+        "parser": null,
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_ccac6254fcd7",
+        "stage": "parse",
+        "duration_ms": 9,
+        "parser": "pymupdf",
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_000000000000",
+        "stage": "ingest",
+        "duration_ms": 2,
+        "parser": null,
+        "model": null,
+        "hardware": "Windows AMD64"
+      },
+      {
+        "paper_id": "p_bc1507528c3c",
+        "stage": "ingest",
+        "duration_ms": 9,
+        "parser": null,
+        "model": null,
+        "hardware": "Windows AMD64"
+      }
+    ]
+  },
+  "api_batch": {
+    "queued_http_status": 202,
+    "run_id": "07fa3968128a4296a9f742e5fc5cb7af",
+    "status": "completed",
+    "failures": {
+      "p_ffffffffffff": "PAPER_NOT_FOUND"
+    },
+    "papers": [
+      {
+        "paper_id": "p_579f7f3af5a5",
+        "title": "A Synthetic Study of Gaps in Research Summarization",
+        "provider": "parsed",
+        "arxiv_id": null,
+        "doi": null,
+        "year": null,
+        "pdf_url": null,
+        "parsed_status": {
+          "name": "pymupdf",
+          "version": "1.28.2",
+          "status": "ok",
+          "duration_ms": 58,
+          "errors": [],
+          "fallback_from": null
+        },
+        "gap_analysis_present": false,
+        "summaries_count": 0,
+        "errors": []
+      }
+    ],
+    "persisted_run_status": "completed"
+  },
+  "notes": [
+    "One valid synthetic PDF succeeds while corrupt, blank, missing-path and licence-blocked inputs fail without aborting the batch.",
+    "Missing input paths use stable 'input:<index>' failure keys; the licence-blocked record keeps its paper_id."
+  ]
+}

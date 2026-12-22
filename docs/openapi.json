@@ -1,0 +1,1816 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "CSM-C07 M2 API",
+    "description": "M2 PDF parsing, storage, chunking/embedding, related-paper retrieval and batch pipeline endpoints. Optional M2-060/M2-061 analysis and M3 summarizers are not implemented and report structured 501 errors.",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/papers/upload": {
+      "post": {
+        "tags": [
+          "papers"
+        ],
+        "summary": "Upload Papers",
+        "description": "Validate and store one or more uploaded PDFs; per-file errors stay in the list.",
+        "operationId": "upload_papers_papers_upload_post",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_upload_papers_papers_upload_post"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/IngestResult"
+                  },
+                  "type": "array",
+                  "title": "Response Upload Papers Papers Upload Post"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/papers/fetch-pdf": {
+      "post": {
+        "tags": [
+          "papers"
+        ],
+        "summary": "Fetch Paper Pdf",
+        "description": "Fetch an open-access PDF for a known paper, respecting the licence guard.",
+        "operationId": "fetch_paper_pdf_papers_fetch_pdf_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/FetchPdfRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IngestResult"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/papers/{paper_id}/parse": {
+      "post": {
+        "tags": [
+          "papers"
+        ],
+        "summary": "Parse Paper",
+        "description": "Parse a stored PDF using the router (auto/grobid/pymupdf) and persist it.",
+        "operationId": "parse_paper_papers__paper_id__parse_post",
+        "parameters": [
+          {
+            "name": "paper_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Paper Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "anyOf": [
+                  {
+                    "$ref": "#/components/schemas/ParseRequest"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Body"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ParsedPaper"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/papers/{paper_id}/links": {
+      "get": {
+        "tags": [
+          "papers"
+        ],
+        "summary": "Get Paper Links",
+        "description": "Return persisted related-paper links for a paper.",
+        "operationId": "get_paper_links_papers__paper_id__links_get",
+        "parameters": [
+          {
+            "name": "paper_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Paper Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PaperLinks"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/papers/{paper_id}/analyze": {
+      "post": {
+        "tags": [
+          "papers"
+        ],
+        "summary": "Analyze Paper",
+        "description": "Return persisted parse/status analysis; gap/summary engines are optional/not built.\n\nThe optional M2-060/M2-061 gap-engine bridge and M3 summarizers are not\nimplemented.  No gaps or summaries are fabricated: requesting summaries or\nconfiguring the gap engine without a bridge produces a structured 501.",
+        "operationId": "analyze_paper_papers__paper_id__analyze_post",
+        "parameters": [
+          {
+            "name": "paper_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Paper Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "anyOf": [
+                  {
+                    "$ref": "#/components/schemas/AnalyzeRequest"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Body"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PaperAnalysis"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/search": {
+      "post": {
+        "tags": [
+          "search"
+        ],
+        "summary": "Search Papers",
+        "description": "Search Semantic Scholar, deduplicate records deterministically and persist them.",
+        "operationId": "search_papers_search_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SearchRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SearchResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/batch": {
+      "post": {
+        "tags": [
+          "batch"
+        ],
+        "summary": "Start Batch",
+        "description": "Queue a batch; per-paper failures are reported inside the run result.",
+        "operationId": "start_batch_batch_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BatchRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BatchAccepted"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/batch/{run_id}": {
+      "get": {
+        "tags": [
+          "batch"
+        ],
+        "summary": "Get Batch",
+        "description": "Return run status plus the serialized BatchResult once finished.",
+        "operationId": "get_batch_batch__run_id__get",
+        "parameters": [
+          {
+            "name": "run_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Run Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/batch/{run_id}/export": {
+      "get": {
+        "tags": [
+          "batch"
+        ],
+        "summary": "Export Batch",
+        "description": "Export a finished batch as JSON or Markdown.",
+        "operationId": "export_batch_batch__run_id__export_get",
+        "parameters": [
+          {
+            "name": "run_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Run Id"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "default": "json",
+              "title": "Format"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v0/analyze": {
+      "post": {
+        "tags": [
+          "legacy"
+        ],
+        "summary": "Legacy Analyze",
+        "description": "Validate a single PDF upload, then report the missing legacy bridge honestly.",
+        "operationId": "legacy_analyze_api_v0_analyze_post",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_legacy_analyze_api_v0_analyze_post"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/health": {
+      "get": {
+        "tags": [
+          "health"
+        ],
+        "summary": "Health",
+        "description": "Report API health, GROBID reachability and lazy-loaded embedding models.",
+        "operationId": "health_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "title": "Response Health Health Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AnalyzeRequest": {
+        "properties": {
+          "summarizers": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Summarizers"
+          }
+        },
+        "type": "object",
+        "title": "AnalyzeRequest"
+      },
+      "Author": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "affiliation": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Affiliation"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "title": "Author"
+      },
+      "BatchAccepted": {
+        "properties": {
+          "run_id": {
+            "type": "string",
+            "title": "Run Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "run_id"
+        ],
+        "title": "BatchAccepted"
+      },
+      "BatchRequest": {
+        "properties": {
+          "paper_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "maxItems": 200,
+            "minItems": 1,
+            "title": "Paper Ids"
+          },
+          "options": {
+            "type": "object",
+            "title": "Options"
+          }
+        },
+        "type": "object",
+        "required": [
+          "paper_ids"
+        ],
+        "title": "BatchRequest"
+      },
+      "Body_legacy_analyze_api_v0_analyze_post": {
+        "properties": {
+          "file": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "binary"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "File"
+          }
+        },
+        "type": "object",
+        "title": "Body_legacy_analyze_api_v0_analyze_post"
+      },
+      "Body_upload_papers_papers_upload_post": {
+        "properties": {
+          "files": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string",
+                  "format": "binary"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Files"
+          }
+        },
+        "type": "object",
+        "title": "Body_upload_papers_papers_upload_post"
+      },
+      "Box": {
+        "properties": {
+          "page": {
+            "type": "integer",
+            "title": "Page"
+          },
+          "x": {
+            "type": "number",
+            "title": "X"
+          },
+          "y": {
+            "type": "number",
+            "title": "Y"
+          },
+          "w": {
+            "type": "number",
+            "title": "W"
+          },
+          "h": {
+            "type": "number",
+            "title": "H"
+          }
+        },
+        "type": "object",
+        "required": [
+          "page",
+          "x",
+          "y",
+          "w",
+          "h"
+        ],
+        "title": "Box"
+      },
+      "CitationContext": {
+        "properties": {
+          "marker": {
+            "type": "string",
+            "title": "Marker"
+          },
+          "ref_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ref Id"
+          },
+          "sentence": {
+            "type": "string",
+            "title": "Sentence"
+          }
+        },
+        "type": "object",
+        "required": [
+          "marker",
+          "sentence"
+        ],
+        "title": "CitationContext"
+      },
+      "Evidence": {
+        "properties": {
+          "paper_id": {
+            "type": "string",
+            "pattern": "^p_[0-9a-f]{12}$",
+            "title": "Paper Id"
+          },
+          "section_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Section Id"
+          },
+          "heading_norm": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Heading Norm"
+          },
+          "page": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Page"
+          },
+          "para_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Para Id"
+          },
+          "sentence": {
+            "type": "string",
+            "title": "Sentence"
+          }
+        },
+        "type": "object",
+        "required": [
+          "paper_id",
+          "sentence"
+        ],
+        "title": "Evidence"
+      },
+      "ExtractedStatement": {
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "contribution",
+              "methodology",
+              "limitation",
+              "future_work"
+            ],
+            "title": "Kind"
+          },
+          "evidence": {
+            "$ref": "#/components/schemas/Evidence"
+          },
+          "similarity_score": {
+            "type": "number",
+            "title": "Similarity Score"
+          }
+        },
+        "type": "object",
+        "required": [
+          "kind",
+          "evidence",
+          "similarity_score"
+        ],
+        "title": "ExtractedStatement"
+      },
+      "FetchPdfRequest": {
+        "properties": {
+          "paper_id": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Paper Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "paper_id"
+        ],
+        "title": "FetchPdfRequest"
+      },
+      "GapAnalysis": {
+        "properties": {
+          "paper_id": {
+            "type": "string",
+            "pattern": "^p_[0-9a-f]{12}$",
+            "title": "Paper Id"
+          },
+          "contributions": {
+            "items": {
+              "$ref": "#/components/schemas/ExtractedStatement"
+            },
+            "type": "array",
+            "title": "Contributions"
+          },
+          "methodology": {
+            "items": {
+              "$ref": "#/components/schemas/ExtractedStatement"
+            },
+            "type": "array",
+            "title": "Methodology"
+          },
+          "limitations": {
+            "items": {
+              "$ref": "#/components/schemas/ExtractedStatement"
+            },
+            "type": "array",
+            "title": "Limitations"
+          },
+          "future_work": {
+            "items": {
+              "$ref": "#/components/schemas/ExtractedStatement"
+            },
+            "type": "array",
+            "title": "Future Work"
+          },
+          "identified_gaps": {
+            "items": {
+              "$ref": "#/components/schemas/GapItem"
+            },
+            "type": "array",
+            "title": "Identified Gaps"
+          },
+          "engine_version": {
+            "type": "string",
+            "title": "Engine Version",
+            "default": "0.1"
+          },
+          "embedding_model": {
+            "type": "string",
+            "title": "Embedding Model",
+            "default": "all-MiniLM-L6-v2"
+          },
+          "schema_version": {
+            "type": "string",
+            "title": "Schema Version",
+            "default": "1"
+          }
+        },
+        "type": "object",
+        "required": [
+          "paper_id"
+        ],
+        "title": "GapAnalysis"
+      },
+      "GapItem": {
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": [
+              "Methodological Gap",
+              "Dataset Gap",
+              "Evaluation Gap",
+              "Application Gap",
+              "Future Scope Gap"
+            ],
+            "title": "Category"
+          },
+          "statement": {
+            "type": "string",
+            "title": "Statement"
+          },
+          "evidence": {
+            "$ref": "#/components/schemas/Evidence"
+          },
+          "similarity_score": {
+            "type": "number",
+            "title": "Similarity Score"
+          },
+          "recommendation": {
+            "type": "string",
+            "title": "Recommendation"
+          },
+          "below_threshold": {
+            "type": "boolean",
+            "title": "Below Threshold",
+            "default": false
+          }
+        },
+        "type": "object",
+        "required": [
+          "category",
+          "statement",
+          "evidence",
+          "similarity_score",
+          "recommendation"
+        ],
+        "title": "GapItem"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "IngestResult": {
+        "properties": {
+          "paper_id": {
+            "type": "string",
+            "pattern": "^p_[0-9a-f]{12}$",
+            "title": "Paper Id"
+          },
+          "sha256": {
+            "type": "string",
+            "title": "Sha256"
+          },
+          "path": {
+            "type": "string",
+            "title": "Path"
+          },
+          "size_bytes": {
+            "type": "integer",
+            "title": "Size Bytes"
+          },
+          "page_count": {
+            "type": "integer",
+            "title": "Page Count"
+          },
+          "ok": {
+            "type": "boolean",
+            "title": "Ok"
+          },
+          "error": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Error"
+          },
+          "schema_version": {
+            "type": "string",
+            "title": "Schema Version",
+            "default": "1"
+          }
+        },
+        "type": "object",
+        "required": [
+          "paper_id",
+          "sha256",
+          "path",
+          "size_bytes",
+          "page_count",
+          "ok"
+        ],
+        "title": "IngestResult"
+      },
+      "LinkedPaper": {
+        "properties": {
+          "record": {
+            "$ref": "#/components/schemas/PaperRecord"
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "s2",
+              "parsed",
+              "both"
+            ],
+            "title": "Source"
+          },
+          "parsed_ref_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Parsed Ref Id"
+          },
+          "is_influential": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Is Influential"
+          },
+          "contexts": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Contexts"
+          }
+        },
+        "type": "object",
+        "required": [
+          "record",
+          "source"
+        ],
+        "title": "LinkedPaper"
+      },
+      "PaperAnalysis": {
+        "properties": {
+          "paper": {
+            "$ref": "#/components/schemas/PaperRecord"
+          },
+          "parsed_status": {
+            "$ref": "#/components/schemas/ParserInfo"
+          },
+          "gap_analysis": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/GapAnalysis"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "summaries": {
+            "items": {
+              "$ref": "#/components/schemas/Summary"
+            },
+            "type": "array",
+            "title": "Summaries"
+          },
+          "errors": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Errors"
+          },
+          "schema_version": {
+            "type": "string",
+            "title": "Schema Version",
+            "default": "1"
+          }
+        },
+        "type": "object",
+        "required": [
+          "paper",
+          "parsed_status"
+        ],
+        "title": "PaperAnalysis"
+      },
+      "PaperLinks": {
+        "properties": {
+          "paper_id": {
+            "type": "string",
+            "pattern": "^p_[0-9a-f]{12}$",
+            "title": "Paper Id"
+          },
+          "s2_paper_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "S2 Paper Id"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "OK",
+              "UNRESOLVED",
+              "ERROR"
+            ],
+            "title": "Status"
+          },
+          "matched_by": {
+            "type": "string",
+            "enum": [
+              "doi",
+              "arxiv",
+              "title",
+              "none"
+            ],
+            "title": "Matched By",
+            "default": "none"
+          },
+          "references": {
+            "items": {
+              "$ref": "#/components/schemas/LinkedPaper"
+            },
+            "type": "array",
+            "title": "References"
+          },
+          "citations": {
+            "items": {
+              "$ref": "#/components/schemas/LinkedPaper"
+            },
+            "type": "array",
+            "title": "Citations"
+          },
+          "n_parsed_refs": {
+            "type": "integer",
+            "title": "N Parsed Refs",
+            "default": 0
+          },
+          "n_matched_refs": {
+            "type": "integer",
+            "title": "N Matched Refs",
+            "default": 0
+          },
+          "retrieved_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Retrieved At"
+          },
+          "truncated": {
+            "type": "boolean",
+            "title": "Truncated",
+            "default": false
+          },
+          "errors": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Errors"
+          },
+          "schema_version": {
+            "type": "string",
+            "title": "Schema Version",
+            "default": "1"
+          }
+        },
+        "type": "object",
+        "required": [
+          "paper_id",
+          "status",
+          "retrieved_at"
+        ],
+        "title": "PaperLinks"
+      },
+      "PaperRecord": {
+        "properties": {
+          "paper_id": {
+            "type": "string",
+            "pattern": "^p_[0-9a-f]{12}$",
+            "title": "Paper Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "authors": {
+            "items": {
+              "$ref": "#/components/schemas/Author"
+            },
+            "type": "array",
+            "title": "Authors"
+          },
+          "abstract": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Abstract"
+          },
+          "year": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Year"
+          },
+          "venue": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Venue"
+          },
+          "doi": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Doi"
+          },
+          "arxiv_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Arxiv Id"
+          },
+          "s2_paper_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "S2 Paper Id"
+          },
+          "url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Url"
+          },
+          "pdf_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pdf Url"
+          },
+          "citation_count": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Citation Count"
+          },
+          "provider": {
+            "type": "string",
+            "title": "Provider"
+          },
+          "retrieved_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Retrieved At"
+          },
+          "merged_from": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Merged From"
+          },
+          "publication_date": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Publication Date"
+          },
+          "schema_version": {
+            "type": "string",
+            "title": "Schema Version",
+            "default": "1"
+          }
+        },
+        "type": "object",
+        "required": [
+          "paper_id",
+          "title",
+          "provider",
+          "retrieved_at"
+        ],
+        "title": "PaperRecord"
+      },
+      "Paragraph": {
+        "properties": {
+          "para_id": {
+            "type": "string",
+            "title": "Para Id"
+          },
+          "page": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Page"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "citation_markers": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Citation Markers"
+          },
+          "coords": {
+            "items": {
+              "$ref": "#/components/schemas/Box"
+            },
+            "type": "array",
+            "title": "Coords"
+          },
+          "char_start": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Char Start"
+          },
+          "char_end": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Char End"
+          },
+          "citation_contexts": {
+            "items": {
+              "$ref": "#/components/schemas/CitationContext"
+            },
+            "type": "array",
+            "title": "Citation Contexts"
+          }
+        },
+        "type": "object",
+        "required": [
+          "para_id",
+          "text"
+        ],
+        "title": "Paragraph"
+      },
+      "ParseRequest": {
+        "properties": {
+          "parser": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "grobid",
+              "pymupdf"
+            ],
+            "title": "Parser",
+            "default": "auto"
+          },
+          "force": {
+            "type": "boolean",
+            "title": "Force",
+            "default": false
+          }
+        },
+        "type": "object",
+        "title": "ParseRequest"
+      },
+      "ParsedPaper": {
+        "properties": {
+          "paper_id": {
+            "type": "string",
+            "pattern": "^p_[0-9a-f]{12}$",
+            "title": "Paper Id"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/PaperRecord"
+          },
+          "sections": {
+            "items": {
+              "$ref": "#/components/schemas/Section"
+            },
+            "type": "array",
+            "title": "Sections"
+          },
+          "references": {
+            "items": {
+              "$ref": "#/components/schemas/Reference"
+            },
+            "type": "array",
+            "title": "References"
+          },
+          "full_text": {
+            "type": "string",
+            "title": "Full Text",
+            "default": ""
+          },
+          "parser": {
+            "$ref": "#/components/schemas/ParserInfo"
+          },
+          "pdf_path": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pdf Path"
+          },
+          "schema_version": {
+            "type": "string",
+            "title": "Schema Version",
+            "default": "1"
+          }
+        },
+        "type": "object",
+        "required": [
+          "paper_id",
+          "metadata",
+          "parser"
+        ],
+        "title": "ParsedPaper"
+      },
+      "ParserInfo": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "version": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Version"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "ok",
+              "fallback",
+              "failed"
+            ],
+            "title": "Status",
+            "default": "ok"
+          },
+          "duration_ms": {
+            "type": "integer",
+            "title": "Duration Ms",
+            "default": 0
+          },
+          "errors": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Errors"
+          },
+          "fallback_from": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fallback From"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "title": "ParserInfo"
+      },
+      "Reference": {
+        "properties": {
+          "ref_id": {
+            "type": "string",
+            "title": "Ref Id"
+          },
+          "raw": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Raw"
+          },
+          "title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Title"
+          },
+          "authors": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Authors"
+          },
+          "year": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Year"
+          },
+          "venue": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Venue"
+          },
+          "doi": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Doi"
+          }
+        },
+        "type": "object",
+        "required": [
+          "ref_id"
+        ],
+        "title": "Reference"
+      },
+      "SearchRequest": {
+        "properties": {
+          "query": {
+            "type": "string",
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Query"
+          },
+          "limit": {
+            "type": "integer",
+            "maximum": 50.0,
+            "minimum": 1.0,
+            "title": "Limit",
+            "default": 10
+          },
+          "year_min": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 2200.0,
+                "minimum": 1800.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Year Min"
+          },
+          "year_max": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 2200.0,
+                "minimum": 1800.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Year Max"
+          }
+        },
+        "type": "object",
+        "required": [
+          "query"
+        ],
+        "title": "SearchRequest"
+      },
+      "SearchResponse": {
+        "properties": {
+          "results": {
+            "items": {
+              "$ref": "#/components/schemas/PaperRecord"
+            },
+            "type": "array",
+            "title": "Results"
+          },
+          "errors": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "SearchResponse"
+      },
+      "Section": {
+        "properties": {
+          "section_id": {
+            "type": "string",
+            "title": "Section Id"
+          },
+          "heading": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Heading"
+          },
+          "heading_norm": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Heading Norm"
+          },
+          "page_start": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Page Start"
+          },
+          "page_end": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Page End"
+          },
+          "paragraphs": {
+            "items": {
+              "$ref": "#/components/schemas/Paragraph"
+            },
+            "type": "array",
+            "title": "Paragraphs"
+          }
+        },
+        "type": "object",
+        "required": [
+          "section_id"
+        ],
+        "title": "Section"
+      },
+      "Summary": {
+        "properties": {
+          "paper_id": {
+            "type": "string",
+            "pattern": "^p_[0-9a-f]{12}$",
+            "title": "Paper Id"
+          },
+          "model": {
+            "type": "string",
+            "enum": [
+              "t5",
+              "bart",
+              "pegasus",
+              "led",
+              "longt5",
+              "ollama"
+            ],
+            "title": "Model"
+          },
+          "checkpoint": {
+            "type": "string",
+            "title": "Checkpoint"
+          },
+          "strategy": {
+            "type": "string",
+            "enum": [
+              "truncate",
+              "chunk_hier",
+              "sectionwise"
+            ],
+            "title": "Strategy"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "per_section": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "title": "Per Section"
+          },
+          "duration_ms": {
+            "type": "integer",
+            "title": "Duration Ms",
+            "default": 0
+          },
+          "schema_version": {
+            "type": "string",
+            "title": "Schema Version",
+            "default": "1"
+          }
+        },
+        "type": "object",
+        "required": [
+          "paper_id",
+          "model",
+          "checkpoint",
+          "strategy",
+          "text"
+        ],
+        "title": "Summary"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

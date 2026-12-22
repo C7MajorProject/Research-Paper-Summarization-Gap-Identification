@@ -1,0 +1,420 @@
+{
+  "captured_at_utc": "2026-12-20T14:35:37.381822+00:00",
+  "cases": {
+    "auto_grobid_down": {
+      "n_papers": 26,
+      "n_ok_or_fallback": 26,
+      "fallback_count": 26,
+      "fallback_frequency": 1.0,
+      "statuses": {
+        "fallback": 26
+      },
+      "schema_valid_count": 26,
+      "median_ms": 5975.36,
+      "p95_ms": 11552.71
+    },
+    "forced_grobid_down": {
+      "all_failed_objects": true,
+      "no_fallback": true,
+      "rows": [
+        {
+          "file": "2601.04377.pdf",
+          "status": "failed",
+          "parser": "grobid",
+          "errors": [
+            "GROBID timeout after 2.0s: timed out"
+          ],
+          "duration_ms": 4713.93
+        },
+        {
+          "file": "2601.07939.pdf",
+          "status": "failed",
+          "parser": "grobid",
+          "errors": [
+            "GROBID timeout after 2.0s: timed out"
+          ],
+          "duration_ms": 4282.51
+        },
+        {
+          "file": "2602.08709.pdf",
+          "status": "failed",
+          "parser": "grobid",
+          "errors": [
+            "GROBID timeout after 2.0s: timed out"
+          ],
+          "duration_ms": 4485.7
+        }
+      ]
+    },
+    "forced_pymupdf_cache": {
+      "first_status": "ok",
+      "second_status": "ok",
+      "first_ms": 5576.69,
+      "second_ms_cached": 531.69,
+      "force_ms": 5364.02,
+      "cache_file_exists": true,
+      "same_sections": true,
+      "cache_speedup_x": 10.5,
+      "force_bypass_ran": true
+    },
+    "auto_reuses_cached_fallback": {
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "ms": 4449.7,
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ]
+    },
+    "error_edges": {
+      "unknown_prefer_status": "failed",
+      "unknown_prefer_errors": [
+        "UNKNOWN_PREFER: bogus"
+      ],
+      "missing_pdf_status": "failed",
+      "missing_pdf_errors": [
+        "PDF_NOT_READABLE: [Errno 2] No such file or directory: 'C:\\\\Users\\\\devir\\\\AppData\\\\Local\\\\Temp\\\\csmc07_val_router_eykcuepk\\\\missing.pdf'"
+      ]
+    }
+  },
+  "auto_down": [
+    {
+      "file": "2601.04377.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 5748.84,
+      "n_sections": 253,
+      "n_references": 3,
+      "schema_valid": true
+    },
+    {
+      "file": "2601.07939.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 6313.13,
+      "n_sections": 74,
+      "n_references": 6,
+      "schema_valid": true
+    },
+    {
+      "file": "2602.08709.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 4471.69,
+      "n_sections": 127,
+      "n_references": 2,
+      "schema_valid": true
+    },
+    {
+      "file": "2603.23849.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 5983.05,
+      "n_sections": 452,
+      "n_references": 4,
+      "schema_valid": true
+    },
+    {
+      "file": "2604.01452.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 4755.73,
+      "n_sections": 91,
+      "n_references": 2,
+      "schema_valid": true
+    },
+    {
+      "file": "2604.03583.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 4311.32,
+      "n_sections": 145,
+      "n_references": 3,
+      "schema_valid": true
+    },
+    {
+      "file": "2604.22861.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 11552.71,
+      "n_sections": 596,
+      "n_references": 2,
+      "schema_valid": true
+    },
+    {
+      "file": "2605.05546.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 4513.38,
+      "n_sections": 111,
+      "n_references": 4,
+      "schema_valid": true
+    },
+    {
+      "file": "2606.05436.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 4597.14,
+      "n_sections": 161,
+      "n_references": 18,
+      "schema_valid": true
+    },
+    {
+      "file": "2606.05494.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 5967.68,
+      "n_sections": 65,
+      "n_references": 1,
+      "schema_valid": true
+    },
+    {
+      "file": "2606.10921.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 4902.58,
+      "n_sections": 313,
+      "n_references": 2,
+      "schema_valid": true
+    },
+    {
+      "file": "2606.18381.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 7070.76,
+      "n_sections": 320,
+      "n_references": 1,
+      "schema_valid": true
+    },
+    {
+      "file": "2607.15829.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 5791.96,
+      "n_sections": 96,
+      "n_references": 2,
+      "schema_valid": true
+    },
+    {
+      "file": "2608.07250.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 4832.36,
+      "n_sections": 329,
+      "n_references": 76,
+      "schema_valid": true
+    },
+    {
+      "file": "2608.10047.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 6313.89,
+      "n_sections": 526,
+      "n_references": 2,
+      "schema_valid": true
+    },
+    {
+      "file": "2608.11973.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 4272.71,
+      "n_sections": 118,
+      "n_references": 2,
+      "schema_valid": true
+    },
+    {
+      "file": "2608.14055.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 5572.9,
+      "n_sections": 74,
+      "n_references": 6,
+      "schema_valid": true
+    },
+    {
+      "file": "2608.14626.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 7047.05,
+      "n_sections": 138,
+      "n_references": 1,
+      "schema_valid": true
+    },
+    {
+      "file": "2608.26145.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 4270.26,
+      "n_sections": 85,
+      "n_references": 1,
+      "schema_valid": true
+    },
+    {
+      "file": "2608.26150.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 6025.86,
+      "n_sections": 46,
+      "n_references": 2,
+      "schema_valid": true
+    },
+    {
+      "file": "2609.05505.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 8033.39,
+      "n_sections": 80,
+      "n_references": 43,
+      "schema_valid": true
+    },
+    {
+      "file": "2609.17291.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 8195.14,
+      "n_sections": 87,
+      "n_references": 2,
+      "schema_valid": true
+    },
+    {
+      "file": "2609.19601.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 34785.83,
+      "n_sections": 144,
+      "n_references": 2,
+      "schema_valid": true
+    },
+    {
+      "file": "2609.22248.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 8328.43,
+      "n_sections": 227,
+      "n_references": 4,
+      "schema_valid": true
+    },
+    {
+      "file": "2610.09529.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 6418.48,
+      "n_sections": 289,
+      "n_references": 3,
+      "schema_valid": true
+    },
+    {
+      "file": "2610.38267.pdf",
+      "status": "fallback",
+      "parser": "pymupdf",
+      "fallback_from": "grobid",
+      "errors": [
+        "GROBID timeout after 2.0s: timed out"
+      ],
+      "duration_ms": 17580.87,
+      "n_sections": 84,
+      "n_references": 31,
+      "schema_valid": true
+    }
+  ]
+}

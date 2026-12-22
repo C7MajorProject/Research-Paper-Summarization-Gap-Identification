@@ -1,0 +1,653 @@
+{
+  "task": "M1-009",
+  "generated_utc": "2026-12-21T18:50:31.899633+00:00",
+  "passed": true,
+  "errors": [],
+  "checks": [
+    {
+      "name": "required_files_exist",
+      "passed": true,
+      "detail": {
+        "missing": []
+      }
+    },
+    {
+      "name": "cutoff_recomputed_from_base_plus_margin",
+      "passed": true,
+      "detail": {
+        "base": "2026-10-28T04:34:32Z",
+        "cutoff_timestamp_utc": "2026-10-30T04:34:32Z",
+        "cutoff_date": "2026-10-30",
+        "safety_margin_hours": 48
+      }
+    },
+    {
+      "name": "cutoff_source_config_hash_matches",
+      "passed": true,
+      "detail": {
+        "sha256": "dc25ee0a424ff5955810d27f68b907c77668321c76b3079fd4feff9cfd8204eb"
+      }
+    },
+    {
+      "name": "all_six_models_listed_and_cutoff_status_recorded",
+      "passed": true,
+      "detail": {
+        "models": [
+          "bart",
+          "led",
+          "longt5",
+          "ollama_local_llm",
+          "pegasus",
+          "t5"
+        ],
+        "documented": [
+          "t5",
+          "bart",
+          "pegasus",
+          "led",
+          "longt5"
+        ],
+        "pending": [
+          "ollama_local_llm"
+        ]
+      }
+    },
+    {
+      "name": "documented_model_sources_live_arxiv_snapshot_ok",
+      "passed": true,
+      "detail": {
+        "arxiv_request": {
+          "request_url": "https://export.arxiv.org/api/query?id_list=1910.10683%2C1910.13461%2C1912.08777%2C2004.05150%2C2112.07916&max_results=20",
+          "http_status": 200,
+          "response_bytes": 11905,
+          "response_sha256": "3da786839e69915835557f99f7d8ed3c96980b1a54889a595b5bf433ffbe5513",
+          "entries_returned": 5,
+          "missing_ids": []
+        }
+      }
+    },
+    {
+      "name": "model_card_metadata_fetched",
+      "passed": true,
+      "detail": {
+        "cards": [
+          {
+            "model": "t5",
+            "repo": "google-t5/t5-base",
+            "ok": true,
+            "explicit_cutoff_mentions": []
+          },
+          {
+            "model": "bart",
+            "repo": "facebook/bart-base",
+            "ok": true,
+            "explicit_cutoff_mentions": []
+          },
+          {
+            "model": "pegasus",
+            "repo": "google/pegasus-large",
+            "ok": true,
+            "explicit_cutoff_mentions": []
+          },
+          {
+            "model": "pegasus",
+            "repo": "google/pegasus-arxiv",
+            "ok": true,
+            "explicit_cutoff_mentions": []
+          },
+          {
+            "model": "led",
+            "repo": "allenai/led-base-16384",
+            "ok": true,
+            "explicit_cutoff_mentions": []
+          },
+          {
+            "model": "longt5",
+            "repo": "google/long-t5-tglobal-base",
+            "ok": true,
+            "explicit_cutoff_mentions": []
+          }
+        ]
+      }
+    },
+    {
+      "name": "model_t5_cutoff_is_proxy_not_stated_cutoff",
+      "passed": true,
+      "detail": {
+        "cutoff_status": "PROXY",
+        "cutoff_used_utc": "2019-10-23T17:37:36Z"
+      }
+    },
+    {
+      "name": "model_bart_cutoff_is_proxy_not_stated_cutoff",
+      "passed": true,
+      "detail": {
+        "cutoff_status": "PROXY",
+        "cutoff_used_utc": "2019-10-29T18:01:00Z"
+      }
+    },
+    {
+      "name": "model_pegasus_cutoff_is_proxy_not_stated_cutoff",
+      "passed": true,
+      "detail": {
+        "cutoff_status": "PROXY",
+        "cutoff_used_utc": "2019-12-18T18:16:20Z"
+      }
+    },
+    {
+      "name": "model_led_cutoff_is_proxy_not_stated_cutoff",
+      "passed": true,
+      "detail": {
+        "cutoff_status": "PROXY",
+        "cutoff_used_utc": "2020-04-10T17:54:09Z"
+      }
+    },
+    {
+      "name": "model_longt5_cutoff_is_proxy_not_stated_cutoff",
+      "passed": true,
+      "detail": {
+        "cutoff_status": "PROXY",
+        "cutoff_used_utc": "2021-12-15T06:35:29Z"
+      }
+    },
+    {
+      "name": "ollama_cutoff_pending_external_not_fabricated",
+      "passed": true,
+      "detail": {
+        "ollama": {
+          "id": "ollama_local_llm",
+          "label": "Local Ollama LLM (M3-110)",
+          "cutoff_status": "PENDING-EXTERNAL",
+          "cutoff_basis": "ollama_model_card_stated_cutoff",
+          "cutoff_used_utc": null,
+          "cutoff_source_url": null,
+          "source_paper_arxiv_id": null,
+          "source_paper_versioned_id": null,
+          "source_paper_title": null,
+          "source_paper_published_utc": null,
+          "source_paper_updated_utc": null,
+          "source_paper_abs_url": null,
+          "source_paper_versioned_abs_url": null,
+          "checkpoint_metadata": [],
+          "note": "The Ollama model tag is not selected yet (Q-07). No card-stated knowledge/pretraining cutoff can be recorded until a human/team chooses the tag and verifies its model card; any selected LLM whose stated cutoff is later than the computed M1-009 cutoff requires recomputation and re-collection of the recent test set before M3-112 claims.",
+          "blocker": "The Ollama model tag is not selected yet (Q-07). No card-stated knowledge/pretraining cutoff can be recorded until a human/team chooses the tag and verifies its model card; any selected LLM whose stated cutoff is later than the computed M1-009 cutoff requires recomputation and re-collection of the recent test set before M3-112 claims."
+        },
+        "valid_for_all_evaluated_models": false
+      }
+    },
+    {
+      "name": "training_dataset_latest_publication_recorded",
+      "passed": true,
+      "detail": {
+        "datasets": {
+          "own_corpus": {
+            "latest_published_utc": "2026-10-28T04:34:32Z",
+            "latest_record_arxiv_id": "2610.38267",
+            "row_count": 26
+          },
+          "m1_004_shortlist_pool": {
+            "latest_published_utc": "2026-10-28T04:34:32Z",
+            "latest_record_arxiv_id": "2610.38267",
+            "row_count": 30
+          }
+        }
+      }
+    },
+    {
+      "name": "source_paper_cutoff_earliest_bound_dates_ordered",
+      "passed": true,
+      "detail": {
+        "max_model_cutoff": "2021-12-15T06:35:29Z",
+        "latest_dataset": "2026-10-28T04:34:32Z"
+      }
+    },
+    {
+      "name": "candidate_snapshot_dedup_and_queries",
+      "passed": true,
+      "detail": {
+        "unique_candidates": 765,
+        "combined_rows_before_dedupe": 920,
+        "collapsed_version_rows_total": 155,
+        "revised_version_candidates": 62,
+        "query_names": [
+          "evaluation_and_benchmarking",
+          "limitations_and_gaps",
+          "retrieval_and_multi_document",
+          "scientific_literature",
+          "summarization",
+          "transformers_and_language_models"
+        ],
+        "failed_queries": []
+      }
+    },
+    {
+      "name": "candidate_legacy_refresh_complete",
+      "passed": true,
+      "detail": {
+        "row_count": 200,
+        "unique_base_ids": 200,
+        "fresh_api_entries": 200,
+        "legacy_snapshot_fallbacks": []
+      }
+    },
+    {
+      "name": "candidate_snapshot_all_dates_after_cutoff",
+      "passed": true,
+      "detail": {
+        "min": "2026-10-31T06:08:22Z",
+        "max": "2026-12-17T18:59:58Z"
+      }
+    },
+    {
+      "name": "prefilter_and_screening_counts_consistent",
+      "passed": true,
+      "detail": {
+        "prefilter_counts": {
+          "category_not_allowed": 210,
+          "passed_prefilter": 231,
+          "relevance_screening_failed": 324
+        },
+        "checked_entries": 131,
+        "accepted_entries": 50,
+        "rejected_counts": {
+          "licence_restricted": 68,
+          "reference_8gram_overlap": 13
+        },
+        "not_checked": 100
+      }
+    },
+    {
+      "name": "checked_candidates_unique_and_prefiltered",
+      "passed": true,
+      "detail": {
+        "first_checked": [
+          "2611.37284",
+          "2612.11426",
+          "2612.21019"
+        ],
+        "last_checked": [
+          "2611.00737",
+          "2611.00755",
+          "2611.01065"
+        ]
+      }
+    },
+    {
+      "name": "accepted_entry_selection_ranks_align_with_csv",
+      "passed": true,
+      "detail": {
+        "accepted_ids_first_last": [
+          [
+            "2612.11426",
+            "2612.21019"
+          ],
+          [
+            "2611.00737",
+            "2611.01065"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "csv_canonical_columns",
+      "passed": true,
+      "detail": {
+        "fields": [
+          "arxiv_id",
+          "doi",
+          "title",
+          "submitted_date",
+          "category",
+          "licence_status",
+          "pdf_sha256",
+          "has_abstract",
+          "n_pages",
+          "versioned_id",
+          "licence_found",
+          "licence_evidence_url",
+          "source_url",
+          "pdf_url",
+          "pdf_local_path",
+          "text_chars",
+          "abstract_chars",
+          "relevance_score",
+          "matched_groups",
+          "matched_keywords",
+          "doi_source",
+          "split",
+          "selection_rank"
+        ]
+      }
+    },
+    {
+      "name": "csv_minimum_and_target_met",
+      "passed": true,
+      "detail": {
+        "papers": 50,
+        "minimum": 30,
+        "target": 50
+      }
+    },
+    {
+      "name": "validate_recent_rows_policy_passes",
+      "passed": true,
+      "detail": {
+        "error": null
+      }
+    },
+    {
+      "name": "no_duplicate_arxiv_id_title_or_doi_in_csv",
+      "passed": true,
+      "detail": {
+        "arxiv_id": 0,
+        "normalized_title": 0,
+        "doi": 0
+      }
+    },
+    {
+      "name": "all_rows_fail_closed_licence_ok_only",
+      "passed": true,
+      "detail": {
+        "licence_found_counts": {
+          "CC BY 4.0": 48,
+          "CC BY-SA 4.0": 1,
+          "CC0 1.0": 1
+        }
+      }
+    },
+    {
+      "name": "all_rows_strictly_after_cutoff_timestamp_and_date",
+      "passed": true,
+      "detail": {
+        "min_submitted_date": "2026-10-31T08:31:09Z",
+        "max_submitted_date": "2026-12-17T16:56:28Z",
+        "cutoff_timestamp_utc": "2026-10-30T04:34:32Z",
+        "cutoff_date": "2026-10-30"
+      }
+    },
+    {
+      "name": "csv_categories_licence_urls_dois_and_split",
+      "passed": true,
+      "detail": {
+        "categories": {
+          "cs.AI": 17,
+          "cs.CL": 23,
+          "cs.IR": 3,
+          "cs.LG": 7
+        },
+        "selection_ranks": [
+          "1",
+          "50"
+        ]
+      }
+    },
+    {
+      "name": "every_csv_row_traceable_to_candidate_snapshot_and_screening",
+      "passed": true,
+      "detail": {
+        "rows": 50,
+        "failures": []
+      }
+    },
+    {
+      "name": "every_csv_row_has_ok_licence_and_matching_pdf_evidence",
+      "passed": true,
+      "detail": {
+        "rows": 50,
+        "failures": []
+      }
+    },
+    {
+      "name": "no_pdf_downloaded_for_non_ok_licence_candidate",
+      "passed": true,
+      "detail": {
+        "pdf_downloads": 63,
+        "bad_downloads": []
+      }
+    },
+    {
+      "name": "licence_payload_counts_match_records",
+      "passed": true,
+      "detail": {
+        "checked_count": 131,
+        "status_counts": {
+          "OK": 63,
+          "RESTRICTED": 68
+        },
+        "licence_found_counts": {
+          "CC BY 4.0": 61,
+          "CC BY-NC-ND 4.0": 9,
+          "CC BY-NC-SA 4.0": 4,
+          "CC BY-SA 4.0": 1,
+          "CC0 1.0": 1,
+          "arXiv non-exclusive distribution 1.0": 55
+        }
+      }
+    },
+    {
+      "name": "local_recent_pdf_set_matches_pdf_checks_exactly",
+      "passed": true,
+      "detail": {
+        "local_pdf_files": 63,
+        "recorded_pdf_files": 63,
+        "extra_local": [],
+        "missing_local": []
+      }
+    },
+    {
+      "name": "reference_pool_rebuilt_from_current_training_dev_files",
+      "passed": true,
+      "detail": {
+        "reference_pdfs": 37,
+        "substantive_ngram_union": 273462,
+        "raw_ngram_union": 464180
+      }
+    },
+    {
+      "name": "recomputed_accepted_pairwise_8gram_overlap_matches_evidence",
+      "passed": true,
+      "detail": {
+        "pairs": 25,
+        "max_overlap": 4
+      }
+    },
+    {
+      "name": "local_pdf_hashes_text_layer_english_title_check",
+      "passed": true,
+      "detail": {
+        "checked": 50,
+        "failures": []
+      }
+    },
+    {
+      "name": "recomputed_zero_identity_and_substantive_8gram_overlap_with_references",
+      "passed": true,
+      "detail": {
+        "checked": 50,
+        "failures": [],
+        "reference_pdfs": 37
+      }
+    },
+    {
+      "name": "contamination_evidence_declares_zero_ref_overlap_and_duplicates",
+      "passed": true,
+      "detail": {
+        "accepted_count": 50,
+        "reference_identity_conflicts": {},
+        "reference_8gram_overlap_count": 0,
+        "pairwise_pairs": 25
+      }
+    },
+    {
+      "name": "summary_csv_hash_and_bytes_match",
+      "passed": true,
+      "detail": {
+        "csv_path": "m1/data/recent_test_set.csv",
+        "csv_sha256": "f7df5529506efb13417f5b2b4e5a3b1a8379c8ed6146851ec093a5fa9b759cc5",
+        "csv_bytes": 28460
+      }
+    },
+    {
+      "name": "summary_evidence_file_hashes_match",
+      "passed": true,
+      "detail": {
+        "screening_log.json": {
+          "ok": true,
+          "sha256": "c5803d449b7fbd58f8795cdc2d925986ff0cdd853f7f16850da29ef578c75bfb"
+        },
+        "licence_checks.json": {
+          "ok": true,
+          "sha256": "f51b6284847f023dcb0cee7496ba07a7a7eb2510688a96efa30978f343396004"
+        },
+        "pdf_checks.json": {
+          "ok": true,
+          "sha256": "65c222a7306914c644b41d8fd497507649bf5019ac6af565e79bc650eba21570"
+        },
+        "contamination_check.json": {
+          "ok": true,
+          "sha256": "757edf8de3da611011fab778580c9773fdea6df4dd443a7ca011a9fd900a526f"
+        }
+      }
+    },
+    {
+      "name": "summary_row_summary_matches_csv",
+      "passed": true,
+      "detail": {
+        "computed": {
+          "papers": 50,
+          "min_submitted_date": "2026-10-31T08:31:09Z",
+          "max_submitted_date": "2026-12-17T16:56:28Z",
+          "paper_counts_by_category": {
+            "cs.AI": 17,
+            "cs.CL": 23,
+            "cs.IR": 3,
+            "cs.LG": 7
+          },
+          "paper_counts_by_licence_found": {
+            "CC BY 4.0": 48,
+            "CC BY-SA 4.0": 1,
+            "CC0 1.0": 1
+          },
+          "paper_counts_by_relevance_score": {
+            "2": 5,
+            "3": 37,
+            "4": 7,
+            "5": 1
+          },
+          "paper_counts_by_matched_group": {
+            "evaluation_and_benchmarking": 42,
+            "limitations_and_gaps": 22,
+            "retrieval_and_multi_document": 19,
+            "scientific_literature": 20,
+            "summarization": 12,
+            "transformers_and_language_models": 39
+          }
+        }
+      }
+    },
+    {
+      "name": "summary_cutoff_and_rejected_counts_match_evidence",
+      "passed": true,
+      "detail": {
+        "accepted_count": 50,
+        "checked_candidates": 131,
+        "rejected_reason_counts": {
+          "licence_restricted": 68,
+          "reference_8gram_overlap": 13
+        },
+        "minimum_met": true,
+        "target_met": true
+      }
+    },
+    {
+      "name": "screening_input_hashes_and_candidate_pool_match",
+      "passed": true,
+      "detail": {
+        "inputs": {
+          "cutoffs_path": "results/M1-009/model_cutoffs.json",
+          "cutoffs_sha256": "6e1cefc413f96cecd4d99fb89f4a11b54f008e4a718eee87738a25a514ac506c",
+          "candidates_path": "results/M1-009/arxiv_candidates.json",
+          "candidates_sha256": "873cc6279ddf5b3acc4569458a52058f02b6a0214e6b31e479a9c67f9cfb9ba2",
+          "candidate_snapshot_generated_utc": "2026-12-19T05:51:01.240965+00:00",
+          "candidate_snapshot_caveat": "Point-in-time arXiv API snapshot; used as the pinned candidate metadata source for screening. Re-running later may return new/revised papers. No PDFs downloaded."
+        },
+        "candidate_pool": {
+          "unique_candidates": 765,
+          "combined_rows_before_dedupe": 920,
+          "collapsed_version_rows_total": 155,
+          "revised_version_candidates": 62,
+          "failed_queries": [],
+          "candidate_published_min": "2026-10-31T06:08:22Z",
+          "candidate_published_max": "2026-12-17T18:59:58Z"
+        }
+      }
+    },
+    {
+      "name": "reference_evidence_identity_sources_match_tracked_csvs",
+      "passed": true,
+      "detail": {
+        "sources": [
+          {
+            "path": "m1/data/corpus_manifest.csv",
+            "sha256": "6271a8ed9b0d017ebb1ccf8a64a4126c666d5d137aa8e5b2a1e2038909db9b23",
+            "rows": 26,
+            "unique_arxiv_ids": 26
+          },
+          {
+            "path": "m1/data/shortlist_final.csv",
+            "sha256": "18c4988946ee9d0ebfc80d1f519a6779523e4310c8a597224842a180f7b23b8b",
+            "rows": 30,
+            "unique_arxiv_ids": 30
+          }
+        ]
+      }
+    },
+    {
+      "name": "evidence_declares_cutoff_proxy_pending_and_closed_model_caveats",
+      "passed": true,
+      "detail": {
+        "summary_caveats": [
+          "Model paper first-submission dates are conservative upper-bound proxies, not stated pretraining cutoffs.",
+          "Local Ollama LLM cutoff is PENDING-EXTERNAL until its tag/card is chosen (Q-07); valid_for_all_evaluated_models=false.",
+          "Local overlap checks cannot fully exclude closed-model/closed-corpus contamination.",
+          "Future M3 train/val manifests must be checked against this test set before training."
+        ]
+      }
+    },
+    {
+      "name": "contamination_report_present_with_required_claims",
+      "passed": true,
+      "detail": {
+        "path": "m1\\reports\\CONTAMINATION_CONTROL.md",
+        "missing_markers": []
+      }
+    }
+  ],
+  "summary": {
+    "csv": "m1\\data\\recent_test_set.csv",
+    "csv_sha256": "f7df5529506efb13417f5b2b4e5a3b1a8379c8ed6146851ec093a5fa9b759cc5",
+    "accepted_papers": 50,
+    "minimum_required": 30,
+    "target": 50,
+    "cutoff_timestamp_utc": "2026-10-30T04:34:32Z",
+    "cutoff_date": "2026-10-30",
+    "valid_for_all_evaluated_models": false,
+    "pending_model_cutoffs": [
+      {
+        "id": "ollama_local_llm",
+        "label": "Local Ollama LLM (M3-110)",
+        "blocker": "The Ollama model tag is not selected yet (Q-07). No card-stated knowledge/pretraining cutoff can be recorded until a human/team chooses the tag and verifies its model card; any selected LLM whose stated cutoff is later than the computed M1-009 cutoff requires recomputation and re-collection of the recent test set before M3-112 claims."
+      }
+    ],
+    "checked_candidates": 131,
+    "rejected_reason_counts": {
+      "licence_restricted": 68,
+      "reference_8gram_overlap": 13
+    },
+    "reference_pdf_count": 37,
+    "recomputed_reference_8gram_union_size": 273462,
+    "pairwise_8gram_overlap_pairs": 25,
+    "local_pdf_count": 63
+  },
+  "evidence_dir": "results\\M1-009"
+}

@@ -1,0 +1,129 @@
+{
+  "captured_at_utc": "2026-12-21T03:19:38.709704+00:00",
+  "n_attempted": 10,
+  "n_ok": 10,
+  "n_failed": 0,
+  "success_rate": 1.0,
+  "attempts": [
+    {
+      "corpus_id": "C07-2601.04377",
+      "arxiv_id": "2601.04377",
+      "licence_status": "OK",
+      "licence_found": "CC BY 4.0",
+      "ok": true,
+      "error": null,
+      "paper_id": "p_e4eb23660190",
+      "size_bytes": 16744157,
+      "page_count": 31,
+      "sha256": "e4eb23660190a5e0b14279c4ffabf43e9e73ffbb6a72e4f18726ef0b92655d49"
+    },
+    {
+      "corpus_id": "C07-2601.07939",
+      "arxiv_id": "2601.07939",
+      "licence_status": "OK",
+      "licence_found": "CC BY 4.0",
+      "ok": true,
+      "error": null,
+      "paper_id": "p_ee3c7400fd79",
+      "size_bytes": 1604445,
+      "page_count": 7,
+      "sha256": "ee3c7400fd79d73755f3b15a4fcbdf265cd195cdd814ba6485a61ef4689317d2"
+    },
+    {
+      "corpus_id": "C07-2602.08709",
+      "arxiv_id": "2602.08709",
+      "licence_status": "OK",
+      "licence_found": "CC BY-SA 4.0",
+      "ok": true,
+      "error": null,
+      "paper_id": "p_4774a792c4c6",
+      "size_bytes": 514092,
+      "page_count": 10,
+      "sha256": "4774a792c4c639a90092010342f796cabb0cd4a68c28bc1d86f5637fc527d6a9"
+    },
+    {
+      "corpus_id": "C07-2603.23849",
+      "arxiv_id": "2603.23849",
+      "licence_status": "OK",
+      "licence_found": "CC BY 4.0",
+      "ok": true,
+      "error": null,
+      "paper_id": "p_0af3d39aa2b3",
+      "size_bytes": 2633231,
+      "page_count": 24,
+      "sha256": "0af3d39aa2b3f332510b5f83584b1fe2f76e99e6cbeb27426f2a7d7284b9f600"
+    },
+    {
+      "corpus_id": "C07-2604.01452",
+      "arxiv_id": "2604.01452",
+      "licence_status": "OK",
+      "licence_found": "CC BY 4.0",
+      "ok": true,
+      "error": null,
+      "paper_id": "p_5c3bd6eb4860",
+      "size_bytes": 1479328,
+      "page_count": 15,
+      "sha256": "5c3bd6eb486030a93d34caaecfe95b14106f3e471a26cfec9caf201fbaa5d2d4"
+    },
+    {
+      "corpus_id": "C07-2604.03583",
+      "arxiv_id": "2604.03583",
+      "licence_status": "OK",
+      "licence_found": "CC BY 4.0",
+      "ok": true,
+      "error": null,
+      "paper_id": "p_46da5a735f27",
+      "size_bytes": 6292058,
+      "page_count": 14,
+      "sha256": "46da5a735f2753d30179ff8b0a93a825fdd0734870cea0310c430ade93d1a9be"
+    },
+    {
+      "corpus_id": "C07-2604.22861",
+      "arxiv_id": "2604.22861",
+      "licence_status": "OK",
+      "licence_found": "CC BY 4.0",
+      "ok": true,
+      "error": null,
+      "paper_id": "p_93dff8fda8d8",
+      "size_bytes": 4706317,
+      "page_count": 42,
+      "sha256": "93dff8fda8d8591417cfe2875a8a395f3cb1ef953e870426bb9f93dea9b91dd9"
+    },
+    {
+      "corpus_id": "C07-2605.05546",
+      "arxiv_id": "2605.05546",
+      "licence_status": "OK",
+      "licence_found": "CC BY 4.0",
+      "ok": true,
+      "error": null,
+      "paper_id": "p_59cd12b65fdc",
+      "size_bytes": 950575,
+      "page_count": 13,
+      "sha256": "59cd12b65fdcdb4d2dac9e3411ca3934aaf883ceab948e26b0a144ebeccbfccf"
+    },
+    {
+      "corpus_id": "C07-2606.05436",
+      "arxiv_id": "2606.05436",
+      "licence_status": "OK",
+      "licence_found": "CC BY 4.0",
+      "ok": true,
+      "error": null,
+      "paper_id": "p_b9b974b84df7",
+      "size_bytes": 490478,
+      "page_count": 24,
+      "sha256": "b9b974b84df72ac739fa967dbaf00434a2faf070533cdcdd20c0705b400feb07"
+    },
+    {
+      "corpus_id": "C07-2606.05494",
+      "arxiv_id": "2606.05494",
+      "licence_status": "OK",
+      "licence_found": "CC BY-SA 4.0",
+      "ok": true,
+      "error": null,
+      "paper_id": "p_5a0ad4552204",
+      "size_bytes": 1969186,
+      "page_count": 6,
+      "sha256": "5a0ad4552204955419f1cfcfe0d4aba286185204c249bc139ac34e8601e8375d"
+    }
+  ]
+}

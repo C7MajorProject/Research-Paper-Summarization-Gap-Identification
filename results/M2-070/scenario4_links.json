@@ -1,0 +1,193 @@
+{
+  "scenario": "4_related_paper_links",
+  "generated_at": "2026-12-21T05:48:58.534835+00:00",
+  "status": "completed",
+  "mode": "Semantic Scholar graph endpoints mocked with respx; resolution, cross-check, persistence and API route are real code",
+  "paper_id": "p_579f7f3af5a5",
+  "batch": {
+    "run_id": "04638a4bbf3a4971819d5d588d0c4a1b",
+    "status": "completed",
+    "failures": {},
+    "paper": {
+      "paper_id": "p_579f7f3af5a5",
+      "title": "A Synthetic Study of Gaps in Research Summarization",
+      "provider": "parsed",
+      "arxiv_id": null,
+      "doi": null,
+      "year": null,
+      "pdf_url": null,
+      "parsed_status": {
+        "name": "pymupdf",
+        "version": "1.28.2",
+        "status": "ok",
+        "duration_ms": 54,
+        "errors": [],
+        "fallback_from": null
+      },
+      "gap_analysis_present": false,
+      "summaries_count": 0,
+      "errors": []
+    }
+  },
+  "http_calls": {
+    "paper_search": 1,
+    "references": 1,
+    "citations": 1
+  },
+  "links_api_response": {
+    "paper_id": "p_579f7f3af5a5",
+    "s2_paper_id": "s2-root",
+    "status": "OK",
+    "matched_by": "title",
+    "references": [
+      {
+        "record": {
+          "paper_id": "p_72dab3287219",
+          "title": "A Study of Transformers",
+          "authors": [
+            {
+              "name": "A. Author",
+              "affiliation": null
+            }
+          ],
+          "abstract": "Synthetic abstract used for M2 integration tests.",
+          "year": 2017,
+          "venue": "arXiv",
+          "doi": null,
+          "arxiv_id": null,
+          "s2_paper_id": "s2-ref1",
+          "url": "https://www.semanticscholar.org/paper/s2-ref1",
+          "pdf_url": null,
+          "citation_count": 3,
+          "provider": "semantic_scholar",
+          "retrieved_at": "2026-12-21T05:48:58.145562Z",
+          "merged_from": [],
+          "publication_date": "2017-01-15",
+          "schema_version": "1"
+        },
+        "source": "both",
+        "parsed_ref_id": "b0",
+        "is_influential": false,
+        "contexts": [
+          "Recent work studies abstractive summarization [1]."
+        ]
+      },
+      {
+        "record": {
+          "paper_id": "p_7cc66b43078e",
+          "title": "Denoising Sequence Models",
+          "authors": [
+            {
+              "name": "B. Writer",
+              "affiliation": null
+            }
+          ],
+          "abstract": "Synthetic abstract used for M2 integration tests.",
+          "year": 2019,
+          "venue": "arXiv",
+          "doi": null,
+          "arxiv_id": null,
+          "s2_paper_id": "s2-ref2",
+          "url": "https://www.semanticscholar.org/paper/s2-ref2",
+          "pdf_url": null,
+          "citation_count": 3,
+          "provider": "semantic_scholar",
+          "retrieved_at": "2026-12-21T05:48:58.145562Z",
+          "merged_from": [],
+          "publication_date": "2019-01-15",
+          "schema_version": "1"
+        },
+        "source": "s2",
+        "parsed_ref_id": null,
+        "is_influential": null,
+        "contexts": []
+      }
+    ],
+    "citations": [
+      {
+        "record": {
+          "paper_id": "p_699061a66c34",
+          "title": "Follow-up Study of Gaps",
+          "authors": [
+            {
+              "name": "C. Writer",
+              "affiliation": null
+            }
+          ],
+          "abstract": "Synthetic abstract used for M2 integration tests.",
+          "year": 2026,
+          "venue": "arXiv",
+          "doi": null,
+          "arxiv_id": null,
+          "s2_paper_id": "s2-cite1",
+          "url": "https://www.semanticscholar.org/paper/s2-cite1",
+          "pdf_url": null,
+          "citation_count": 3,
+          "provider": "semantic_scholar",
+          "retrieved_at": "2026-12-21T05:48:58.155461Z",
+          "merged_from": [],
+          "publication_date": "2026-01-15",
+          "schema_version": "1"
+        },
+        "source": "s2",
+        "parsed_ref_id": null,
+        "is_influential": true,
+        "contexts": [
+          "Our benchmark extends prior work."
+        ]
+      }
+    ],
+    "n_parsed_refs": 2,
+    "n_matched_refs": 1,
+    "retrieved_at": "2026-12-21T05:48:58.156020Z",
+    "truncated": false,
+    "errors": [],
+    "schema_version": "1"
+  },
+  "persisted": {
+    "paper_id": "p_579f7f3af5a5",
+    "s2_paper_id": "s2-root",
+    "status": "OK",
+    "matched_by": "title",
+    "n_parsed_refs": 2,
+    "n_matched_refs": 1,
+    "references": [
+      {
+        "s2_paper_id": "s2-ref1",
+        "title": "A Study of Transformers",
+        "source": "both",
+        "parsed_ref_id": "b0"
+      },
+      {
+        "s2_paper_id": "s2-ref2",
+        "title": "Denoising Sequence Models",
+        "source": "s2",
+        "parsed_ref_id": null
+      }
+    ],
+    "citations": [
+      {
+        "s2_paper_id": "s2-cite1",
+        "title": "Follow-up Study of Gaps",
+        "source": "s2",
+        "is_influential": true
+      }
+    ],
+    "table_counts": {
+      "papers": 1,
+      "pdf_files": 1,
+      "parsed_papers": 1,
+      "analyses": 1,
+      "runs": 1,
+      "merge_events": 0,
+      "paper_links": 1,
+      "chunks": 0,
+      "embeddings": 0,
+      "chunk_embeddings": 0,
+      "stage_timings": 3
+    }
+  },
+  "limitations": [
+    "Semantic Scholar endpoints are mocked with respx because live search/graph calls are rate-limited without an API key."
+  ]
+}

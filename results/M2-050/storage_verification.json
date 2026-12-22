@@ -1,0 +1,51 @@
+{
+  "init_db_returncode": 0,
+  "init_db_tables": [
+    "analyses",
+    "chunk_embeddings",
+    "chunks",
+    "embeddings",
+    "merge_events",
+    "paper_links",
+    "papers",
+    "parsed_papers",
+    "pdf_files",
+    "runs",
+    "stage_timings"
+  ],
+  "schema_tables": [
+    "analyses",
+    "chunk_embeddings",
+    "chunks",
+    "embeddings",
+    "merge_events",
+    "paper_links",
+    "papers",
+    "parsed_papers",
+    "pdf_files",
+    "runs",
+    "stage_timings"
+  ],
+  "paper_upsert_idempotent": true,
+  "parsed_roundtrip_equal": true,
+  "chunk_roundtrip_equal": true,
+  "embedding_cache_roundtrip": true,
+  "chunk_embedding_rows": 1,
+  "chunk_embedding_cascade_on_replace": true,
+  "final_counts": {
+    "papers": 1,
+    "pdf_files": 0,
+    "parsed_papers": 1,
+    "analyses": 0,
+    "runs": 0,
+    "merge_events": 0,
+    "paper_links": 0,
+    "chunks": 1,
+    "embeddings": 1,
+    "chunk_embeddings": 0,
+    "stage_timings": 0
+  },
+  "postgres_driver_available": true,
+  "postgres_smoke": "not run (optional): no PostgreSQL server configured",
+  "database_url_override_supported": true
+}

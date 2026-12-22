@@ -1,0 +1,598 @@
+{
+  "task": "M1-011",
+  "generator": "m1/scripts/make_data_cards.py",
+  "generator_sha256": "8e2ed9adb1f6357b23003c11593ce0962aa07a1fe2a2f94e317837b5b7c41440",
+  "out_dir": "m1/data_cards",
+  "protocol_id": "protocol-m1-v1",
+  "protocol_version": "m1-v1",
+  "targets_sha256": "42b95bcbcc06a466816fc90df3d76c2857b8498f08177d4da2581da5e32850ad",
+  "licence_registry_sha256": "96017e6fcc2e8d02532755271daa67ecd083681ee4bd7d183225100555653b76",
+  "cards": [
+    {
+      "key": "arxiv_pubmed_subset",
+      "path": "m1/data_cards/arxiv_pubmed_subset.md",
+      "title": "arXiv / PubMed long-summarisation subset",
+      "datasets": [
+        "arxiv",
+        "pubmed"
+      ],
+      "sha256": "10a3073d250daf4f52a72c1946d0ce6ae3327e2cbbd5d84ef09b2fe471e89ba4",
+      "bytes": 15930,
+      "facts": {
+        "hf_revision": "ebf46851f7c2d994773a7076a472deeeb434361c",
+        "published_split_totals": {
+          "train": 322961,
+          "validation": 13069,
+          "test": 13098
+        },
+        "active_sizes": {
+          "arxiv": {
+            "train": 0,
+            "val": 0,
+            "test": 0
+          },
+          "pubmed": {
+            "train": 0,
+            "val": 0,
+            "test": 0
+          }
+        },
+        "status": {
+          "arxiv": "PENDING-EXTERNAL",
+          "pubmed": "PENDING-EXTERNAL"
+        }
+      },
+      "inputs": [
+        {
+          "path": "config/m3/targets.yaml",
+          "sha256": "42b95bcbcc06a466816fc90df3d76c2857b8498f08177d4da2581da5e32850ad",
+          "bytes": 41975
+        },
+        {
+          "path": "m1/data/licence_registry.yaml",
+          "sha256": "96017e6fcc2e8d02532755271daa67ecd083681ee4bd7d183225100555653b76",
+          "bytes": 8796
+        },
+        {
+          "path": "results/M1-002/hf_dataset_metadata.json",
+          "sha256": "7dfd9bf93bf6fb5f46175d41a57d04df418b1d61adc8361c760d8c925d619298",
+          "bytes": 11782
+        },
+        {
+          "path": "results/M1-002/registry_check.json",
+          "sha256": "d6ae8c36ae6b91fd7c326bc6a2c1337048493519fb48b14a83ec73bc91505817",
+          "bytes": 4890
+        },
+        {
+          "path": "results/M1-002/github_license_checks.json",
+          "sha256": "37a83fdd3f4356949b4c9591d626775bc0db0176658f2154342060fd5ef13850",
+          "bytes": 1443
+        },
+        {
+          "path": "Gnana Prasuna/reference/batch_license_results.csv",
+          "sha256": "5a22dd271a9ed62f8d74c5006cfc35c120fcca5bef4244a7cc2bb2918cf391a0",
+          "bytes": 7424
+        },
+        {
+          "path": "Gnana Prasuna/reference/M1_1_DATASET_AND_LICENSING_REPORT.md",
+          "sha256": "d0331e7f265c31f4101571d5d8a40edf203a9de17992c5b1f52d20246dee1c92",
+          "bytes": 3986
+        },
+        {
+          "path": "m1/reports/DATASET_DECISIONS.md",
+          "sha256": "992535e6aa6616f75e42265e7b40923741b22329fed2b0eed950d2af492835b5",
+          "bytes": 17437
+        },
+        {
+          "path": "m1/reports/M1_AUDIT.md",
+          "sha256": "e140f935aecb19d648fc69dd7b8b289f4b969e775574d87cd8b83ab64ac7f2aa",
+          "bytes": 27221
+        }
+      ]
+    },
+    {
+      "key": "scitldr",
+      "path": "m1/data_cards/scitldr.md",
+      "title": "SciTLDR",
+      "datasets": [
+        "scitldr"
+      ],
+      "sha256": "a93d0abfbbebbb65e1740e93dcf4d2ef6dc7e113a8f55dfb4774447bb86796df",
+      "bytes": 11979,
+      "facts": {
+        "hf_revision": "1d4bfe28051ac4074d22a938b913f303aa3402b0",
+        "configurations": [
+          "AIC",
+          "Abstract",
+          "FullText"
+        ],
+        "published_split_counts_first_config": {
+          "train": 1992,
+          "test": 618,
+          "validation": 619
+        },
+        "active_sizes": {
+          "scitldr": {
+            "train": 0,
+            "val": 0,
+            "test": 0
+          }
+        },
+        "status": {
+          "scitldr": "PENDING-EXTERNAL"
+        }
+      },
+      "inputs": [
+        {
+          "path": "config/m3/targets.yaml",
+          "sha256": "42b95bcbcc06a466816fc90df3d76c2857b8498f08177d4da2581da5e32850ad",
+          "bytes": 41975
+        },
+        {
+          "path": "m1/data/licence_registry.yaml",
+          "sha256": "96017e6fcc2e8d02532755271daa67ecd083681ee4bd7d183225100555653b76",
+          "bytes": 8796
+        },
+        {
+          "path": "results/M1-002/hf_dataset_metadata.json",
+          "sha256": "7dfd9bf93bf6fb5f46175d41a57d04df418b1d61adc8361c760d8c925d619298",
+          "bytes": 11782
+        },
+        {
+          "path": "results/M1-002/registry_check.json",
+          "sha256": "d6ae8c36ae6b91fd7c326bc6a2c1337048493519fb48b14a83ec73bc91505817",
+          "bytes": 4890
+        },
+        {
+          "path": "results/M1-002/github_license_checks.json",
+          "sha256": "37a83fdd3f4356949b4c9591d626775bc0db0176658f2154342060fd5ef13850",
+          "bytes": 1443
+        },
+        {
+          "path": "m1/reports/DATASET_DECISIONS.md",
+          "sha256": "992535e6aa6616f75e42265e7b40923741b22329fed2b0eed950d2af492835b5",
+          "bytes": 17437
+        },
+        {
+          "path": "m1/reports/M1_AUDIT.md",
+          "sha256": "e140f935aecb19d648fc69dd7b8b289f4b969e775574d87cd8b83ab64ac7f2aa",
+          "bytes": 27221
+        }
+      ]
+    },
+    {
+      "key": "multixscience",
+      "path": "m1/data_cards/multixscience.md",
+      "title": "Multi-XScience dense_max",
+      "datasets": [
+        "multixscience"
+      ],
+      "sha256": "b265f10e5ff6b3a0de549e729fa96590331f185234b13f8b25ac6e86d27d31ea",
+      "bytes": 11400,
+      "facts": {
+        "hf_revision": "57f48b4b46a374aee6cb0ce84a56ab63fcc42f3d",
+        "published_split_counts": {
+          "train": 30369,
+          "validation": 5066,
+          "test": 5093
+        },
+        "total_rows": 40528,
+        "num_columns": 5,
+        "active_sizes": {
+          "multixscience": {
+            "train": 0,
+            "val": 0,
+            "test": 0
+          }
+        },
+        "status": {
+          "multixscience": "PENDING-EXTERNAL"
+        }
+      },
+      "inputs": [
+        {
+          "path": "config/m3/targets.yaml",
+          "sha256": "42b95bcbcc06a466816fc90df3d76c2857b8498f08177d4da2581da5e32850ad",
+          "bytes": 41975
+        },
+        {
+          "path": "m1/data/licence_registry.yaml",
+          "sha256": "96017e6fcc2e8d02532755271daa67ecd083681ee4bd7d183225100555653b76",
+          "bytes": 8796
+        },
+        {
+          "path": "results/M1-002/hf_dataset_metadata.json",
+          "sha256": "7dfd9bf93bf6fb5f46175d41a57d04df418b1d61adc8361c760d8c925d619298",
+          "bytes": 11782
+        },
+        {
+          "path": "results/M1-002/registry_check.json",
+          "sha256": "d6ae8c36ae6b91fd7c326bc6a2c1337048493519fb48b14a83ec73bc91505817",
+          "bytes": 4890
+        },
+        {
+          "path": "results/M1-002/github_license_checks.json",
+          "sha256": "37a83fdd3f4356949b4c9591d626775bc0db0176658f2154342060fd5ef13850",
+          "bytes": 1443
+        },
+        {
+          "path": "results/M1-001/external_checks.json",
+          "sha256": "f8810f54021eb9ab2706a828dbed408f4e0b7098407e6fafa9c71b04ceeb1666",
+          "bytes": 4384
+        },
+        {
+          "path": "Gnana Prasuna/reference/M1_2_MULTIXSCIENCE_INSPECTION_REPORT.md",
+          "sha256": "8a496e5bd1fa0a6830636773e8e1f61b644eb5e7bd75fadd109b102382490ed3",
+          "bytes": 2438
+        },
+        {
+          "path": "m1/reports/DATASET_DECISIONS.md",
+          "sha256": "992535e6aa6616f75e42265e7b40923741b22329fed2b0eed950d2af492835b5",
+          "bytes": 17437
+        }
+      ]
+    },
+    {
+      "key": "bagels",
+      "path": "m1/data_cards/bagels.md",
+      "title": "BAGELS limitation-generation dataset",
+      "datasets": [
+        "bagels"
+      ],
+      "sha256": "a0dea691b5524e59eed3de65979a9f219c7c0b0d000820d0955aecc77b9f87fb",
+      "bytes": 12709,
+      "facts": {
+        "hf_revision": "cf1c39780540695b86e20950fdcdc465e01fe496",
+        "manifest_sha256": "358b21e5174292c2950ff2d6b25fba535095f05fde93d442c5123961e5719358",
+        "manifest_rows": 13986,
+        "split_counts": {
+          "dev": 6993,
+          "test": 6993
+        },
+        "folder_counts": {
+          "ACL_23_no_limitation": 455,
+          "ACL_23_with_limitation": 2557,
+          "ACL_24_no_limitation": 287,
+          "ACL_24_with_limitation": 2440,
+          "NeurIPS_with_cited": 404,
+          "Neurips_21_22_Limitation_OpenReview": 2830,
+          "Neurips_21_22_no_openreview": 4239,
+          "peerj_json_files": 774
+        },
+        "content_downloaded": false,
+        "loader_blocked": true,
+        "active_sizes": {
+          "bagels": {
+            "train": 0,
+            "val": 0,
+            "test": 0
+          }
+        },
+        "status": {
+          "bagels": "PENDING-EXTERNAL"
+        }
+      },
+      "inputs": [
+        {
+          "path": "config/m3/targets.yaml",
+          "sha256": "42b95bcbcc06a466816fc90df3d76c2857b8498f08177d4da2581da5e32850ad",
+          "bytes": 41975
+        },
+        {
+          "path": "m1/data/licence_registry.yaml",
+          "sha256": "96017e6fcc2e8d02532755271daa67ecd083681ee4bd7d183225100555653b76",
+          "bytes": 8796
+        },
+        {
+          "path": "results/M1-002/hf_dataset_metadata.json",
+          "sha256": "7dfd9bf93bf6fb5f46175d41a57d04df418b1d61adc8361c760d8c925d619298",
+          "bytes": 11782
+        },
+        {
+          "path": "results/M1-002/registry_check.json",
+          "sha256": "d6ae8c36ae6b91fd7c326bc6a2c1337048493519fb48b14a83ec73bc91505817",
+          "bytes": 4890
+        },
+        {
+          "path": "results/M1-002/github_license_checks.json",
+          "sha256": "37a83fdd3f4356949b4c9591d626775bc0db0176658f2154342060fd5ef13850",
+          "bytes": 1443
+        },
+        {
+          "path": "m1/data/bagels_split_manifest.csv",
+          "sha256": "358b21e5174292c2950ff2d6b25fba535095f05fde93d442c5123961e5719358",
+          "bytes": 1666235
+        },
+        {
+          "path": "results/M1-007/bagels_split_summary.json",
+          "sha256": "599f23ea752a5e7246f0ee0a4aab670f881e875f12220017ba23cfd0fae512cf",
+          "bytes": 2613
+        },
+        {
+          "path": "Gnana Prasuna/reference/BAGELS_INSPECTION_REPORT.md",
+          "sha256": "159cfae6f8ca6ab1c2d4a05ab522b5de3787810f044d06cc90514175f121cb64",
+          "bytes": 3659
+        },
+        {
+          "path": "m1/reports/M1_007_GAP_EVAL_DECISION.md",
+          "sha256": "bcd292112ff2890123b228dd70c540c9985964749b98dc12e3841f78f6d42e74",
+          "bytes": 6297
+        },
+        {
+          "path": "m1/reports/DATASET_DECISIONS.md",
+          "sha256": "992535e6aa6616f75e42265e7b40923741b22329fed2b0eed950d2af492835b5",
+          "bytes": 17437
+        },
+        {
+          "path": "m1/LABEL_MAPPING.md",
+          "sha256": "5290d32f964f206ba4787e3eca402216b641f65086a78df7969172f1684b10a0",
+          "bytes": 7006
+        }
+      ]
+    },
+    {
+      "key": "limitgen",
+      "path": "m1/data_cards/limitgen.md",
+      "title": "LimitGen limitation/gap evaluation supplement",
+      "datasets": [
+        "limitgen"
+      ],
+      "sha256": "135f9ba7603fb5d53b347032838d08233e4882727667f5f858d7342c446566ca",
+      "bytes": 15729,
+      "facts": {
+        "hf_revision": "b31bf061d6a111245ce97e51792fdcd7e0eb9233",
+        "source_manifest_sha256": "438b03020cf3a091d03788aa3d21b0826cb2c788c55508413a0040b9bfe1d3ec",
+        "split_manifest_sha256": "c41b4f3360f4f6f8267aaa6025a1aad6e98469110a5eba42427975d8fddf4a75",
+        "jsonl_sha256": "5c53b0701f1b01cf69bd80611e69827ec73fb679b435861fa2e4b4ff03f17e70",
+        "split_rows": 1442,
+        "items": 7046,
+        "mapped": 4662,
+        "null": 2384,
+        "labels": [
+          "Dataset Gap",
+          "Evaluation Gap",
+          "Methodological Gap",
+          "null"
+        ],
+        "active_sizes": {
+          "limitgen": {
+            "train": 0,
+            "val": 3485,
+            "test": 3561
+          }
+        },
+        "status": {
+          "limitgen": "ACTIVE"
+        }
+      },
+      "inputs": [
+        {
+          "path": "config/m3/targets.yaml",
+          "sha256": "42b95bcbcc06a466816fc90df3d76c2857b8498f08177d4da2581da5e32850ad",
+          "bytes": 41975
+        },
+        {
+          "path": "m1/data/licence_registry.yaml",
+          "sha256": "96017e6fcc2e8d02532755271daa67ecd083681ee4bd7d183225100555653b76",
+          "bytes": 8796
+        },
+        {
+          "path": "config/settings.yaml",
+          "sha256": "5d2e8c7bebabfa3f1731a25dce7cbdc3595002bc13b0c24193355067a722a6bd",
+          "bytes": 1295
+        },
+        {
+          "path": "results/M1-002/hf_dataset_metadata.json",
+          "sha256": "7dfd9bf93bf6fb5f46175d41a57d04df418b1d61adc8361c760d8c925d619298",
+          "bytes": 11782
+        },
+        {
+          "path": "results/M1-002/registry_check.json",
+          "sha256": "d6ae8c36ae6b91fd7c326bc6a2c1337048493519fb48b14a83ec73bc91505817",
+          "bytes": 4890
+        },
+        {
+          "path": "results/M1-002/github_license_checks.json",
+          "sha256": "37a83fdd3f4356949b4c9591d626775bc0db0176658f2154342060fd5ef13850",
+          "bytes": 1443
+        },
+        {
+          "path": "results/M1-007/external_eval_summary.json",
+          "sha256": "65996b22d9b0266682151243e1efbf3fe76ff7aa04301f3d8961ebad721885b0",
+          "bytes": 2801
+        },
+        {
+          "path": "m1/data/limitgen_source_manifest.json",
+          "sha256": "438b03020cf3a091d03788aa3d21b0826cb2c788c55508413a0040b9bfe1d3ec",
+          "bytes": 4472
+        },
+        {
+          "path": "m1/data/limitgen_split_manifest.csv",
+          "sha256": "c41b4f3360f4f6f8267aaa6025a1aad6e98469110a5eba42427975d8fddf4a75",
+          "bytes": 94495
+        },
+        {
+          "path": "m1/data/external_limitations_eval.jsonl",
+          "sha256": "5c53b0701f1b01cf69bd80611e69827ec73fb679b435861fa2e4b4ff03f17e70",
+          "bytes": 6253632
+        },
+        {
+          "path": "m1/reports/M1_007_GAP_EVAL_DECISION.md",
+          "sha256": "bcd292112ff2890123b228dd70c540c9985964749b98dc12e3841f78f6d42e74",
+          "bytes": 6297
+        },
+        {
+          "path": "m1/reports/DATASET_DECISIONS.md",
+          "sha256": "992535e6aa6616f75e42265e7b40923741b22329fed2b0eed950d2af492835b5",
+          "bytes": 17437
+        },
+        {
+          "path": "m1/LABEL_MAPPING.md",
+          "sha256": "5290d32f964f206ba4787e3eca402216b641f65086a78df7969172f1684b10a0",
+          "bytes": 7006
+        },
+        {
+          "path": "Gnana Prasuna/reference/LIMITGEN_INSPECTION_REPORT.md",
+          "sha256": "d5f7bcccbff3f90560667c4cc8fbb6cee3d239cbebde4453d770c02dd696dea9",
+          "bytes": 6856
+        }
+      ]
+    },
+    {
+      "key": "recent_test",
+      "path": "m1/data_cards/recent_test.md",
+      "title": "Recent-paper contamination-controlled test set",
+      "datasets": [
+        "recent_test"
+      ],
+      "sha256": "86ff0f246d3738fbe45f6dd38f06227f2cfad518cb6fde2c1fc7fe1d2d40ac02",
+      "bytes": 20768,
+      "facts": {
+        "csv_sha256": "f7df5529506efb13417f5b2b4e5a3b1a8379c8ed6146851ec093a5fa9b759cc5",
+        "rows": 50,
+        "accepted_count": 50,
+        "split_counts": {
+          "test": 50
+        },
+        "category_counts": {
+          "cs.AI": 17,
+          "cs.CL": 23,
+          "cs.IR": 3,
+          "cs.LG": 7
+        },
+        "cutoff_timestamp_utc": "2026-10-30T04:34:32Z",
+        "cutoff_date": "2026-10-30",
+        "valid_for_all_evaluated_models": false,
+        "all_evaluated_model_cutoffs_recorded": false,
+        "gate_status": "PARTIAL",
+        "full_contamination_validity": false,
+        "m3_112_full_claim_permitted": false,
+        "require_full_raised": true,
+        "reference_pdf_count": 37,
+        "pairwise_8gram_overlap_pairs": 25,
+        "active_sizes": {
+          "recent_test": {
+            "train": 0,
+            "val": 0,
+            "test": 50
+          }
+        },
+        "status": {
+          "recent_test": "ACTIVE"
+        }
+      },
+      "inputs": [
+        {
+          "path": "config/m3/targets.yaml",
+          "sha256": "42b95bcbcc06a466816fc90df3d76c2857b8498f08177d4da2581da5e32850ad",
+          "bytes": 41975
+        },
+        {
+          "path": "m1/data/licence_registry.yaml",
+          "sha256": "96017e6fcc2e8d02532755271daa67ecd083681ee4bd7d183225100555653b76",
+          "bytes": 8796
+        },
+        {
+          "path": "m1/data/recent_test_set.csv",
+          "sha256": "f7df5529506efb13417f5b2b4e5a3b1a8379c8ed6146851ec093a5fa9b759cc5",
+          "bytes": 28460
+        },
+        {
+          "path": "m1/data/model_cutoff_sources.yaml",
+          "sha256": "dc25ee0a424ff5955810d27f68b907c77668321c76b3079fd4feff9cfd8204eb",
+          "bytes": 3276
+        },
+        {
+          "path": "results/M1-009/summary.json",
+          "sha256": "023763cdaa8353a7ea9a9b8654415bd060aaca34128a37fe9298bea385b14e64",
+          "bytes": 3852
+        },
+        {
+          "path": "results/M1-009/model_cutoffs.json",
+          "sha256": "6e1cefc413f96cecd4d99fb89f4a11b54f008e4a718eee87738a25a514ac506c",
+          "bytes": 15115
+        },
+        {
+          "path": "results/M1-009/validation_report.json",
+          "sha256": "a643ed9670748f8934dece17939341789cdecf9a1d91a2c1d7317c88119a0db0",
+          "bytes": 18942
+        },
+        {
+          "path": "results/M1-009/final_audit.json",
+          "sha256": "616b972b030dd9de19191d2442592de12ec371ca29c047799ea329b992c896e9",
+          "bytes": 10303
+        },
+        {
+          "path": "results/M1-009/contamination_check.json",
+          "sha256": "757edf8de3da611011fab778580c9773fdea6df4dd443a7ca011a9fd900a526f",
+          "bytes": 151211
+        },
+        {
+          "path": "results/M1-009/arxiv_candidates.json",
+          "sha256": "873cc6279ddf5b3acc4569458a52058f02b6a0214e6b31e479a9c67f9cfb9ba2",
+          "bytes": 2438931
+        },
+        {
+          "path": "results/M1-009/screening_log.json",
+          "sha256": "c5803d449b7fbd58f8795cdc2d925986ff0cdd853f7f16850da29ef578c75bfb",
+          "bytes": 220950
+        },
+        {
+          "path": "m1/data/corpus_manifest.csv",
+          "sha256": "6271a8ed9b0d017ebb1ccf8a64a4126c666d5d137aa8e5b2a1e2038909db9b23",
+          "bytes": 12608
+        },
+        {
+          "path": "m1/data/shortlist_final.csv",
+          "sha256": "18c4988946ee9d0ebfc80d1f519a6779523e4310c8a597224842a180f7b23b8b",
+          "bytes": 23186
+        },
+        {
+          "path": "m1/reports/CONTAMINATION_CONTROL.md",
+          "sha256": "60aa8ab8f750ec5eb1d24c029d79cd0a6a0e0a1c6c25bc244fd81ebb6cacc772",
+          "bytes": 17138
+        },
+        {
+          "path": "m1/reports/M1_AUDIT.md",
+          "sha256": "e140f935aecb19d648fc69dd7b8b289f4b969e775574d87cd8b83ab64ac7f2aa",
+          "bytes": 27221
+        },
+        {
+          "path": "m1/reports/DATASET_DECISIONS.md",
+          "sha256": "992535e6aa6616f75e42265e7b40923741b22329fed2b0eed950d2af492835b5",
+          "bytes": 17437
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "arxiv_pubmed_targets_fail_closed": true,
+    "arxiv_pubmed_hf_metadata": true,
+    "arxiv_pubmed_legacy_pilot_readonly": true,
+    "arxiv_pubmed_registry_check_matches": true,
+    "scitldr_targets_fail_closed": true,
+    "scitldr_hf_metadata": true,
+    "scitldr_no_local_content": true,
+    "scitldr_proposed_caps_consistent": true,
+    "multixscience_targets_fail_closed": true,
+    "multixscience_hf_metadata": true,
+    "multixscience_code_licence_evidence": true,
+    "bagels_targets_fail_closed": true,
+    "bagels_hf_metadata": true,
+    "bagels_id_only_manifest_consistent": true,
+    "bagels_code_licence_evidence": true,
+    "limitgen_targets_active_gap_eval": true,
+    "limitgen_licence_and_settings": true,
+    "limitgen_metadata_identifiers": true,
+    "limitgen_hashes_and_counts_match_summary": true,
+    "limitgen_fields_labels_and_summary_consistent": true,
+    "limitgen_source_manifest_files_complete": true,
+    "recent_test_targets_and_csv": true,
+    "recent_test_thresholds_and_cutoff_gate": true,
+    "recent_test_pending_cutoff_matches": true,
+    "recent_test_candidate_funnel_arithmetic": true,
+    "recent_test_contamination_evidence": true,
+    "recent_test_model_cutoffs_and_reference_pool": true
+  },
+  "all_checks_passed": true
+}

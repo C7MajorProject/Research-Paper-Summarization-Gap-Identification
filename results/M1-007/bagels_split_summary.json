@@ -1,0 +1,74 @@
+{
+  "task": "M1-007",
+  "generated_utc": "2026-12-19T05:25:22.964369+00:00",
+  "dataset_id": "IbrahimAlAzhar/limitation-generation-dataset-bagels",
+  "source_revision": "cf1c39780540695b86e20950fdcdc465e01fe496",
+  "licence_status": "UNKNOWN/PENDING-EXTERNAL",
+  "content_downloaded": false,
+  "listing_source": "https://huggingface.co/api/datasets/IbrahimAlAzhar/limitation-generation-dataset-bagels/tree/cf1c39780540695b86e20950fdcdc465e01fe496?recursive=true",
+  "listing_files_total": 13988,
+  "listing_root_files": [
+    ".gitattributes",
+    "README.md"
+  ],
+  "listing_folder_counts": {
+    "ACL_23_no_limitation": 455,
+    "ACL_23_with_limitation": 2557,
+    "ACL_24_no_limitation": 287,
+    "ACL_24_with_limitation": 2440,
+    "NeurIPS_with_cited": 404,
+    "Neurips_21_22_Limitation_OpenReview": 2830,
+    "Neurips_21_22_no_openreview": 4239,
+    "peerj_json_files": 774
+  },
+  "json_items_considered": 13986,
+  "json_items_excluded_non_folder_or_non_json": 2,
+  "seed": 42,
+  "split_method": "sha256(f'{seed}:bagels:{item_id}') hash-ranked alternating dev/test",
+  "manifest_path": "m1/data/bagels_split_manifest.csv",
+  "manifest_sha256": "358b21e5174292c2950ff2d6b25fba535095f05fde93d442c5123961e5719358",
+  "split_counts": {
+    "dev": 6993,
+    "test": 6993
+  },
+  "split_counts_by_folder": {
+    "ACL_23_no_limitation": {
+      "dev": 209,
+      "test": 246
+    },
+    "ACL_23_with_limitation": {
+      "dev": 1258,
+      "test": 1299
+    },
+    "ACL_24_no_limitation": {
+      "dev": 144,
+      "test": 143
+    },
+    "ACL_24_with_limitation": {
+      "dev": 1195,
+      "test": 1245
+    },
+    "NeurIPS_with_cited": {
+      "dev": 209,
+      "test": 195
+    },
+    "Neurips_21_22_Limitation_OpenReview": {
+      "dev": 1446,
+      "test": 1384
+    },
+    "Neurips_21_22_no_openreview": {
+      "dev": 2147,
+      "test": 2092
+    },
+    "peerj_json_files": {
+      "dev": 385,
+      "test": 389
+    }
+  },
+  "loader_gate": {
+    "blocked": true,
+    "error_type": "DatasetLicenceError",
+    "message": "BAGELS dataset licence is UNKNOWN/PENDING-EXTERNAL (HF IbrahimAlAzhar/limitation-generation-dataset-bagels is license:other with no terms; no dataset licence in the BAGELS paper; GitHub LICENSE API 404). Blocked: human must record a known licence permitting this use in m1/data/licence_registry.yaml before any BAGELS download/use."
+  },
+  "decision": "PENDING-EXTERNAL: BAGELS cannot supply limitation text until a human records an established licence permitting the intended use in m1/data/licence_registry.yaml. No content was downloaded; only the ID-level split manifest is committed."
+}

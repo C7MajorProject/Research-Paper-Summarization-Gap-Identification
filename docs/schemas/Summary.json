@@ -1,0 +1,64 @@
+{
+  "properties": {
+    "paper_id": {
+      "pattern": "^p_[0-9a-f]{12}$",
+      "title": "Paper Id",
+      "type": "string"
+    },
+    "model": {
+      "enum": [
+        "t5",
+        "bart",
+        "pegasus",
+        "led",
+        "longt5",
+        "ollama"
+      ],
+      "title": "Model",
+      "type": "string"
+    },
+    "checkpoint": {
+      "title": "Checkpoint",
+      "type": "string"
+    },
+    "strategy": {
+      "enum": [
+        "truncate",
+        "chunk_hier",
+        "sectionwise"
+      ],
+      "title": "Strategy",
+      "type": "string"
+    },
+    "text": {
+      "title": "Text",
+      "type": "string"
+    },
+    "per_section": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Per Section",
+      "type": "object"
+    },
+    "duration_ms": {
+      "default": 0,
+      "title": "Duration Ms",
+      "type": "integer"
+    },
+    "schema_version": {
+      "default": "1",
+      "title": "Schema Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "paper_id",
+    "model",
+    "checkpoint",
+    "strategy",
+    "text"
+  ],
+  "title": "Summary",
+  "type": "object"
+}

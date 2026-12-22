@@ -1,0 +1,245 @@
+{
+  "task": "M1-009",
+  "audit_type": "final_audit",
+  "generated_utc": "2026-12-21T18:51:31.456223+00:00",
+  "git_head": "8ed333565ad97f7a0517579d065e71bed888e5c0",
+  "live_sources_checked": false,
+  "overall_passed": true,
+  "checks": {
+    "1_reference_pool_completeness": {
+      "title": "37 reference PDFs cover all available training/development references",
+      "passed": true,
+      "details": {
+        "manifests": [
+          {
+            "path": "m1/data/corpus_manifest.csv",
+            "rows": 26,
+            "unique_ids": 26,
+            "sha256": "6271a8ed9b0d017ebb1ccf8a64a4126c666d5d137aa8e5b2a1e2038909db9b23"
+          },
+          {
+            "path": "m1/data/shortlist_final.csv",
+            "rows": 30,
+            "unique_ids": 30,
+            "sha256": "18c4988946ee9d0ebfc80d1f519a6779523e4310c8a597224842a180f7b23b8b"
+          }
+        ],
+        "reference_rows_total": 56,
+        "reference_unique_ids": 37,
+        "local_pdf_ids_by_dir": {
+          "data/corpus_pdfs": 26,
+          "data/shortlist_pdfs": 30
+        },
+        "local_pdf_ids_unique": 37,
+        "missing_pdf_ids": [],
+        "extra_pdf_ids": [],
+        "evidence_record_count": 37,
+        "evidence_sha_mismatches": [],
+        "recomputed_ngram_union_size": 273462,
+        "recorded_ngram_union_size": 273462,
+        "recomputed_raw_ngram_union_size": 464180,
+        "recorded_raw_ngram_union_size": 464180,
+        "per_pdf_count_mismatches": [],
+        "identity_sources_match": true
+      }
+    },
+    "2_cutoff_calculation_and_sources": {
+      "title": "Exact cutoff calculations and source evidence verified",
+      "passed": true,
+      "details": {
+        "source_config_sha256_matches": true,
+        "models": [
+          {
+            "id": "t5",
+            "cutoff_used_utc": "2019-10-23T17:37:36Z",
+            "source_url": "https://arxiv.org/abs/1910.10683v4",
+            "status": "PROXY",
+            "checkpoint_cards": 1,
+            "ok": true
+          },
+          {
+            "id": "bart",
+            "cutoff_used_utc": "2019-10-29T18:01:00Z",
+            "source_url": "https://arxiv.org/abs/1910.13461v1",
+            "status": "PROXY",
+            "checkpoint_cards": 1,
+            "ok": true
+          },
+          {
+            "id": "pegasus",
+            "cutoff_used_utc": "2019-12-18T18:16:20Z",
+            "source_url": "https://arxiv.org/abs/1912.08777v3",
+            "status": "PROXY",
+            "checkpoint_cards": 2,
+            "ok": true
+          },
+          {
+            "id": "led",
+            "cutoff_used_utc": "2020-04-10T17:54:09Z",
+            "source_url": "https://arxiv.org/abs/2004.05150v2",
+            "status": "PROXY",
+            "checkpoint_cards": 1,
+            "ok": true
+          },
+          {
+            "id": "longt5",
+            "cutoff_used_utc": "2021-12-15T06:35:29Z",
+            "source_url": "https://arxiv.org/abs/2112.07916v2",
+            "status": "PROXY",
+            "checkpoint_cards": 1,
+            "ok": true
+          }
+        ],
+        "ollama_pending_external_ok": true,
+        "datasets": [
+          {
+            "id": "own_corpus",
+            "path": "m1/data/corpus_manifest.csv",
+            "rows": 26,
+            "latest_published_utc": "2026-10-28T04:34:32Z",
+            "latest_record": "2610.38267",
+            "ok": true
+          },
+          {
+            "id": "m1_004_shortlist_pool",
+            "path": "m1/data/shortlist_final.csv",
+            "rows": 30,
+            "latest_published_utc": "2026-10-28T04:34:32Z",
+            "latest_record": "2610.38267",
+            "ok": true
+          }
+        ],
+        "max_model_cutoff_utc": "2021-12-15T06:35:29Z",
+        "max_dataset_publication_utc": "2026-10-28T04:34:32Z",
+        "cutoff_base_utc": "2026-10-28T04:34:32Z",
+        "safety_margin_hours": 48,
+        "recomputed_cutoff_timestamp_utc": "2026-10-30T04:34:32Z",
+        "recomputed_cutoff_date": "2026-10-30",
+        "recorded_cutoff_timestamp_utc": "2026-10-30T04:34:32Z",
+        "recorded_cutoff_date": "2026-10-30",
+        "inclusion_rule": "published_date_utc > cutoff_timestamp_utc AND submitted_date > cutoff_date",
+        "live_source_check": null
+      }
+    },
+    "3_accepted_papers_and_provenance": {
+      "title": "50 accepted papers and their provenance verified",
+      "passed": true,
+      "details": {
+        "csv_path": "m1/data/recent_test_set.csv",
+        "csv_sha256": "f7df5529506efb13417f5b2b4e5a3b1a8379c8ed6146851ec093a5fa9b759cc5",
+        "csv_bytes": 28460,
+        "accepted_count": 50,
+        "provenance_verified_rows": 50,
+        "candidate_snapshot_records": 765,
+        "licence_checks": 131,
+        "pdf_checks": 63,
+        "local_recent_pdfs": 63,
+        "validation_passed": true,
+        "validation_checks": 45,
+        "errors": []
+      }
+    },
+    "4_no_restricted_pdfs_or_datasets_committed": {
+      "title": "No restricted PDFs or dataset content committed",
+      "passed": true,
+      "details": {
+        "tracked_files_under_data_dir": [],
+        "tracked_pdfs": [
+          "C7-Abstract.pdf",
+          "Pavan/Attention Is All You Need (Transformers).pdf",
+          "Pavan/BART Denoising Sequence-to-Sequence Pre-training.pdf",
+          "Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf",
+          "Pavan/SciBERT A Pretrained Language Model for Scientific Text.pdf"
+        ],
+        "allowed_preexisting_tracked_pdfs": [
+          "C7-Abstract.pdf",
+          "Pavan/Attention Is All You Need (Transformers).pdf",
+          "Pavan/BART Denoising Sequence-to-Sequence Pre-training.pdf",
+          "Pavan/PEGASUS Pre-training with Extracted Gap-sentences for Abstractive Summarization.pdf",
+          "Pavan/SciBERT A Pretrained Language Model for Scientific Text.pdf"
+        ],
+        "unexpected_tracked_pdfs": [],
+        "m1_data_tracked": [
+          "m1/data/bagels_split_manifest.csv",
+          "m1/data/corpus_manifest.csv",
+          "m1/data/external_limitations_eval.jsonl",
+          "m1/data/licence_registry.yaml",
+          "m1/data/limitgen_source_manifest.json",
+          "m1/data/limitgen_split_manifest.csv",
+          "m1/data/model_cutoff_sources.yaml",
+          "m1/data/recent_test_set.csv",
+          "m1/data/shortlist_final.csv",
+          "m1/data/shortlist_licence_check.csv"
+        ],
+        "m1_data_pdfs": [],
+        "bagels_manifest_fields": [
+          "item_id",
+          "folder",
+          "split",
+          "seed",
+          "source_revision"
+        ],
+        "bagels_content_free": true,
+        "tracked_bagels_non_manifest": [],
+        "restricted_candidate_ids": 68,
+        "restricted_ids_with_local_recent_pdfs": [],
+        "local_recent_pdf_count": 63,
+        "ok_candidate_ids": 63,
+        "ignore_probes": {
+          "data/recent_pdfs/probe.pdf": true,
+          "data/shortlist_pdfs/probe.pdf": true,
+          "data/corpus_pdfs/probe.pdf": true,
+          "data/limitgen/probe.pdf": true,
+          "data/recent_cache/probe.pdf": true
+        },
+        "note": "Pavan/ reference PDFs and C7-Abstract.pdf are pre-existing repository reading materials, not M1-009 downloads."
+      }
+    },
+    "5_valid_for_all_evaluated_models_false_preserved": {
+      "title": "valid_for_all_evaluated_models=false preserved wherever applicable",
+      "passed": true,
+      "details": {
+        "model_cutoffs_valid_for_all_evaluated_models": false,
+        "model_cutoffs_all_evaluated_model_cutoffs_recorded": false,
+        "summary_valid_for_all_evaluated_models": false,
+        "pending_model_cutoffs": [
+          {
+            "id": "ollama_local_llm",
+            "label": "Local Ollama LLM (M3-110)",
+            "blocker": "The Ollama model tag is not selected yet (Q-07). No card-stated knowledge/pretraining cutoff can be recorded until a human/team chooses the tag and verifies its model card; any selected LLM whose stated cutoff is later than the computed M1-009 cutoff requires recomputation and re-collection of the recent test set before M3-112 claims."
+          }
+        ],
+        "report_markers_present": true,
+        "suspicious_true_files": [],
+        "errors": []
+      }
+    },
+    "6_m3_112_full_claim_gated_until_ollama_cutoff_resolved": {
+      "title": "M3-112 cannot claim full contamination-controlled validity until Ollama cutoff is resolved",
+      "passed": true,
+      "details": {
+        "current_status": "PARTIAL",
+        "m3_112_full_claim_permitted": false,
+        "full_contamination_validity": false,
+        "blockers": [
+          "ollama_local_llm: The Ollama model tag is not selected yet (Q-07). No card-stated knowledge/pretraining cutoff can be recorded until a human/team chooses the tag and verifies its model card; any selected LLM whose stated cutoff is later than the computed M1-009 cutoff requires recomputation and re-collection of the recent test set before M3-112 claims.",
+          "valid_for_all_evaluated_models is not true",
+          "all_evaluated_model_cutoffs_recorded is not true"
+        ],
+        "require_full_contamination_validity_raised": true,
+        "error_message": "Full contamination-controlled recent-test-set validity is not permitted: ollama_local_llm: The Ollama model tag is not selected yet (Q-07). No card-stated knowledge/pretraining cutoff can be recorded until a human/team chooses the tag and verifies its model card; any selected LLM whose stated cutoff is later than the computed M1-009 cutoff requires recomputation and re-collection of the recent test set before M3-112 claims.; valid_for_all_evaluated_models is not true; all_evaluated_model_cutoffs_recorded is not true. Record the missing model cutoff(s), recompute/re-collect if needed, and keep M3-112 limited to a partial/pending-validity statement.",
+        "closed_model_caveat_required_even_when_complete": true,
+        "synthetic_complete_status": "FULL"
+      }
+    }
+  },
+  "passed_checks": [
+    "1_reference_pool_completeness",
+    "2_cutoff_calculation_and_sources",
+    "3_accepted_papers_and_provenance",
+    "4_no_restricted_pdfs_or_datasets_committed",
+    "5_valid_for_all_evaluated_models_false_preserved",
+    "6_m3_112_full_claim_gated_until_ollama_cutoff_resolved"
+  ],
+  "failed_checks": []
+}

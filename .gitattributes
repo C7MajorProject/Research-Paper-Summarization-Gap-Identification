@@ -1,0 +1,16 @@
+# Deterministic M1-011 dataset-card artefacts and generator.
+# Keep LF line endings on every platform so card/summary hashes and --check are stable.
+m1/data_cards/*.md text eol=lf
+results/M1-011/cards_summary.json text eol=lf
+m1/scripts/make_data_cards.py text eol=lf
+
+# M1-009 tracked text evidence and its card inputs: keep LF so canonical
+# SHA-256 hashes and byte counts are identical across checkouts.
+results/M1-009/*.json text eol=lf
+m1/data/*.csv text eol=lf
+m1/data/model_cutoff_sources.yaml text eol=lf
+m1/data/licence_registry.yaml text eol=lf
+config/m3/targets.yaml text eol=lf
+m1/reports/CONTAMINATION_CONTROL.md text eol=lf
+m1/reports/M1_AUDIT.md text eol=lf
+m1/reports/DATASET_DECISIONS.md text eol=lf
